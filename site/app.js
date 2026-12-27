@@ -66,9 +66,13 @@ function draw() {
     if (n.kind === 'person') ctx.arc(x,y,3.5,0,7); else ctx.rect(x-4,y-4,8,8);
     ctx.fill();
     if (!on) continue;
-    const box = [x+6, y-8, x+8+ctx.measureText(n.name).width, y+8];
-    if (taken.some(t => box[0]<t[2] && box[2]>t[0] && box[1]<t[3] && box[3]>t[1])) continue;
-    taken.push(box); ctx.fillStyle = c('--fg'); ctx.fillText(n.name, x+7, y+4);
+    // Try right, left, above, below; skip the label if all four collide.
+    const w = ctx.measureText(n.name).width;
+    for (const [lx,ly] of [[x+7,y+4], [x-7-w,y+4], [x-w/2,y-9], [x-w/2,y+17]]) {
+      const box = [lx-1, ly-12, lx+w+1, ly+4];
+      if (taken.some(t => box[0]<t[2] && box[2]>t[0] && box[1]<t[3] && box[3]>t[1])) continue;
+      taken.push(box); ctx.fillStyle = c('--fg'); ctx.fillText(n.name, lx, ly); break;
+    }
   }
   ctx.globalAlpha = 1;
 }
