@@ -56,6 +56,7 @@ function draw() {
   // Labels: most connected first, skipped when they would overlap.
   // Dots count as occupied space, so a label never sits on one.
   const taken = nodes.map(n => [sx(n.x)-4, sy(n.y)-4, sx(n.x)+4, sy(n.y)+4]);
+  bands.forEach((b,i) => taken.push([0, sy(i*BAND), 110, sy(i*BAND)+18]));
   const order = f ? [...nodes].sort((a,b) => f.has(b.id) - f.has(a.id)) : nodes;
   ctx.font = '13px system-ui';
   for (const n of order) {
