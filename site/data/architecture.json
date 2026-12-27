@@ -1,0 +1,815 @@
+{
+ "status": "starter",
+ "note": "Hand-entered starter set. Not yet checked against sources.",
+ "nodes": [
+  {
+   "id": "brunelleschi",
+   "name": "Filippo Brunelleschi",
+   "year": 1377,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "alberti",
+   "name": "Leon Battista Alberti",
+   "year": 1404,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "palladio",
+   "name": "Andrea Palladio",
+   "year": 1508,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "sinan",
+   "name": "Mimar Sinan",
+   "year": 1490,
+   "region": "Middle East",
+   "kind": "person"
+  },
+  {
+   "id": "ledoux",
+   "name": "Claude-Nicolas Ledoux",
+   "year": 1736,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "schinkel",
+   "name": "Karl Friedrich Schinkel",
+   "year": 1781,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "semper",
+   "name": "Gottfried Semper",
+   "year": 1803,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "violletleduc",
+   "name": "Eugène Viollet-le-Duc",
+   "year": 1814,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "richardson",
+   "name": "H. H. Richardson",
+   "year": 1838,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "wagner",
+   "name": "Otto Wagner",
+   "year": 1841,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "gaudi",
+   "name": "Antoni Gaudí",
+   "year": 1852,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "sullivan",
+   "name": "Louis Sullivan",
+   "year": 1856,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "wright",
+   "name": "Frank Lloyd Wright",
+   "year": 1867,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "behrens",
+   "name": "Peter Behrens",
+   "year": 1868,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "loos",
+   "name": "Adolf Loos",
+   "year": 1870,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "morgan",
+   "name": "Julia Morgan",
+   "year": 1872,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "perret",
+   "name": "Auguste Perret",
+   "year": 1874,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "gropius",
+   "name": "Walter Gropius",
+   "year": 1883,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "mies",
+   "name": "Ludwig Mies van der Rohe",
+   "year": 1886,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "corbusier",
+   "name": "Le Corbusier",
+   "year": 1887,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "neutra",
+   "name": "Richard Neutra",
+   "year": 1892,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "aalto",
+   "name": "Alvar Aalto",
+   "year": 1898,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "fathy",
+   "name": "Hassan Fathy",
+   "year": 1900,
+   "region": "Africa",
+   "kind": "person"
+  },
+  {
+   "id": "kahn",
+   "name": "Louis Kahn",
+   "year": 1901,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "breuer",
+   "name": "Marcel Breuer",
+   "year": 1902,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "barragan",
+   "name": "Luis Barragán",
+   "year": 1902,
+   "region": "Latin America",
+   "kind": "person"
+  },
+  {
+   "id": "maekawa",
+   "name": "Kunio Maekawa",
+   "year": 1905,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "johnson",
+   "name": "Philip Johnson",
+   "year": 1906,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "niemeyer",
+   "name": "Oscar Niemeyer",
+   "year": 1907,
+   "region": "Latin America",
+   "kind": "person"
+  },
+  {
+   "id": "costa",
+   "name": "Lúcio Costa",
+   "year": 1902,
+   "region": "Latin America",
+   "kind": "person"
+  },
+  {
+   "id": "sakakura",
+   "name": "Junzo Sakakura",
+   "year": 1901,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "tange",
+   "name": "Kenzo Tange",
+   "year": 1913,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "drew",
+   "name": "Jane Drew",
+   "year": 1911,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "fry",
+   "name": "Maxwell Fry",
+   "year": 1899,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "bobardi",
+   "name": "Lina Bo Bardi",
+   "year": 1914,
+   "region": "Latin America",
+   "kind": "person"
+  },
+  {
+   "id": "saarinen",
+   "name": "Eero Saarinen",
+   "year": 1910,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "deSilva",
+   "name": "Minnette de Silva",
+   "year": 1918,
+   "region": "South Asia",
+   "kind": "person"
+  },
+  {
+   "id": "bawa",
+   "name": "Geoffrey Bawa",
+   "year": 1919,
+   "region": "South Asia",
+   "kind": "person"
+  },
+  {
+   "id": "utzon",
+   "name": "Jørn Utzon",
+   "year": 1918,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "rudolph",
+   "name": "Paul Rudolph",
+   "year": 1918,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "pei",
+   "name": "I. M. Pei",
+   "year": 1917,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "venturi",
+   "name": "Robert Venturi",
+   "year": 1925,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "doshi",
+   "name": "B. V. Doshi",
+   "year": 1927,
+   "region": "South Asia",
+   "kind": "person"
+  },
+  {
+   "id": "correa",
+   "name": "Charles Correa",
+   "year": 1930,
+   "region": "South Asia",
+   "kind": "person"
+  },
+  {
+   "id": "maki",
+   "name": "Fumihiko Maki",
+   "year": 1928,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "isozaki",
+   "name": "Arata Isozaki",
+   "year": 1931,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "kurokawa",
+   "name": "Kisho Kurokawa",
+   "year": 1934,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "gehry",
+   "name": "Frank Gehry",
+   "year": 1929,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "rossi",
+   "name": "Aldo Rossi",
+   "year": 1931,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "scottbrown",
+   "name": "Denise Scott Brown",
+   "year": 1931,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "eisenman",
+   "name": "Peter Eisenman",
+   "year": 1932,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "rogers",
+   "name": "Richard Rogers",
+   "year": 1933,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "foster",
+   "name": "Norman Foster",
+   "year": 1935,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "piano",
+   "name": "Renzo Piano",
+   "year": 1937,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "siza",
+   "name": "Álvaro Siza",
+   "year": 1933,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "moneo",
+   "name": "Rafael Moneo",
+   "year": 1937,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "ito",
+   "name": "Toyo Ito",
+   "year": 1941,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "ando",
+   "name": "Tadao Ando",
+   "year": 1941,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "koolhaas",
+   "name": "Rem Koolhaas",
+   "year": 1944,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "tschumi",
+   "name": "Bernard Tschumi",
+   "year": 1944,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "libeskind",
+   "name": "Daniel Libeskind",
+   "year": 1946,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "zumthor",
+   "name": "Peter Zumthor",
+   "year": 1943,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "murcutt",
+   "name": "Glenn Murcutt",
+   "year": 1936,
+   "region": "Oceania",
+   "kind": "person"
+  },
+  {
+   "id": "hadid",
+   "name": "Zaha Hadid",
+   "year": 1950,
+   "region": "Middle East",
+   "kind": "person"
+  },
+  {
+   "id": "sejima",
+   "name": "Kazuyo Sejima",
+   "year": 1956,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "nishizawa",
+   "name": "Ryue Nishizawa",
+   "year": 1966,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "ishigami",
+   "name": "Junya Ishigami",
+   "year": 1974,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "fujimoto",
+   "name": "Sou Fujimoto",
+   "year": 1971,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "wangshu",
+   "name": "Wang Shu",
+   "year": 1963,
+   "region": "East Asia",
+   "kind": "person"
+  },
+  {
+   "id": "kere",
+   "name": "Francis Kéré",
+   "year": 1965,
+   "region": "Africa",
+   "kind": "person"
+  },
+  {
+   "id": "adjaye",
+   "name": "David Adjaye",
+   "year": 1966,
+   "region": "Africa",
+   "kind": "person"
+  },
+  {
+   "id": "ingels",
+   "name": "Bjarke Ingels",
+   "year": 1974,
+   "region": "Europe",
+   "kind": "person"
+  },
+  {
+   "id": "gang",
+   "name": "Jeanne Gang",
+   "year": 1964,
+   "region": "North America",
+   "kind": "person"
+  },
+  {
+   "id": "aravena",
+   "name": "Alejandro Aravena",
+   "year": 1967,
+   "region": "Latin America",
+   "kind": "person"
+  },
+  {
+   "id": "bauhaus",
+   "name": "Bauhaus",
+   "year": 1919,
+   "region": "Europe",
+   "kind": "school"
+  },
+  {
+   "id": "aaschool",
+   "name": "Architectural Association",
+   "year": 1847,
+   "region": "Europe",
+   "kind": "school"
+  },
+  {
+   "id": "harvardgsd",
+   "name": "Harvard GSD",
+   "year": 1936,
+   "region": "North America",
+   "kind": "school"
+  },
+  {
+   "id": "oma",
+   "name": "OMA",
+   "year": 1975,
+   "region": "Europe",
+   "kind": "practice"
+  },
+  {
+   "id": "sanaa",
+   "name": "SANAA",
+   "year": 1995,
+   "region": "East Asia",
+   "kind": "practice"
+  },
+  {
+   "id": "ciam",
+   "name": "CIAM",
+   "year": 1928,
+   "region": "Europe",
+   "kind": "group"
+  },
+  {
+   "id": "metabolism",
+   "name": "Metabolism",
+   "year": 1960,
+   "region": "East Asia",
+   "kind": "group"
+  }
+ ],
+ "edges": [
+  {
+   "from": "wright",
+   "type": "worked_for",
+   "to": "sullivan"
+  },
+  {
+   "from": "gropius",
+   "type": "worked_for",
+   "to": "behrens"
+  },
+  {
+   "from": "mies",
+   "type": "worked_for",
+   "to": "behrens"
+  },
+  {
+   "from": "corbusier",
+   "type": "worked_for",
+   "to": "behrens"
+  },
+  {
+   "from": "corbusier",
+   "type": "worked_for",
+   "to": "perret"
+  },
+  {
+   "from": "neutra",
+   "type": "worked_for",
+   "to": "wright"
+  },
+  {
+   "from": "breuer",
+   "type": "studied_at",
+   "to": "bauhaus"
+  },
+  {
+   "from": "gropius",
+   "type": "founded",
+   "to": "bauhaus"
+  },
+  {
+   "from": "mies",
+   "type": "taught_at",
+   "to": "bauhaus"
+  },
+  {
+   "from": "breuer",
+   "type": "taught_at",
+   "to": "bauhaus"
+  },
+  {
+   "from": "gropius",
+   "type": "taught_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "breuer",
+   "type": "taught_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "johnson",
+   "type": "studied_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "rudolph",
+   "type": "studied_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "pei",
+   "type": "studied_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "maki",
+   "type": "studied_at",
+   "to": "harvardgsd"
+  },
+  {
+   "from": "maekawa",
+   "type": "worked_for",
+   "to": "corbusier"
+  },
+  {
+   "from": "sakakura",
+   "type": "worked_for",
+   "to": "corbusier"
+  },
+  {
+   "from": "doshi",
+   "type": "worked_for",
+   "to": "corbusier"
+  },
+  {
+   "from": "tange",
+   "type": "worked_for",
+   "to": "maekawa"
+  },
+  {
+   "from": "drew",
+   "type": "worked_for",
+   "to": "corbusier"
+  },
+  {
+   "from": "fry",
+   "type": "worked_for",
+   "to": "corbusier"
+  },
+  {
+   "from": "niemeyer",
+   "type": "worked_for",
+   "to": "costa"
+  },
+  {
+   "from": "doshi",
+   "type": "worked_for",
+   "to": "kahn"
+  },
+  {
+   "from": "isozaki",
+   "type": "worked_for",
+   "to": "tange"
+  },
+  {
+   "from": "maki",
+   "type": "member_of",
+   "to": "metabolism"
+  },
+  {
+   "from": "kurokawa",
+   "type": "member_of",
+   "to": "metabolism"
+  },
+  {
+   "from": "corbusier",
+   "type": "member_of",
+   "to": "ciam"
+  },
+  {
+   "from": "gropius",
+   "type": "member_of",
+   "to": "ciam"
+  },
+  {
+   "from": "venturi",
+   "type": "worked_for",
+   "to": "saarinen"
+  },
+  {
+   "from": "venturi",
+   "type": "worked_for",
+   "to": "kahn"
+  },
+  {
+   "from": "utzon",
+   "type": "worked_for",
+   "to": "aalto"
+  },
+  {
+   "from": "moneo",
+   "type": "worked_for",
+   "to": "utzon"
+  },
+  {
+   "from": "piano",
+   "type": "worked_for",
+   "to": "kahn"
+  },
+  {
+   "from": "hadid",
+   "type": "studied_at",
+   "to": "aaschool"
+  },
+  {
+   "from": "koolhaas",
+   "type": "studied_at",
+   "to": "aaschool"
+  },
+  {
+   "from": "libeskind",
+   "type": "worked_for",
+   "to": "eisenman"
+  },
+  {
+   "from": "hadid",
+   "type": "worked_for",
+   "to": "oma"
+  },
+  {
+   "from": "koolhaas",
+   "type": "founded",
+   "to": "oma"
+  },
+  {
+   "from": "ito",
+   "type": "worked_for",
+   "to": "kurokawa"
+  },
+  {
+   "from": "sejima",
+   "type": "worked_for",
+   "to": "ito"
+  },
+  {
+   "from": "nishizawa",
+   "type": "worked_for",
+   "to": "sejima"
+  },
+  {
+   "from": "sejima",
+   "type": "founded",
+   "to": "sanaa"
+  },
+  {
+   "from": "nishizawa",
+   "type": "founded",
+   "to": "sanaa"
+  },
+  {
+   "from": "ishigami",
+   "type": "worked_for",
+   "to": "sejima"
+  },
+  {
+   "from": "ingels",
+   "type": "worked_for",
+   "to": "oma"
+  },
+  {
+   "from": "gang",
+   "type": "worked_for",
+   "to": "oma"
+  },
+  {
+   "from": "gang",
+   "type": "studied_at",
+   "to": "harvardgsd"
+  }
+ ]
+}

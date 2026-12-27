@@ -1,0 +1,16 @@
+name: Refresh data from Wikidata
+on:
+  workflow_dispatch:
+  schedule: [{cron: "0 6 * * 1"}]
+permissions: {contents: write, pull-requests: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/fetch_wikidata.py architecture
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          title: Refresh data from Wikidata
+          branch: data-refresh
+          commit-message: Refresh data from Wikidata
