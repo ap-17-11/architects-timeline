@@ -43,8 +43,6 @@ with sync_playwright() as p:
             with page.expect_download() as d: page.click(f"[data-poster='{theme}']")
             if shots: d.value.save_as(shots / f"{name}-poster{theme}.png")
         page.click("#aboutBtn"); page.wait_for_timeout(1500); snap("about")
-        page.locator("#figure").scroll_into_view_if_needed(); page.wait_for_timeout(800); snap("about2")
-        assert page.locator("#figure svg").count() == 1
         assert not errors, errors
         assert page.evaluate("document.documentElement.scrollWidth") <= w
     browser.close()

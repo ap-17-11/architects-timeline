@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Architecture Atlas</title>
+<title>Architects, Anantha Padmanabhan</title>
 <link rel="preload" href="vendor/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="Architects on a timeline at their birth years, with their buildings at the years they were built.">
 <link rel="icon" href="favicon.svg">
@@ -19,7 +19,7 @@
 <canvas id="field" aria-hidden="true"></canvas>
 <main id="timeline" aria-label="Timeline of architects and their works"><svg id="chart"></svg></main>
 <header>
-  <a class="mark" href="./" aria-label="Architecture Atlas, home"><canvas id="mark" aria-hidden="true"></canvas></a>
+  <a class="name-link" href="./">Anantha Padmanabhan</a>
   <input id="search" list="names" type="search" placeholder="Search a name or building" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
   <button id="viewBtn" class="word">Covers</button>
@@ -52,19 +52,12 @@
 
 <dialog id="about" aria-labelledby="aboutTitle">
   <div class="head"><h2 id="aboutTitle">Architects on a timeline</h2><form method="dialog"><button>Close</button></form></div>
-  <img id="note-art" alt="what did they build?">
   <p>Each architect sits at the year they were born. Lines run from the name to their buildings, each at the year it was finished. Scroll or drag to move, and choose a name for the full list.</p>
-  <h3>Drawing board</h3>
-  <img class="plate" src="assets/brick-bond.jpg" alt="A stepped wall laid in Flemish bond" loading="lazy">
-  <img class="plate" src="assets/plan-contours.png" alt="A rotunda plan drawn as contour lines" loading="lazy">
-  <div id="figure"></div>
-  <h3>Credits</h3>
-  <p>Inspired by Kyle Miller's <a href="https://www.architectureallatonce.com" target="_blank" rel="noopener">Architecture All At Once</a>; no code or data is taken from it.
-  The libraries and guides used are listed in the <a href="https://github.com/ap-17-11/architects-timeline#built-with" target="_blank" rel="noopener">project notes</a>.</p>
+  <p id="status-line"></p>
+  <p>A project by Anantha Padmanabhan.</p>
 </dialog>
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/spectral.min.js"></script>
-<script src="vendor/css-doodle.min.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

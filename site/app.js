@@ -1,8 +1,6 @@
 // Architects at their birth year, their works at the years they were finished.
-import { branches } from './vendor/hairline.js';
 import { contours, getGlassEngine } from './vendor/extras.js';
 import { background } from './background.js';
-import { liquidMark } from './mark.js';
 import { cover, fold } from './grid.js';
 import { layout, x as yearX } from './timeline.js';
 const { gsap, spectral } = window;
@@ -69,13 +67,11 @@ function panel(html) {
   $('panel').hidden = !html; document.body.classList.toggle('reading', !!html);
   $('panel').innerHTML = html ? `<button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>${html}` : '';
 }
-// A tile pattern unique to each architect: the same name always draws the same one.
-const pattern = n => `<css-doodle seed="${esc(n.id)}" aria-hidden="true">@grid: 12x1 / 100% 24px; background: @p(currentColor, currentColor, transparent, var(--highlight)); border-radius: @p(0, 100% 0 0 0, 0 100% 0 0, 50%, 100% 100% 0 0);</css-doodle>`;
 const search = q => `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(q)}`;
 function select(id) {
   const n = byId.get(id), list = works[id] || [];
   selected = id;
-  panel(`<h2>${esc(n.name)}</h2><p>Born ${n.year} · ${esc(n.region)}</p>` + pattern(n) +
+  panel(`<h2>${esc(n.name)}</h2><p>Born ${n.year} · ${esc(n.region)}</p>` +
     (list.length ? `<h3>Works</h3><ul>${list.map(([y,w]) => `<li><time>${y}</time><a href="${search(w)}" target="_blank" rel="noopener">${esc(w)}</a></li>`).join('')}</ul>`
                  : '<p>No works listed yet.</p>') +
     '<p class="links">' + (view() === 'home' ? '<button class="onmap">Show on timeline</button>' : '') +
@@ -135,7 +131,7 @@ async function savePoster(theme) {
     for (const w of b.works) { g.fillStyle = colour; g.fillRect(w.x-3, w.y-3, 7, 7); text(`${w.name} ${w.year}`, w.x+10, w.y+4, ink.fg); }
   }
   text('Architects and what they built', 24, height+66, ink.fg, 40, 700);
-  text(`Architecture Atlas · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata'} · ${new Date().toISOString().slice(0,10)}`, 24, height+98, ink.muted);
+  text(`Anantha Padmanabhan · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata'} · ${new Date().toISOString().slice(0,10)}`, 24, height+98, ink.muted);
   c.toBlob(blob => {
     if (!blob) { $('note').textContent = 'The poster is too large for this device. Zoom out and try again.'; return; }
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'architecture-atlas.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
@@ -145,7 +141,6 @@ async function savePoster(theme) {
 // Theme button, with a Liquid Glass lens over it where WebGL2 is available.
 function paintTheme() {
   $('theme').setAttribute('aria-label', dark() ? 'Switch to light mode' : 'Switch to dark mode');
-  $('note-art').src = `assets/note-${dark() ? 'dark' : 'light'}.svg`;
   field?.theme(); if (plan) render();
 }
 $('theme').addEventListener('click', () => {
@@ -178,7 +173,7 @@ function load(d) {
   $('names').innerHTML = [...people.map(p => p.name), ...new Set(Object.values(works).flat().map(w => w[1]))].map(n => `<option value="${esc(n)}">`).join('');
   $('regions').innerHTML = ORDER.filter(r => people.some(p => p.region === r))
     .map(r => `<button data-region="${r}" aria-pressed="false" style="--c:${PIGMENT[r]}"><i></i>${r}</button>`).join('');
-  $('note').textContent = d.status === 'starter' ? `${people.length} architects, not yet checked against sources` : `${people.length} architects from Wikidata`;
+  $('status-line').textContent = d.status === 'starter' ? `${people.length} architects, not yet checked against sources` : `${people.length} architects from Wikidata`;
   paintTheme(); field?.resize(innerWidth, innerHeight); render();
   goTo(yearX(1860, zoom) - 24, 0);
   const linked = decodeURIComponent(location.hash.slice(1));
@@ -215,9 +210,7 @@ $('regions').addEventListener('click', e => {
 $('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(b.dataset.id); });
 $('viewBtn').addEventListener('click', () => { show(view() === 'home' ? 'timeline' : 'home'); if (selected) select(selected); });
 $('posterMenu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('posterMenu').hidePopover(); savePoster(b.dataset.poster); } });
-let figure;
-$('aboutBtn').addEventListener('click', () => { $('about').showModal(); figure ||= branches($('figure'), {play:!calm, label:'A branching history that rises under the pointer'}); });
-liquidMark($('mark')).catch(err => console.warn('Logo effect unavailable', err));
+$('aboutBtn').addEventListener('click', () => $('about').showModal());
 addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) clear(); });
 addEventListener('resize', () => field?.resize(innerWidth, innerHeight));
 document.fonts.addEventListener('loadingdone', () => plan && render());
