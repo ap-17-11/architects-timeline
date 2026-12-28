@@ -2,7 +2,10 @@
 
 An interactive map of who taught, employed and influenced whom in architecture.
 
-- Readable on a phone: labels never overlap, and tapping a name opens its connections as a list.
+- **Map and Model**: a flat timeline that tips into a 3D drawing, where taller columns have more connections.
+- **Play history**: watch names appear by birth year.
+- **Save poster**: a PNG of the current view.
+- Readable on a phone: tapping a name opens its connections as a list.
 - **Connect two**: the shortest chain between any two entries.
 - Lineage: a person's teachers and employers, then theirs.
 - Wider coverage: inclusion thresholds are set per region in `fields/architecture/field.json`.
@@ -29,6 +32,17 @@ Settings > Pages > Source: GitHub Actions.
 
 Add `fields/<name>/field.json` with its Wikidata occupation IDs, run the importer, and point the site at the new data file.
 The title and data path in `site/` are still architecture-specific.
+
+## Libraries
+
+Copied into `site/vendor/` with their licences, so there is no build step: three.js (MIT), GSAP (GreenSock's no-charge licence),
+Spectral.js (MIT), Hairline (MIT), Space Grotesk (OFL). Design review followed
+[unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky) and [impeccable](https://github.com/pbakaus/impeccable);
+the measured chains borrow from [dimensional-drawing](https://github.com/enesozturk/dimensional-drawing).
+
+## Check
+
+    pip install playwright && python3 scripts/smoke_test.py
 
 ## Credits
 

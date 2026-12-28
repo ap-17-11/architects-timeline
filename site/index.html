@@ -4,21 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Architecture Atlas</title>
-<meta name="claude:search" content="An interactive map of architects, schools and practices by birth year and region. Tap a name to see who taught or employed whom, or connect two names by the shortest chain.">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<meta name="description" content="Who taught, employed and influenced whom in architecture, drawn as a map and a model.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<main id="stage">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <canvas id="map" tabindex="0" aria-label="Architects by birth year and region. Arrow keys move, plus and minus zoom. Search selects a name."></canvas>
+</main>
 <header>
   <h1>Architecture Atlas</h1>
-  <input id="search" list="names" placeholder="Search a name" aria-label="Search" autocomplete="off">
+  <input id="search" list="names" type="search" placeholder="Search" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
   <button id="pathBtn" aria-pressed="false">Connect two</button>
+  <button id="aboutBtn">About</button>
+  <p id="note" role="status"></p>
+  <div id="regions" role="group" aria-label="Regions"></div>
 </header>
-<p id="note" role="status"></p>
-<main><canvas id="map" aria-label="Map of people by birth year and region. Use search to select."></canvas></main>
 <section id="panel" hidden aria-live="polite"></section>
-<script src="app.js"></script>
+<footer>
+  <div class="seg" role="group" aria-label="View">
+    <button id="flatBtn" aria-pressed="true">Map</button><button id="modelBtn" aria-pressed="false">Model</button>
+  </div>
+  <button id="play">Play history</button>
+  <label class="year"><span id="yearOut"></span><input id="year" type="range" aria-label="Show people born up to this year"></label>
+  <button id="poster">Save poster</button>
+</footer>
+<dialog id="about">
+  <div id="figure"></div>
+  <h2>A map of who learned from whom</h2>
+  <p>Left to right is birth year. Each band is a region, coloured as a pigment; a line between two regions mixes theirs.
+  In the model, taller columns have more connections.</p>
+  <p>Built with three.js, GSAP, Spectral.js and Hairline. Set in Space Grotesk. Inspired by Kyle Miller's
+  <a href="https://www.architectureallatonce.com" target="_blank" rel="noopener">Architecture All At Once</a>; no code or data is taken from it.</p>
+  <form method="dialog"><button>Close</button></form>
+</dialog>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/spectral.min.js"></script>
+<script type="module" src="app.js"></script>
 </body>
 </html>
