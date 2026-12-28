@@ -1,0 +1,18 @@
+/* Design tokens taken from cca.qc.ca (Canadian Centre for Architecture), read from its computed styles
+   in December 2026: ultramarine #1d42ac, warm paper #f1efed, yellow #ffe700, 2px outlines, 72px pills,
+   no shadows, type at 14 / 18 / 26 / 54. Variable names follow shadcn/ui. */
+:root{
+  color-scheme:light;
+  --background:#f1efed; --card:#ffffff; --foreground:#04060a; --muted-foreground:#575a66;
+  --primary:#1d42ac; --primary-foreground:#ffffff; --highlight:#ffe700; --ring:#1d42ac; --border:#1d42ac; --rule:#cfcbc6;
+  --field-1:#f1efed; --field-2:#dbe3f4; --field-3:#fbf3bd;
+  --radius:72px; --radius-card:16px; --stroke:2px;
+  --text-sm:14px; --text-base:18px; --text-lg:26px; --text-xl:54px;
+  --sans:'Archivo',system-ui,sans-serif; --serif:'Newsreader',Georgia,serif;
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --background:#040608; --card:#0e121b; --foreground:#f1efed; --muted-foreground:#a7abb8;
+  --primary:#9db2ff; --primary-foreground:#040608; --ring:#ffe700; --border:#5a74c8; --rule:#262b38;
+  --field-1:#040608; --field-2:#0d1a44; --field-3:#1b2030;
+}

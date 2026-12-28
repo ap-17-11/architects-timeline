@@ -2,45 +2,81 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Architecture Atlas</title>
 <meta name="description" content="Who taught, employed and influenced whom in architecture, drawn as a map and a model.">
+<link rel="icon" href="favicon.svg">
+<script>
+  // Set the theme before first paint.
+  let saved; try { saved = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+<link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main id="stage">
+  <canvas id="field" aria-hidden="true"></canvas>
   <canvas id="gl" aria-hidden="true"></canvas>
-  <canvas id="map" tabindex="0" aria-label="Architects by birth year and region. Arrow keys move, plus and minus zoom. Search selects a name."></canvas>
+  <canvas id="map" tabindex="0" aria-label="Architects by birth year and region. Arrow keys move, plus and minus zoom. Use the index or search to select a name."></canvas>
 </main>
 <header>
   <h1>Architecture Atlas</h1>
-  <input id="search" list="names" type="search" placeholder="Search" aria-label="Search" autocomplete="off">
+  <input id="search" list="names" type="search" placeholder="Search a name" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
-  <button id="pathBtn" aria-pressed="false">Connect two</button>
+  <button id="indexBtn">Index</button>
   <button id="aboutBtn">About</button>
+  <button id="theme" class="icon" aria-label="Switch theme"><canvas aria-hidden="true"></canvas>
+    <!-- sun and moon drawn after Looseleaf's icons (MIT) -->
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12.3 4.6 12.1 2.3M17.4 6.8 18.8 5.4M19.6 12.4 21.7 12.6M17.1 17.5 18.3 18.8M12.2 19.6 12.4 21.7M6.9 17.3 5.5 18.5M4.5 11.9 2.4 12.2M7.1 6.8 5.9 5.3"/></svg>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3.9A8.8 8.9 0 1 0 20.4 14 7 7.1 0 0 1 13 3.9Z"/></svg>
+  </button>
   <p id="note" role="status"></p>
-  <div id="regions" role="group" aria-label="Regions"></div>
 </header>
 <section id="panel" hidden aria-live="polite"></section>
 <footer>
   <div class="seg" role="group" aria-label="View">
     <button id="flatBtn" aria-pressed="true">Map</button><button id="modelBtn" aria-pressed="false">Model</button>
   </div>
-  <button id="play">Play history</button>
-  <label class="year"><span id="yearOut"></span><input id="year" type="range" aria-label="Show people born up to this year"></label>
-  <button id="poster">Save poster</button>
+  <button id="pathBtn" aria-pressed="false">Connect two</button>
+  <div class="year"><button id="play">Play</button><input id="year" type="range" aria-label="Show people born up to this year"><span id="yearOut"></span></div>
+  <button popovertarget="posterMenu">Poster</button>
 </footer>
-<dialog id="about">
+<div id="posterMenu" popover>
+  <button data-poster="">As on screen</button><button data-poster="blueprint">Blueprint</button>
+  <button data-poster="noir">Noir</button><button data-poster="warm_beige">Warm beige</button>
+</div>
+
+<dialog id="index" aria-labelledby="indexTitle">
+  <div class="head"><h2 id="indexTitle">Index</h2><form method="dialog"><button>Close</button></form></div>
+  <input id="filter" class="pill" type="search" placeholder="Filter by name" aria-label="Filter the index">
+  <div id="regions" role="group" aria-label="Regions"></div>
+  <ul id="list"></ul>
+  <div id="empty" hidden><p>No name matches. Try fewer letters.</p><pre class="ascii" aria-hidden="true"></pre></div>
+</dialog>
+
+<dialog id="about" aria-labelledby="aboutTitle">
+  <div class="head"><h2 id="aboutTitle">A map of who learned from whom</h2><form method="dialog"><button>Close</button></form></div>
+  <img id="note-art" alt="who taught whom?">
+  <p>Every mark is a person, school, practice or group. A line joins two that taught, employed, founded or influenced one another.</p>
+  <h3>How to read the model</h3>
+  <svg class="read" viewBox="0 0 420 210" role="group" aria-label="Three columns: taller means more connections, further right means born later">
+    <g class="col" tabindex="0" aria-label="Few connections"><polygon points="60,140 90,125 120,140 90,155"/><polygon class="side" points="60,140 90,155 90,175 60,160"/><polygon class="side" points="90,155 120,140 120,160 90,175"/><text x="62" y="195">few links</text></g>
+    <g class="col" tabindex="0" aria-label="Some connections"><polygon points="170,105 200,90 230,105 200,120"/><polygon class="side" points="170,105 200,120 200,175 170,160"/><polygon class="side" points="200,120 230,105 230,160 200,175"/><text x="180" y="195">some</text></g>
+    <g class="col" tabindex="0" aria-label="Many connections"><polygon points="280,45 310,30 340,45 310,60"/><polygon class="side" points="280,45 310,60 310,175 280,160"/><polygon class="side" points="310,60 340,45 340,160 310,175"/><text x="278" y="195">many links</text></g>
+    <line x1="40" y1="14" x2="380" y2="14"/><line x1="380" y1="14" x2="370" y2="9"/><line x1="380" y1="14" x2="370" y2="19"/><text x="40" y="34">born later</text>
+  </svg>
+  <h3>Drawing board</h3>
+  <img class="plate" src="assets/brick-bond.jpg" alt="A stepped wall laid in Flemish bond" loading="lazy">
+  <img class="plate" src="assets/plan-contours.png" alt="A rotunda plan drawn as contour lines" loading="lazy">
   <div id="figure"></div>
-  <h2>A map of who learned from whom</h2>
-  <p>Left to right is birth year. Each band is a region, coloured as a pigment; a line between two regions mixes theirs.
-  In the model, taller columns have more connections.</p>
-  <p>Built with three.js, GSAP, Spectral.js and Hairline. Set in Space Grotesk. Inspired by Kyle Miller's
-  <a href="https://www.architectureallatonce.com" target="_blank" rel="noopener">Architecture All At Once</a>; no code or data is taken from it.</p>
-  <form method="dialog"><button>Close</button></form>
+  <h3>Credits</h3>
+  <p>Inspired by Kyle Miller's <a href="https://www.architectureallatonce.com" target="_blank" rel="noopener">Architecture All At Once</a>; no code or data is taken from it.
+  The libraries and guides used are listed in the <a href="https://github.com/ap-17-11/architects-timeline#built-with" target="_blank" rel="noopener">project notes</a>.</p>
 </dialog>
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/spectral.min.js"></script>
+<script src="vendor/css-doodle.min.js"></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

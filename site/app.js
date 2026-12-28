@@ -1,6 +1,8 @@
 // Field-agnostic: names, regions and links all come from the data file.
 import * as THREE from './vendor/three.module.js';
 import { branches } from './vendor/hairline.js';
+import { contours, getGlassEngine } from './vendor/extras.js';
+import { background } from './background.js';
 const { gsap, spectral } = window;
 
 const WORDS = {worked_for:['Worked for','Employed'], studied_at:['Studied at','Students'], studied_under:['Studied under','Taught'],
@@ -14,6 +16,9 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const time = s => calm ? 0 : s;
 
 const map = $('map'), ctx = map.getContext('2d');
+const field = background($('field'));
+const dark = () => document.documentElement.dataset.theme === 'dark';
+let poster = null; // colours of the poster being drawn, else null
 let renderer = null;
 try { renderer = new THREE.WebGLRenderer({canvas:$('gl'), antialias:true, alpha:true}); } catch { /* 2D dots are drawn instead */ }
 const scene = new THREE.Scene(), world = new THREE.Group(), camera = new THREE.OrthographicCamera(0,1,0,1,-1e5,1e5);
@@ -45,6 +50,10 @@ function pan(dx,dy) {
 }
 
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const ink = () => poster
+  ? {bg:poster.bg, fg:poster.text, muted:poster.road_secondary, line:poster.road_residential, accent:poster.road_motorway}
+  : {bg:css('--background'), fg:css('--foreground'), muted:css('--muted-foreground'), line:css('--rule'), accent:css('--primary')};
+const pigment = region => poster ? poster.road_primary : PIGMENT[region];
 const mixed = (a,b) => a === b ? a : String(spectral.mix([new spectral.Color(a),.5],[new spectral.Color(b),.5]));
 
 let columns, faint, strong, grid;
@@ -58,7 +67,7 @@ function column() {
 function lines(pairs, opacity, segments) {
   const pos = [], col = [];
   for (const [a,b] of pairs) {
-    const A = byId.get(a), B = byId.get(b), ca = PIGMENT[A.region], cb = PIGMENT[B.region];
+    const A = byId.get(a), B = byId.get(b), ca = pigment(A.region), cb = pigment(B.region);
     const stops = [new THREE.Color(ca), new THREE.Color(mixed(ca,cb)), new THREE.Color(cb)];
     const rise = Math.min(220, Math.hypot(B.x-A.x, B.y-A.y)*.18) * Math.sin(view.p);
     const point = i => { const t = i/segments, z = top(A)*(1-t) + top(B)*t + Math.sin(Math.PI*t)*rise;
@@ -85,17 +94,17 @@ const reveal = {t:1};
 let built = '';
 function sync() {
   if (!renderer) return;
-  const f = focus(), bg = new THREE.Color(css('--bg')), dummy = new THREE.Object3D(), c = new THREE.Color();
+  const f = focus(), bg = new THREE.Color(ink().bg), dummy = new THREE.Object3D(), c = new THREE.Color();
   nodes.forEach((n,i) => {
     const w = born(n) ? (n.kind === 'person' ? 7 : 12) / Math.min(1.4, Math.max(.6, view.k)) : 0;
     dummy.position.set(n.x, n.y, 0); dummy.scale.set(w, w, Math.max(.1, top(n))); dummy.updateMatrix();
     columns.setMatrixAt(i, dummy.matrix);
-    c.set(PIGMENT[n.region]); if (f && !f.has(n.id)) c.lerp(bg, .82);
+    c.set(pigment(n.region)); if (f && !f.has(n.id)) c.lerp(bg, .82);
     columns.setColorAt(i, c);
   });
   columns.instanceMatrix.needsUpdate = columns.instanceColor.needsUpdate = true;
   // Rebuild lines only when heights, years or the selection change, not on pan or zoom.
-  const key = [view.p.toFixed(3), Math.floor(show.year), selected, path, matchMedia('(prefers-color-scheme: dark)').matches].join('|');
+  const key = [view.p.toFixed(3), Math.floor(show.year), selected, path, dark(), poster?.name].join('|');
   if (key !== built) {
     built = key;
     for (const l of [faint,strong]) if (l) { world.remove(l); l.geometry.dispose(); l.material.dispose(); }
@@ -124,8 +133,9 @@ function frame() {
 }
 
 function overlay() {
-  const fg = css('--fg'), muted = css('--muted'), line = css('--line'), bg = css('--bg');
-  const font = s => `${s}px 'Space Grotesk', system-ui`;
+  const {fg, muted, line, bg, accent} = ink();
+  const font = s => `500 ${s}px Archivo, system-ui`;
+  ctx.fontStretch = 'semi-condensed';
   ctx.clearRect(0,0,W,H);
   ctx.lineWidth = 1;
   const end = tx(maxYear)+120, start = tx(minYear)-60;
@@ -143,7 +153,7 @@ function overlay() {
     ctx.setLineDash([2,6]); rule(a,b,line); ctx.setLineDash([]);
     ctx.fillStyle = muted; ctx.fillText(year, b[0]-12, b[1]+16);
   }
-  if (!renderer) for (const [a,b] of chain()) rule(at(byId.get(a)), at(byId.get(b)), css('--accent'));
+  if (!renderer) for (const [a,b] of chain()) rule(at(byId.get(a)), at(byId.get(b)), accent);
   const f = focus(), taken = [];
   const shown = nodes.filter(born).map(n => [n, at(n)]).filter(([,[x,y]]) => x > -160 && x < W+20 && y > -20 && y < H+20);
   for (const [,[x,y]] of shown) taken.push([x-5,y-5,x+5,y+5]);
@@ -151,7 +161,7 @@ function overlay() {
   ctx.font = font(13); ctx.lineJoin = 'round';
   let labels = 0;
   for (const [n,[x,y]] of shown) {
-    if (!renderer) { ctx.fillStyle = PIGMENT[n.region]; ctx.fillRect(x-4,y-4,8,8); }
+    if (!renderer) { ctx.fillStyle = pigment(n.region); ctx.fillRect(x-4,y-4,8,8); }
     if ((f && !f.has(n.id)) || labels > 140) continue;
     const w = ctx.measureText(n.name).width;
     for (const [lx,ly] of [[x+9,y+4], [x-9-w,y+4], [x-w/2,y-11], [x-w/2,y+19]]) {
@@ -159,7 +169,7 @@ function overlay() {
       if (taken.some(t => box[0]<t[2] && box[2]>t[0] && box[1]<t[3] && box[3]>t[1])) continue;
       taken.push(box); labels++;
       ctx.strokeStyle = bg; ctx.lineWidth = 3; ctx.strokeText(n.name, lx, ly);
-      ctx.fillStyle = n.id === selected || path?.includes(n.id) ? css('--accent-text') : fg; ctx.fillText(n.name, lx, ly);
+      ctx.fillStyle = n.id === selected || path?.includes(n.id) ? accent : fg; ctx.fillText(n.name, lx, ly);
       ctx.lineWidth = 1; break;
     }
   }
@@ -168,15 +178,15 @@ function overlay() {
 function resize() {
   const d = Math.min(2, devicePixelRatio || 1);
   W = map.clientWidth; H = map.clientHeight; map.width = W*d; map.height = H*d; ctx.setTransform(d,0,0,d,0,0);
-  renderer?.setPixelRatio(d); renderer?.setSize(W,H,false);
+  renderer?.setPixelRatio(d); renderer?.setSize(W,H,false); field?.resize(W,H);
   camera.right = W; camera.bottom = H; camera.updateProjectionMatrix(); draw();
 }
 
 // Frame a set of nodes in the free area left by the header, footer and panel, at the current view angle.
 function frameOn(ids, seconds = .9) {
   const wide = W >= 860, panel = !$('panel').hidden;
-  const free = {l:0, r: wide && panel ? W-360 : W, t: wide ? 140 : document.querySelector('header').offsetHeight,
-                b: !wide && panel ? $('panel').offsetTop : H-90};
+  const free = {l:0, r: wide && panel ? W-360 : W, t: wide ? 120 : document.querySelector('header').offsetHeight,
+                b: !wide && panel ? $('panel').offsetTop : H-140};
   const a = model ? -.42 : 0, p = model ? .95 : 0, c = Math.cos(a), s = Math.sin(a), cp = Math.cos(p), sp = Math.sin(p);
   const pts = ids.map(i => byId.get(i)).map(n => [c*n.x - s*n.y, cp*(s*n.x + c*n.y) - sp*n.h*sp/Math.sin(.95)]);
   const us = pts.map(q => q[0]), vs = pts.map(q => q[1]);
@@ -190,7 +200,7 @@ function frameOn(ids, seconds = .9) {
 }
 function home(seconds) {
   // Phones open on the modern period at a readable scale rather than the whole timeline.
-  const k = Math.max(.45, Math.min(1, (H-240)/size.h));
+  const k = Math.max(.45, Math.min(1, (H-280)/size.h));
   const px = W >= 860 ? tx(maxYear) - (W/2-120)/k : tx(1915);
   gsap.to(view, {px, py: size.h/2 - 25/k, k, duration:time(seconds), ease:'expo.out', overwrite:'auto', onUpdate:draw});
 }
@@ -203,7 +213,7 @@ function setModel(on) {
 
 function setYear(y) { show.year = y; $('year').value = y; $('yearOut').textContent = Math.min(maxYear, Math.floor(y)); draw(); }
 let playing = null;
-function stop() { playing?.kill(); playing = null; $('play').textContent = 'Play history'; }
+function stop() { playing?.kill(); playing = null; $('play').textContent = 'Play'; }
 function play() {
   if (playing) return stop();
   clear(); $('play').textContent = 'Pause';
@@ -231,7 +241,7 @@ function lineage(id) {
 const item = (id, src) => `<li><button data-id="${esc(id)}">${esc(byId.get(id).name)}</button>${src && /^https:\/\//.test(src) ? `<a href="${esc(src)}" target="_blank" rel="noopener">source</a>` : ''}</li>`;
 function panel(html) {
   $('panel').hidden = !html; document.body.classList.toggle('reading', !!html);
-  $('panel').innerHTML = html ? `<button class="close" aria-label="Close">✕</button>${html}` : '';
+  $('panel').innerHTML = html ? `<button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>${html}` : '';
 }
 // Birth-year gaps only mean something between two people.
 function gap(a,b) {
@@ -248,7 +258,8 @@ function select(id) {
     else {
       path = shortest(pathStart, id); selected = null;
       panel(path ? `<h2>${path.length-1} step${path.length === 2 ? '' : 's'} apart</h2><ul>${path.map((p,i) => (i ? step(path[i-1],p) : '') + item(p)).join('')}</ul>`
-                 : '<h2>No connection found</h2><p>Nothing in this data links them yet. Try another name.</p>');
+                 : '<h2>No connection found</h2><p>Nothing in this data links them yet. Try another name.</p><pre class="ascii" aria-hidden="true"></pre>');
+      if (!path) play_ascii($('panel').querySelector('.ascii'));
       pathStart = null; frameOn(path || [id]);
     }
   } else {
@@ -256,30 +267,81 @@ function select(id) {
     const n = byId.get(id), groups = {};
     for (const a of adj.get(id)) (groups[WORDS[a.e.type][a.out?0:1]] ||= []).push(a);
     const gens = lineage(id);
-    panel(`<h2>${esc(n.name)}</h2><p>${n.year} · ${esc(n.region)}</p>` +
+    panel(`<h2>${esc(n.name)}</h2><p>${n.year} · ${esc(n.region)}</p>` + pattern(n) +
       Object.entries(groups).map(([k,v]) => `<h3>${k}</h3><ul>${v.map(a => item(a.id, a.e.source)).join('')}</ul>`).join('') +
-      (gens.length > 1 ? '<h3>Lineage, going back</h3>' + gens.map((g,i) => `<p>${i+1}. ${g.map(x => esc(byId.get(x).name)).join(', ')}</p>`).join('') : ''));
+      (gens.length > 1 ? '<h3>Lineage, going back</h3>' + gens.map((g,i) => `<p>${i+1}. ${g.map(x => esc(byId.get(x).name)).join(', ')}</p>`).join('') : '') +
+      `<p class="links"><a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">Look up on Wikipedia</a>` +
+      (/^Q\d+$/.test(n.id) ? `<a href="https://www.wikidata.org/wiki/${n.id}" target="_blank" rel="noopener">Wikidata record</a>` : '') + '</p>');
+    history.replaceState(null, '', '#' + encodeURIComponent(id));
     frameOn([id, ...adj.get(id).map(a => a.id)]);
   }
   $('panel').scrollTop = 0; drawIn();
 }
-function clear() { selected = path = pathStart = null; panel(''); draw(); }
+function clear() { selected = path = pathStart = null; panel(''); history.replaceState(null, '', location.pathname); draw(); }
+// A tile pattern unique to each entry: the same name always draws the same one.
+const pattern = n => `<css-doodle seed="${esc(n.id)}" aria-hidden="true">@grid: 12x1 / 100% 24px; background: @p(currentColor, currentColor, transparent, var(--highlight)); border-radius: @p(0, 100% 0 0 0, 0 100% 0 0, 50%, 100% 100% 0 0);</css-doodle>`;
+let stopAscii;
+function play_ascii(el) { stopAscii?.(); stopAscii = contours(el); }
 
-function poster() {
-  const s = 2000/Math.max(W,H), c = document.createElement('canvas'), x = c.getContext('2d');
-  const cut = 100*s;
+async function savePoster(theme) {
+  try { poster = theme ? await (await fetch(`assets/${theme}.json`)).json() : null; }
+  catch { $('note').textContent = 'Could not load that poster style. Try again.'; return; }
+  const s = 2000/Math.max(W,H), cut = 100*s, c = document.createElement('canvas'), x = c.getContext('2d');
   c.width = W*s; c.height = H*s - cut + 260;
-  x.fillStyle = css('--bg'); x.fillRect(0,0,c.width,c.height);
+  const {bg, fg, muted} = ink();
+  x.fillStyle = bg; x.fillRect(0,0,c.width,c.height);
   queued = false; frame();               // WebGL must be copied in the same task it is rendered
+  if (!poster && field) x.drawImage($('field'), 0,-cut, W*s, H*s);
   if (renderer) x.drawImage($('gl'), 0,-cut, W*s, H*s);
   x.drawImage(map, 0,-cut, W*s, H*s);
-  const title = path ? `${byId.get(path[0]).name} to ${byId.get(path.at(-1)).name}` : selected ? byId.get(selected).name : region || 'Who learned from whom';
-  x.fillStyle = css('--fg'); x.fillRect(60, H*s-cut+40, c.width-120, 3);
-  x.font = "600 76px 'Space Grotesk', system-ui"; x.fillText(title, 60, H*s-cut+140, c.width-120);
-  x.fillStyle = css('--muted'); x.font = "32px 'Space Grotesk', system-ui";
+  const title = path ? `${byId.get(path[0]).name} to ${byId.get(path.at(-1)).name}` : selected ? byId.get(selected).name : 'Who learned from whom';
+  x.fillStyle = bg; x.fillRect(0, H*s-cut, c.width, 260);
+  x.fillStyle = fg; x.fillRect(60, H*s-cut+40, c.width-120, 3);
+  x.font = "400 80px Newsreader, Georgia"; x.fillText(title, 60, H*s-cut+140, c.width-120);
+  x.fillStyle = muted; x.font = "500 30px Archivo, system-ui";
   x.fillText(`Architecture Atlas · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata'} · ${new Date().toISOString().slice(0,10)}`, 60, H*s-cut+205, c.width-120);
+  poster = null; draw();
   c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'architecture-atlas.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
 }
+
+// Index: every entry, A to Z, filtered by name and region.
+function list() {
+  const q = fold($('filter').value);
+  const rows = [...nodes].sort((a,b) => a.name.localeCompare(b.name)).filter(n => (!region || n.region === region) && fold(n.name).includes(q));
+  $('list').innerHTML = rows.map(n => { const links = adj.get(n.id).length; return `<li><button data-id="${esc(n.id)}"><b>${esc(n.name)}</b><small>${n.year} · ${esc(n.region)}</small><em>${links} link${links === 1 ? '' : 's'}</em></button></li>`; }).join('');
+  $('empty').hidden = rows.length > 0;
+  if (rows.length) { stopAscii?.(); stopAscii = null; } else play_ascii($('empty').querySelector('pre'));
+}
+const fold = s => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
+
+// Theme button, with a Liquid Glass lens over it where WebGL2 is available.
+function paintTheme() {
+  $('theme').setAttribute('aria-label', dark() ? 'Switch to light mode' : 'Switch to dark mode');
+  $('note-art').src = `assets/note-${dark() ? 'dark' : 'light'}.svg`;
+  field?.theme(); built = ''; draw();
+}
+$('theme').addEventListener('click', () => {
+  const next = dark() ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem('theme', next); } catch { /* private window: the choice lasts this visit */ }
+  paintTheme(); glassView && (glassView.dirty = true, glass.wake());
+});
+let glass = null, glassView = null;
+try {
+  glass = getGlassEngine();
+  if (glass) {
+    const button = $('theme'), canvas = button.querySelector('canvas'), pad = 10;
+    glassView = {canvas, ctx:canvas.getContext('2d'), dirty:true, visible:true, step:() => false, lost:() => canvas.remove(),
+      drawn() {}, lens() {
+        const box = button.getBoundingClientRect(), w = box.width, h = box.height;
+        Object.assign(canvas.style, {left:`${-pad-2}px`, top:`${-pad-2}px`, width:`${w+2*pad}px`, height:`${h+2*pad}px`});
+        return {left:-pad-2, top:-pad-2, width:w+2*pad, height:h+2*pad, unit:.6, cx:pad+w/2, cy:pad+h/2, hx:w/2, hy:h/2, radius:h/2, bodyX:0,
+          bevel:12, shadow:.18, shadowSoftness:8, shadowOffset:3, strength:1, color: dark() ? [.06,.08,.15] : [1,1,1], surface: dark() ? [.06,.08,.15] : [1,1,1],
+          edgeClear:.6, border:[1,1,1], borderAlpha: dark() ? .2 : .5, borderWidth:1, cursorLight:true, screenX:box.left, screenY:box.top};
+      }};
+    glass.add(glassView); glass.wake();
+  }
+} catch (err) { console.warn('Glass effect unavailable', err); }
 
 function load(d) {
   data = d;
@@ -308,9 +370,11 @@ function load(d) {
     columns = new THREE.InstancedMesh(column(), new THREE.MeshBasicMaterial({vertexColors:true, side:THREE.DoubleSide}), nodes.length);
     columns.frustumCulled = false; columns.renderOrder = 1; world.add(columns);
   }
-  resize(); home(0); setYear(maxYear+12);
+  paintTheme(); resize(); home(0); setYear(maxYear+12);
   // One opening moment: the modern period assembles itself.
-  if (!calm) { show.year = 1860; playing = gsap.to(show, {year:maxYear+12, duration:3.2, ease:'power2.out', onUpdate:() => setYear(show.year), onComplete:stop}); }
+  const linked = decodeURIComponent(location.hash.slice(1));
+  if (byId.has(linked)) select(linked);
+  else if (!calm) { show.year = 1860; playing = gsap.to(show, {year:maxYear+12, duration:3.2, ease:'power2.out', onUpdate:() => setYear(show.year), onComplete:stop}); }
 }
 
 $('panel').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; b.dataset.id ? select(b.dataset.id) : clear(); });
@@ -320,14 +384,18 @@ $('regions').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   region = region === b.dataset.region ? null : b.dataset.region;
   for (const x of $('regions').children) x.setAttribute('aria-pressed', x.dataset.region === region);
-  clear();
+  list(); clear();
   region ? frameOn(nodes.filter(n => n.region === region).map(n => n.id)) : home(.9);
 });
+$('indexBtn').addEventListener('click', () => { $('index').showModal(); list(); });
+$('filter').addEventListener('input', list);
+$('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('index').close(); select(b.dataset.id); } });
+$('index').addEventListener('close', () => { stopAscii?.(); stopAscii = null; });
 $('flatBtn').addEventListener('click', () => setModel(false));
 $('modelBtn').addEventListener('click', () => setModel(true));
 $('play').addEventListener('click', play);
 $('year').addEventListener('input', e => { stop(); setYear(+e.target.value); });
-$('poster').addEventListener('click', poster);
+$('posterMenu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('posterMenu').hidePopover(); savePoster(b.dataset.poster); } });
 let figure;
 $('aboutBtn').addEventListener('click', () => { $('about').showModal(); figure ||= branches($('figure'), {play:!calm, label:'A branching history that rises under the pointer'}); });
 
@@ -364,9 +432,8 @@ map.addEventListener('keydown', e => {
   if (move) pan(...move); else if (e.key === '+' || e.key === '=') zoom(W/2,H/2,1.25); else if (e.key === '-') zoom(W/2,H/2,.8); else return;
   e.preventDefault(); draw();
 });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !$('about').open) clear(); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) clear(); });
 addEventListener('resize', resize);
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
 document.fonts.addEventListener('loadingdone', draw);
 
 fetch('data/architecture.json').then(r => r.json()).then(load)

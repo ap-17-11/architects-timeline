@@ -33,12 +33,37 @@ Settings > Pages > Source: GitHub Actions.
 Add `fields/<name>/field.json` with its Wikidata occupation IDs, run the importer, and point the site at the new data file.
 The title and data path in `site/` are still architecture-specific.
 
-## Libraries
+## Built with
 
-Copied into `site/vendor/` with their licences, so there is no build step: three.js (MIT), GSAP (GreenSock's no-charge licence),
-Spectral.js (MIT), Hairline (MIT), Space Grotesk (OFL). Design review followed
-[unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky) and [impeccable](https://github.com/pbakaus/impeccable);
-the measured chains borrow from [dimensional-drawing](https://github.com/enesozturk/dimensional-drawing).
+The page has no build step; compiled and copied parts live in `site/vendor/` and `site/assets/` with their licences.
+
+| Repository | What it does here |
+|---|---|
+| [three.js](https://github.com/mrdoob/three.js) | The map and model |
+| [ShaderGradient](https://github.com/ruucm/shadergradient) | Background: its noise and colour mix, ported to plain three.js |
+| [GSAP](https://github.com/greensock/GSAP) | Camera and history animation |
+| [Spectral.js](https://github.com/rvanwijnen/spectral.js) | Line colours mixed like pigment |
+| [Liquid Glass](https://github.com/bilalgursen/liquid-glass) | Theme button |
+| [Looseleaf](https://github.com/kevintngo/looseleaf) | Sun and moon icons, drawn after theirs |
+| [css-doodle](https://github.com/css-doodle/css-doodle) | A tile mark for each entry |
+| [ascii](https://github.com/bas3line/ascii) | Contour map when nothing is found |
+| [Tegaki](https://github.com/gkurt/tegaki) | Handwritten note in About |
+| [Hairline](https://github.com/lucasmarkes/hairline) | Line figure in About |
+| [glsl-studies](https://github.com/gokayfem/glsl-studies) | Flemish bond drawing (rendered still) |
+| [Canvas UI](https://github.com/DavidHDev/canvas-ui) | Rotunda contour drawing (rendered still) |
+| [maptoposter](https://github.com/originalankur/maptoposter) | Poster colour themes |
+
+Used as design guidance only, with no code from them: [unslop](https://github.com/heydamir/unslop) (CC BY 4.0, Damir Sokolovsky),
+[impeccable](https://github.com/pbakaus/impeccable) (also run as a linter), [dimensional-drawing](https://github.com/enesozturk/dimensional-drawing)
+(measured chains), [shadcn/ui](https://github.com/shadcn-ui/ui) (colour variable names), [anatomy](https://github.com/wheresryan22/anatomy)
+(the "how to read the model" figure) and [pixelcore](https://github.com/xikhar/pixelcore) (pixel favicon).
+
+Type is Archivo and Newsreader (OFL). Colours, outlines and type sizes follow [cca.qc.ca](https://www.cca.qc.ca), read from its computed styles;
+its typeface and content are not used.
+
+`site/vendor/extras.js` is `scripts/extras.ts` bundled with esbuild, run beside clones of `ascii` and `liquid-glass` in `refs/`:
+
+    npx esbuild scripts/extras.ts --bundle --format=esm --minify --outfile=site/vendor/extras.js
 
 ## Check
 
