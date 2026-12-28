@@ -1,25 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.61 23.88 459.37 75.31" width="459.37" height="75.31">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12.61 23.88 505.51 76.37" width="505.51" height="76.37">
 <defs>
-<mask id="tk-m0" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 24.81 56.6 L 24.74 57.26 L 24.54 58.55 L 24.29 59.86 L 23.82 61.65 L 23.51 63.48 L 23.21 65.31 L 23.11 66.66 L 23.02 68.02 L 22.92 69.37 L 23.11 70.35 L 23.3 71.34 L 23.64 72.13 L 24.62 72.75 L 25.95 72.79 L 26.57 72.45 L 28.04 71.46 L 28.74 70.65 L 29.44 69.84 L 30.23 68.93 L 31.04 68.14" fill="none" stroke="#fff" stroke-width="8.62" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="34.87 34.87" stroke-dashoffset="35.37"><animate attributeName="stroke-dashoffset" values="35.37;9.62" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.132s" begin="0s" fill="freeze" /></path></mask>
-<mask id="tk-m1" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 36.24 58.47 L 35.66 60.06 L 35.07 61.66 L 34.49 63.25 L 33.98 64.51 L 33.47 65.77 L 32.26 66.95 L 31.04 68.14 L 32.86 67.32 L 33.46 68.39 L 33.8 69.26 L 33.91 70.3 L 34.01 71.33 L 34.58 72.6 L 35.66 73.27 L 37.21 73.38 L 38.56 72.99 L 39.68 72.26 L 40.8 71.52 L 41.93 70.43 L 43.06 69.34 L 43.94 68.22 L 44.82 67.1 L 45.53 66.17 L 46.24 65.24 L 46.79 64.19 L 47.34 63.13 L 47.9 61.7 L 48.3 60.92" fill="none" stroke="#fff" stroke-width="8.72" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48.58 48.58" stroke-dashoffset="49.08"><animate attributeName="stroke-dashoffset" values="49.08;9.72" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.202s" begin="0.282s" fill="freeze" /></path></mask>
-<mask id="tk-m2" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 64.86 38.47 L 64.87 39.55 L 64.63 40.83 L 63.98 42.56 L 63.33 44.29 L 62.68 46.01 L 62.03 47.74 L 61.39 49.47 L 60.74 51.2 L 60.09 52.93 L 59.44 54.66 L 58.79 56.38 L 58.14 58.11 L 57.74 59.54 L 57.27 60.63 L 56.8 61.72 L 56.37 63.31 L 55.94 64.9 L 55.51 66.49 L 55.08 68.08 L 54.65 69.68 L 54.51 71.22 L 54.38 72.76 L 54.22 73.1 L 53.93 73.56 L 53.93 73.56 L 54.22 73.1 L 54.41 72.78 L 55.67 71.91 L 56.93 71.04 L 57.82 69.99 L 58.72 68.94 L 59.61 67.89 L 60.83 66.85 L 62.05 65.81 L 63.27 64.77 L 64.48 63.72 L 65.84 62.82 L 67.2 61.93 L 68.66 61.21 L 69.31 60.78 L 70.4 60.58 L 71.21 60.63 L 71.91 61 L 72.44 61.71 L 72.93 63.18 L 72.85 64.25 L 72.77 65.32 L 72.59 66.83 L 72.42 68.34 L 72.24 69.85 L 72.17 71.26 L 72.69 72.34 L 73.26 72.8 L 73.94 72.98 L 74.77 72.92 L 75.35 72.82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="83.96 83.96" stroke-dashoffset="84.46"><animate attributeName="stroke-dashoffset" values="84.46;9.5" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.388s" begin="0.584s" fill="freeze" /></path></mask>
-<mask id="tk-m3" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 83.66 72.92 L 84.39 74.59 L 85.52 75.69 L 86.09 75.98 L 87.11 76.03 L 88.85 75.64 L 89.85 75.07 L 90.86 74.5 L 91.93 73.68 L 93 72.86 L 94.17 71.59 L 95.34 70.32 L 96.12 69.15 L 96.91 67.99 L 97.72 66.22 L 98.54 64.46 L 98.74 63.39 L 98.95 62.31 L 98.95 61.12 L 98.96 59.93 L 98.66 58.65 L 97.79 57.63 L 96.9 57.17 L 96.35 56.84 L 96.08 56.74 L 94.38 56.88 L 92.52 57.58 L 91.16 58.51 L 90.3 59.3 L 89.44 60.09 L 88.73 60.93 L 88.02 61.77 L 87.41 62.66 L 86.79 63.55 L 86.14 64.78 L 85.49 66.01 L 84.84 67.23 L 84.21 69.08 L 83.96 70.31 L 83.7 71.54 L 83.66 72.92" fill="none" stroke="#fff" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="62.4 62.4" stroke-dashoffset="62.9"><animate attributeName="stroke-dashoffset" values="62.9;9.2" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.277s" begin="1.072s" fill="freeze" /></path></mask>
-<mask id="tk-m4" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 150.15 45.46 L 149.37 46.77 L 148.6 48.08 L 147.95 49.23 L 147.31 50.38 L 146.68 51.94 L 146.19 52.84 L 145.29 54.53 L 144.39 56.22 L 143.49 57.91 L 142.59 59.6 L 142.03 60.73 L 141.55 62.28 L 141.07 63.82 L 140.59 65.36 L 140.11 66.91 L 139.88 68.43 L 139.65 69.95 L 139.43 71.47 L 139.37 73.1 L 139.63 73.95 L 139.89 74.65 L 140.62 75.62 L 142.02 76.42 L 143.19 76.48 L 144.37 76.54 L 146.31 76.32 L 147.3 76.04 L 148.3 75.76 L 149.96 74.86 L 151.61 73.96 L 152.33 73.36" fill="none" stroke="#fff" stroke-width="8.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="54.69 54.69" stroke-dashoffset="55.19"><animate attributeName="stroke-dashoffset" values="55.19;9.12" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.237s" begin="1.499s" fill="freeze" /></path></mask>
-<mask id="tk-m5" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 140.44 54.37 L 142.13 54.58 L 143.33 54.57 L 144.52 54.56 L 146.4 54.4 L 148.29 54.25 L 150.17 54.1 L 152.06 53.95 L 153.94 53.79 L 154.45 53.8 L 154.6 53.8" fill="none" stroke="#fff" stroke-width="7.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.19 23.19" stroke-dashoffset="23.69"><animate attributeName="stroke-dashoffset" values="23.69;8.99" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="1.886s" fill="freeze" /></path></mask>
-<mask id="tk-m6" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 174.49 65.08 L 173.51 65.43 L 173.47 65.44 L 172.29 66.35 L 171.36 67.36 L 170.43 68.37 L 169.5 69.38 L 168.02 70.67 L 166.54 71.95 L 165.06 73.24 L 163.85 73.91 L 162.65 74.58 L 160.94 75.04 L 159.79 74.88 L 158.94 73.9 L 158.69 72.7 L 159.11 71.43 L 159.8 69.87 L 160.49 68.32 L 161.19 67.03 L 161.89 65.74 L 163.04 64.11 L 164.2 62.49 L 164.55 61.92 L 164.78 61.4 L 165.07 61.01 L 166.37 59.61 L 167.68 58.21 L 168.56 57.49 L 169.44 56.77 L 170.57 56.21 L 171.68 56.03 L 172.79 56.44 L 173.67 57.12 L 174.78 58.17 L 175.44 58.99 L 176.1 59.81 L 176.36 60.29 L 176.29 60.66 L 176.02 61.48 L 175.62 62.39 L 175.21 63.31 L 175.21 64.19 L 175.28 65.29 L 175.35 66.38 L 175.42 67.3 L 175.76 68.49 L 176.22 69.54 L 176.69 70.6 L 177.3 71.5 L 177.9 72.41 L 178.8 73.08 L 179.69 73.75 L 180.97 74.18 L 181.72 74.25" fill="none" stroke="#fff" stroke-width="8.57" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="75.99 75.99" stroke-dashoffset="76.49"><animate attributeName="stroke-dashoffset" values="76.49;9.57" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.346s" begin="2.06s" fill="freeze" /></path></mask>
-<mask id="tk-m7" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 193.26 57.19 L 192.83 58.34 L 192.07 59.93 L 191.3 61.53 L 190.77 62.9 L 190.23 64.27 L 189.69 65.64 L 189.31 67.04 L 188.93 68.44 L 188.75 69.91 L 188.56 71.38 L 188.77 72.94 L 189.53 73.9 L 190.52 74.63 L 191.37 74.71 L 191.84 74.6 L 192.88 74.2 L 193.92 73.79 L 194.99 73.06 L 196.06 72.32 L 196.82 71.48 L 197.59 70.65 L 198.73 69.76 L 199.72 69.49" fill="none" stroke="#fff" stroke-width="8.38" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="39.36 39.36" stroke-dashoffset="39.86"><animate attributeName="stroke-dashoffset" values="39.86;9.38" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.156s" begin="2.506s" fill="freeze" /></path></mask>
-<mask id="tk-m8" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 203.51 58.62 L 203.2 60.23 L 202.89 61.85 L 202.43 63.08 L 201.97 64.32 L 201.41 65.6 L 200.84 66.88 L 200.29 68.2 L 200.28 69.46 L 200.27 70.73 L 200.3 72.67 L 200.62 73.82 L 200.94 74.97 L 201.63 75.95 L 202.33 76.93" fill="none" stroke="#fff" stroke-width="8.51" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28.92 28.92" stroke-dashoffset="29.42"><animate attributeName="stroke-dashoffset" values="28.92;9.51" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.101s" begin="2.812s" fill="freeze" /></path></mask>
-<mask id="tk-m9" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 211.36 69.06 L 211.5 67.26 L 211.85 65.85 L 212.19 64.43 L 212.91 62.99 L 213.64 61.54 L 214.69 60.25 L 215.74 58.96 L 216.94 57.91 L 218.14 56.86 L 219.17 56.37 L 220.21 55.87 L 220.9 55.77 L 222.36 55.96 L 223.63 56.77 L 224.62 58.3 L 225.12 59.83 L 225.22 60.83 L 224.8 61.94 L 224.38 63.05 L 223.87 64.12 L 223.25 65.6 L 222.33 66.55 L 221.42 67.51 L 221.23 67.62 L 220.51 68.49 L 220.49 68.65 L 220.7 68.99 L 221.06 69.45 L 221.32 69.75 L 222.04 69.28 L 221.44 69.79 L 221.04 69.46 L 220.62 69.07 L 220.28 68.88 L 220.11 68.91 L 219.2 69.74 L 218.29 70.56 L 216.9 71.39 L 215.72 71.86 L 214.55 71.91 L 213.37 71.96 L 212 71.11 L 211.57 70.22 L 211.36 69.06" fill="none" stroke="#fff" stroke-width="9.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60.59 60.59" stroke-dashoffset="61.09"><animate attributeName="stroke-dashoffset" values="61.09;10.25" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.262s" begin="3.013s" fill="freeze" /></path></mask>
-<mask id="tk-m10" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 208.52 83.81 L 209.31 85.36 L 210.09 86.91 L 210.88 87.77 L 211.8 88.41 L 213.63 89.13 L 215.3 88.9 L 215.97 88.38 L 217.09 87 L 217.75 85.76 L 218.41 84.52 L 219.03 82.71 L 219.64 80.9 L 220.25 79.09 L 220.71 77.51 L 221.16 75.92 L 221.61 74.34 L 222.06 72.75 L 222.51 71.16 L 222.63 70.83 L 223.21 69.97 L 223.5 68.99 L 223.3 67.83 L 222.73 66.87" fill="none" stroke="#fff" stroke-width="8.13" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="42.66 42.66" stroke-dashoffset="43.16"><animate attributeName="stroke-dashoffset" values="42.66;9.13" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.175s" begin="3.425s" fill="freeze" /></path></mask>
-<mask id="tk-m11" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 244.7 38.47 L 244.71 39.55 L 244.47 40.83 L 243.82 42.56 L 243.17 44.29 L 242.52 46.01 L 241.87 47.74 L 241.23 49.47 L 240.58 51.2 L 239.93 52.93 L 239.28 54.66 L 238.63 56.38 L 237.98 58.11 L 237.58 59.54 L 237.11 60.63 L 236.64 61.72 L 236.21 63.31 L 235.78 64.9 L 235.35 66.49 L 234.92 68.08 L 234.49 69.68 L 234.35 71.22 L 234.22 72.76 L 234.06 73.1 L 233.77 73.56 L 233.77 73.56 L 234.06 73.1 L 234.25 72.78 L 235.51 71.91 L 236.77 71.04 L 237.66 69.99 L 238.56 68.94 L 239.45 67.89 L 240.67 66.85 L 241.89 65.81 L 243.11 64.77 L 244.32 63.72 L 245.68 62.82 L 247.04 61.93 L 248.5 61.21 L 249.15 60.78 L 250.24 60.58 L 251.05 60.63 L 251.75 61 L 252.28 61.71 L 252.77 63.18 L 252.69 64.25 L 252.61 65.32 L 252.43 66.83 L 252.26 68.34 L 252.08 69.85 L 252.01 71.26 L 252.53 72.34 L 253.1 72.8 L 253.78 72.98 L 254.61 72.92 L 255.19 72.82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="83.96 83.96" stroke-dashoffset="84.46"><animate attributeName="stroke-dashoffset" values="84.46;9.5" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.388s" begin="3.7s" fill="freeze" /></path></mask>
-<mask id="tk-m12" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 275.4 45.46 L 274.62 46.77 L 273.84 48.08 L 273.2 49.23 L 272.56 50.38 L 271.93 51.94 L 271.44 52.84 L 270.54 54.53 L 269.64 56.22 L 268.74 57.91 L 267.84 59.6 L 267.27 60.73 L 266.8 62.28 L 266.32 63.82 L 265.84 65.36 L 265.36 66.91 L 265.13 68.43 L 264.9 69.95 L 264.67 71.47 L 264.62 73.1 L 264.88 73.95 L 265.14 74.65 L 265.86 75.62 L 267.26 76.42 L 268.44 76.48 L 269.62 76.54 L 271.55 76.32 L 272.55 76.04 L 273.55 75.76 L 275.21 74.86 L 276.86 73.96 L 277.58 73.36" fill="none" stroke="#fff" stroke-width="8.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="54.69 54.69" stroke-dashoffset="55.19"><animate attributeName="stroke-dashoffset" values="55.19;9.12" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.237s" begin="4.188s" fill="freeze" /></path></mask>
-<mask id="tk-m13" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 265.69 54.37 L 267.38 54.58 L 268.57 54.57 L 269.77 54.56 L 271.65 54.4 L 273.54 54.25 L 275.42 54.1 L 277.31 53.95 L 279.19 53.79 L 279.7 53.8 L 279.85 53.8" fill="none" stroke="#fff" stroke-width="7.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.19 23.19" stroke-dashoffset="23.69"><animate attributeName="stroke-dashoffset" values="23.19;8.99" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="4.575s" fill="freeze" /></path></mask>
-<mask id="tk-m14" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 320.62 56.6 L 320.55 57.26 L 320.34 58.55 L 320.1 59.86 L 319.63 61.65 L 319.32 63.48 L 319.01 65.31 L 318.92 66.66 L 318.82 68.02 L 318.73 69.37 L 318.92 70.35 L 319.11 71.34 L 319.44 72.13 L 320.43 72.75 L 321.75 72.79 L 322.38 72.45 L 323.85 71.46 L 324.55 70.65 L 325.25 69.84 L 326.03 68.93 L 326.85 68.14" fill="none" stroke="#fff" stroke-width="8.62" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="34.87 34.87" stroke-dashoffset="35.37"><animate attributeName="stroke-dashoffset" values="35.37;9.62" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.132s" begin="4.799s" fill="freeze" /></path></mask>
-<mask id="tk-m15" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 332.05 58.47 L 331.46 60.06 L 330.88 61.66 L 330.3 63.25 L 329.79 64.51 L 329.28 65.77 L 328.06 66.95 L 326.85 68.14 L 328.66 67.32 L 329.27 68.39 L 329.61 69.26 L 329.71 70.3 L 329.82 71.33 L 330.39 72.6 L 331.47 73.27 L 333.02 73.38 L 334.37 72.99 L 335.49 72.26 L 336.61 71.52 L 337.74 70.43 L 338.87 69.34 L 339.75 68.22 L 340.63 67.1 L 341.34 66.17 L 342.05 65.24 L 342.6 64.19 L 343.15 63.13 L 343.71 61.7 L 344.11 60.92" fill="none" stroke="#fff" stroke-width="8.72" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48.58 48.58" stroke-dashoffset="49.08"><animate attributeName="stroke-dashoffset" values="48.58;9.72" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.202s" begin="5.081s" fill="freeze" /></path></mask>
-<mask id="tk-m16" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 360.67 38.47 L 360.68 39.55 L 360.43 40.83 L 359.79 42.56 L 359.14 44.29 L 358.49 46.01 L 357.84 47.74 L 357.19 49.47 L 356.55 51.2 L 355.9 52.93 L 355.25 54.66 L 354.6 56.38 L 353.95 58.11 L 353.55 59.54 L 353.08 60.63 L 352.61 61.72 L 352.18 63.31 L 351.75 64.9 L 351.32 66.49 L 350.89 68.08 L 350.46 69.68 L 350.32 71.22 L 350.18 72.76 L 350.02 73.1 L 349.74 73.56 L 349.74 73.56 L 350.02 73.1 L 350.22 72.78 L 351.48 71.91 L 352.74 71.04 L 353.63 69.99 L 354.53 68.94 L 355.42 67.89 L 356.64 66.85 L 357.86 65.81 L 359.07 64.77 L 360.29 63.72 L 361.65 62.82 L 363.01 61.93 L 364.47 61.21 L 365.12 60.78 L 366.21 60.58 L 367.02 60.63 L 367.72 61 L 368.24 61.71 L 368.73 63.18 L 368.65 64.25 L 368.58 65.32 L 368.4 66.83 L 368.22 68.34 L 368.05 69.85 L 367.98 71.26 L 368.49 72.34 L 369.07 72.8 L 369.74 72.98 L 370.58 72.92 L 371.16 72.82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="83.96 83.96" stroke-dashoffset="84.46"><animate attributeName="stroke-dashoffset" values="84.46;9.5" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.388s" begin="5.383s" fill="freeze" /></path></mask>
-<mask id="tk-m17" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 379.47 72.92 L 380.2 74.59 L 381.33 75.69 L 381.9 75.98 L 382.91 76.03 L 384.66 75.64 L 385.66 75.07 L 386.67 74.5 L 387.73 73.68 L 388.8 72.86 L 389.98 71.59 L 391.15 70.32 L 391.93 69.15 L 392.71 67.99 L 393.53 66.22 L 394.35 64.46 L 394.55 63.39 L 394.76 62.31 L 394.76 61.12 L 394.76 59.93 L 394.46 58.65 L 393.6 57.63 L 392.71 57.17 L 392.16 56.84 L 391.89 56.74 L 390.19 56.88 L 388.33 57.58 L 386.97 58.51 L 386.11 59.3 L 385.25 60.09 L 384.54 60.93 L 383.83 61.77 L 383.22 62.66 L 382.6 63.55 L 381.95 64.78 L 381.3 66.01 L 380.65 67.23 L 380.02 69.08 L 379.77 70.31 L 379.51 71.54 L 379.47 72.92" fill="none" stroke="#fff" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="62.4 62.4" stroke-dashoffset="62.9"><animate attributeName="stroke-dashoffset" values="62.9;9.2" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.277s" begin="5.871s" fill="freeze" /></path></mask>
-<mask id="tk-m18" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 406.32 57.35 L 405.95 58.52 L 405.57 59.7 L 404.98 61.18 L 404.38 62.66 L 403.79 64.14 L 403.5 65.17 L 403.21 66.2 L 403.01 67.28 L 402.81 68.36 L 402.81 69.9 L 402.81 71.43 L 402.17 72.76 L 402.17 72.76 L 402.17 72.76 L 402.84 71.45 L 404.19 70.46 L 405.53 69.48 L 406.81 68.29 L 408.09 67.11 L 409.36 65.92 L 410.76 64.77 L 412.16 63.63 L 413.48 62.87 L 414.8 62.12 L 415.96 61.79 L 416.88 61.95 L 417.55 62.54 L 417.78 63.2 L 417.58 64.6 L 416.91 66.45 L 416.25 68.31 L 416.03 69.84 L 415.81 71.37 L 415.23 72.3 L 414.64 73.22 L 414.28 73.78 L 414.97 74.47 L 415.9 74.89 L 414.97 74.47 L 414.28 73.78 L 414.64 73.22 L 415.24 72.31 L 415.84 71.39 L 417.2 70.61 L 418.57 69.83 L 419.67 68.86 L 420.76 67.89 L 421.86 66.92 L 423.05 66.03 L 424.24 65.13 L 425.85 64.3 L 426.9 64.07 L 427.27 64.1 L 428.16 64.86 L 428.58 66.21 L 428.63 67.93 L 428.67 69.66 L 428.72 71.38 L 428.98 72.57 L 429.25 73.75 L 430.54 74.72 L 431.91 74.96 L 432.99 74.86" fill="none" stroke="#fff" stroke-width="9.09" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="92.82 92.82" stroke-dashoffset="93.32"><animate attributeName="stroke-dashoffset" values="93.32;10.09" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.431s" begin="6.248s" fill="freeze" /></path></mask>
-<mask id="tk-m19" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="459.37" height="75.31"><path d="M 448.19 45.04 L 447.47 44.47 L 446.85 43.84 L 446.7 43.09 L 446.98 42.03 L 447.26 40.96 L 448.05 39.45 L 448.82 38.44 L 449.58 37.43 L 450.93 36.26 L 451.98 35.66 L 453.03 35.06 L 454.34 34.44 L 455.34 34.22 L 456.53 34.09 L 456.92 34.15 L 458.57 34.25 L 459.5 34.5 L 460.58 35.17 L 461.38 35.94 L 461.72 36.46 L 461.74 37.79 L 461.76 39.13 L 461.78 40.46 L 461.56 41.57 L 461.35 42.68 L 460.81 44.51 L 460.27 46.35 L 459.6 47.63 L 458.93 48.91 L 457.92 50.01 L 456.92 51.1 L 456.15 51.76 L 455.39 52.42 L 454.3 53.29 L 453.22 54.17 L 452.57 54.83 L 451.71 55.48 L 450.85 56.14 L 449.63 57.36 L 448.47 58.95 L 447.32 60.53 L 446.8 61.65 L 446.29 62.76 L 445.84 64.36" fill="none" stroke="#fff" stroke-width="8.41" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="65.92 65.92" stroke-dashoffset="66.42"><animate attributeName="stroke-dashoffset" values="66.42;9.41" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.294s" begin="6.779s" fill="freeze" /></path></mask>
+<mask id="tk-m0" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 24.81 56.6 L 24.74 57.26 L 24.54 58.55 L 24.29 59.86 L 23.82 61.65 L 23.51 63.48 L 23.21 65.31 L 23.11 66.66 L 23.02 68.02 L 22.92 69.37 L 23.11 70.35 L 23.3 71.34 L 23.64 72.13 L 24.62 72.75 L 25.95 72.79 L 26.57 72.45 L 28.04 71.46 L 28.74 70.65 L 29.44 69.84 L 30.23 68.93 L 31.04 68.14" fill="none" stroke="#fff" stroke-width="8.62" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="34.87 34.87" stroke-dashoffset="35.37"><animate attributeName="stroke-dashoffset" values="35.37;9.62" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.132s" begin="0s" fill="freeze" /></path></mask>
+<mask id="tk-m1" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 36.24 58.47 L 35.66 60.06 L 35.07 61.66 L 34.49 63.25 L 33.98 64.51 L 33.47 65.77 L 32.26 66.95 L 31.04 68.14 L 32.86 67.32 L 33.46 68.39 L 33.8 69.26 L 33.91 70.3 L 34.01 71.33 L 34.58 72.6 L 35.66 73.27 L 37.21 73.38 L 38.56 72.99 L 39.68 72.26 L 40.8 71.52 L 41.93 70.43 L 43.06 69.34 L 43.94 68.22 L 44.82 67.1 L 45.53 66.17 L 46.24 65.24 L 46.79 64.19 L 47.34 63.13 L 47.9 61.7 L 48.3 60.92" fill="none" stroke="#fff" stroke-width="8.72" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="48.58 48.58" stroke-dashoffset="49.08"><animate attributeName="stroke-dashoffset" values="49.08;9.72" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.202s" begin="0.282s" fill="freeze" /></path></mask>
+<mask id="tk-m2" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 64.86 38.47 L 64.87 39.55 L 64.63 40.83 L 63.98 42.56 L 63.33 44.29 L 62.68 46.01 L 62.03 47.74 L 61.39 49.47 L 60.74 51.2 L 60.09 52.93 L 59.44 54.66 L 58.79 56.38 L 58.14 58.11 L 57.74 59.54 L 57.27 60.63 L 56.8 61.72 L 56.37 63.31 L 55.94 64.9 L 55.51 66.49 L 55.08 68.08 L 54.65 69.68 L 54.51 71.22 L 54.38 72.76 L 54.22 73.1 L 53.93 73.56 L 53.93 73.56 L 54.22 73.1 L 54.41 72.78 L 55.67 71.91 L 56.93 71.04 L 57.82 69.99 L 58.72 68.94 L 59.61 67.89 L 60.83 66.85 L 62.05 65.81 L 63.27 64.77 L 64.48 63.72 L 65.84 62.82 L 67.2 61.93 L 68.66 61.21 L 69.31 60.78 L 70.4 60.58 L 71.21 60.63 L 71.91 61 L 72.44 61.71 L 72.93 63.18 L 72.85 64.25 L 72.77 65.32 L 72.59 66.83 L 72.42 68.34 L 72.24 69.85 L 72.17 71.26 L 72.69 72.34 L 73.26 72.8 L 73.94 72.98 L 74.77 72.92 L 75.35 72.82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="83.96 83.96" stroke-dashoffset="84.46"><animate attributeName="stroke-dashoffset" values="84.46;9.5" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.388s" begin="0.584s" fill="freeze" /></path></mask>
+<mask id="tk-m3" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 98.71 65.08 L 97.74 65.43 L 97.69 65.44 L 96.51 66.35 L 95.58 67.36 L 94.65 68.37 L 93.72 69.38 L 92.24 70.67 L 90.76 71.95 L 89.28 73.24 L 88.08 73.91 L 86.87 74.58 L 85.16 75.04 L 84.02 74.88 L 83.17 73.9 L 82.91 72.7 L 83.34 71.43 L 84.02 69.87 L 84.71 68.32 L 85.41 67.03 L 86.11 65.74 L 87.27 64.11 L 88.42 62.49 L 88.77 61.92 L 89 61.4 L 89.29 61.01 L 90.6 59.61 L 91.9 58.21 L 92.78 57.49 L 93.66 56.77 L 94.8 56.21 L 95.91 56.03 L 97.02 56.44 L 97.9 57.12 L 99 58.17 L 99.66 58.99 L 100.32 59.81 L 100.58 60.29 L 100.51 60.66 L 100.25 61.48 L 99.84 62.39 L 99.43 63.31 L 99.43 64.19 L 99.5 65.29 L 99.58 66.38 L 99.64 67.3 L 99.98 68.49 L 100.45 69.54 L 100.91 70.6 L 101.52 71.5 L 102.13 72.41 L 103.02 73.08 L 103.91 73.75 L 105.2 74.18 L 105.94 74.25" fill="none" stroke="#fff" stroke-width="8.57" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="75.99 75.99" stroke-dashoffset="76.49"><animate attributeName="stroke-dashoffset" values="76.49;9.57" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.346s" begin="1.072s" fill="freeze" /></path></mask>
+<mask id="tk-m4" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 123.53 45.46 L 122.75 46.77 L 121.97 48.08 L 121.33 49.23 L 120.68 50.38 L 120.05 51.94 L 119.57 52.84 L 118.67 54.53 L 117.77 56.22 L 116.87 57.91 L 115.97 59.6 L 115.4 60.73 L 114.92 62.28 L 114.44 63.82 L 113.97 65.36 L 113.49 66.91 L 113.26 68.43 L 113.03 69.95 L 112.8 71.47 L 112.75 73.1 L 113.01 73.95 L 113.26 74.65 L 113.99 75.62 L 115.39 76.42 L 116.57 76.48 L 117.74 76.54 L 119.68 76.32 L 120.68 76.04 L 121.68 75.76 L 123.33 74.86 L 124.99 73.96 L 125.71 73.36" fill="none" stroke="#fff" stroke-width="8.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="54.69 54.69" stroke-dashoffset="55.19"><animate attributeName="stroke-dashoffset" values="55.19;9.12" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.237s" begin="1.518s" fill="freeze" /></path></mask>
+<mask id="tk-m5" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 113.82 54.37 L 115.51 54.58 L 116.7 54.57 L 117.9 54.56 L 119.78 54.4 L 121.67 54.25 L 123.55 54.1 L 125.43 53.95 L 127.32 53.79 L 127.83 53.8 L 127.98 53.8" fill="none" stroke="#fff" stroke-width="7.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.19 23.19" stroke-dashoffset="23.69"><animate attributeName="stroke-dashoffset" values="23.69;8.99" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="1.905s" fill="freeze" /></path></mask>
+<mask id="tk-m6" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 178.69 68.98 L 177.49 69.16 L 176.51 69.53 L 174.98 70.76 L 173.46 71.98 L 172.47 72.68 L 171.49 73.38 L 170.52 73.82 L 169.55 74.27 L 168.25 74.58 L 166.71 74.57 L 165.54 73.84 L 164.87 72.78 L 164.84 71.38 L 165.3 69.66 L 165.76 67.95 L 166.44 66.47 L 167.12 65 L 167.91 63.9 L 168.7 62.8 L 169.49 61.7 L 170.41 60.8 L 171.33 59.91 L 172.58 59.24 L 173.66 59 L 174.8 59.16 L 175.93 59.32 L 177.2 59.82 L 178.12 60.39 L 178.84 60.78 L 179.86 61.15 L 180.29 61.86 L 180.83 60.16 L 181.36 58.46 L 181.82 56.98 L 182.27 55.5 L 182.73 54.02 L 183.18 52.54 L 183.72 51.12 L 184.26 49.7 L 184.81 48.29 L 185.42 46.69 L 186.02 45.1 L 186.74 43.57 L 187.45 42.04 L 188.16 40.51" fill="none" stroke="#fff" stroke-width="8.71" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="73.56 73.56" stroke-dashoffset="74.06"><animate attributeName="stroke-dashoffset" values="74.06;9.71" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.333s" begin="2.129s" fill="freeze" /></path></mask>
+<mask id="tk-m7" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 180.29 61.86 L 179.93 62.99 L 179.77 64.8 L 179.49 66.18 L 179.21 67.57 L 179.13 69.01 L 179.05 70.44 L 178.96 71.88 L 178.86 73.31 L 178.94 74.74 L 179.01 76.17 L 179.27 77.24 L 179.52 78.3" fill="none" stroke="#fff" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25.83 25.83" stroke-dashoffset="26.33"><animate attributeName="stroke-dashoffset" values="25.83;9.2" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.087s" begin="2.612s" fill="freeze" /></path></mask>
+<mask id="tk-m8" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 196.67 49 L 197.36 48.15 L 197.97 47.14" fill="none" stroke="#fff" stroke-width="8.19" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11.47 11.47" stroke-dashoffset="11.97"><animate attributeName="stroke-dashoffset" values="11.97;9.19" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.012s" begin="2.799s" fill="freeze" /></path></mask>
+<mask id="tk-m9" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 193.87 61.72 L 193.22 63.57 L 192.58 65.43 L 191.94 67.28 L 191.3 69.14 L 190.66 71 L 190.28 72.45 L 189.9 73.9 L 189.8 75.2" fill="none" stroke="#fff" stroke-width="7.96" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.09 23.09" stroke-dashoffset="23.59"><animate attributeName="stroke-dashoffset" values="23.09;8.96" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="2.961s" fill="freeze" /></path></mask>
+<mask id="tk-m10" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 215.81 68.98 L 214.61 69.16 L 213.63 69.53 L 212.1 70.76 L 210.58 71.98 L 209.59 72.68 L 208.61 73.38 L 207.64 73.82 L 206.67 74.27 L 205.37 74.58 L 203.83 74.57 L 202.66 73.84 L 201.99 72.78 L 201.96 71.38 L 202.42 69.66 L 202.88 67.95 L 203.56 66.47 L 204.24 65 L 205.03 63.9 L 205.82 62.8 L 206.61 61.7 L 207.53 60.8 L 208.45 59.91 L 209.7 59.24 L 210.78 59 L 211.92 59.16 L 213.05 59.32 L 214.32 59.82 L 215.24 60.39 L 215.96 60.78 L 216.98 61.15 L 217.41 61.86 L 217.95 60.16 L 218.48 58.46 L 218.94 56.98 L 219.39 55.5 L 219.85 54.02 L 220.3 52.54 L 220.84 51.12 L 221.38 49.7 L 221.93 48.29 L 222.54 46.69 L 223.14 45.1 L 223.86 43.57 L 224.57 42.04 L 225.28 40.51" fill="none" stroke="#fff" stroke-width="8.71" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="73.56 73.56" stroke-dashoffset="74.06"><animate attributeName="stroke-dashoffset" values="74.06;9.71" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.333s" begin="3.135s" fill="freeze" /></path></mask>
+<mask id="tk-m11" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 217.41 61.86 L 217.05 62.99 L 216.89 64.8 L 216.61 66.18 L 216.33 67.57 L 216.25 69.01 L 216.17 70.44 L 216.08 71.88 L 215.98 73.31 L 216.06 74.74 L 216.13 76.17 L 216.39 77.24 L 216.64 78.3" fill="none" stroke="#fff" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25.83 25.83" stroke-dashoffset="26.33"><animate attributeName="stroke-dashoffset" values="25.83;9.2" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.087s" begin="3.618s" fill="freeze" /></path></mask>
+<mask id="tk-m12" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 270.98 45.46 L 270.21 46.77 L 269.43 48.08 L 268.78 49.23 L 268.14 50.38 L 267.51 51.94 L 267.02 52.84 L 266.12 54.53 L 265.22 56.22 L 264.32 57.91 L 263.42 59.6 L 262.86 60.73 L 262.38 62.28 L 261.9 63.82 L 261.42 65.36 L 260.94 66.91 L 260.71 68.43 L 260.49 69.95 L 260.26 71.47 L 260.2 73.1 L 260.47 73.95 L 260.72 74.65 L 261.45 75.62 L 262.85 76.42 L 264.02 76.48 L 265.2 76.54 L 267.14 76.32 L 268.14 76.04 L 269.14 75.76 L 270.79 74.86 L 272.44 73.96 L 273.16 73.36" fill="none" stroke="#fff" stroke-width="8.12" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="54.69 54.69" stroke-dashoffset="55.19"><animate attributeName="stroke-dashoffset" values="55.19;9.12" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.237s" begin="3.855s" fill="freeze" /></path></mask>
+<mask id="tk-m13" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 261.27 54.37 L 262.96 54.58 L 264.16 54.57 L 265.35 54.56 L 267.24 54.4 L 269.12 54.25 L 271.01 54.1 L 272.89 53.95 L 274.78 53.79 L 275.29 53.8 L 275.43 53.8" fill="none" stroke="#fff" stroke-width="7.99" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.19 23.19" stroke-dashoffset="23.69"><animate attributeName="stroke-dashoffset" values="23.69;8.99" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="4.242s" fill="freeze" /></path></mask>
+<mask id="tk-m14" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 291.17 38.47 L 291.18 39.55 L 290.93 40.83 L 290.28 42.56 L 289.63 44.29 L 288.99 46.01 L 288.34 47.74 L 287.69 49.47 L 287.04 51.2 L 286.39 52.93 L 285.74 54.66 L 285.1 56.38 L 284.45 58.11 L 284.04 59.54 L 283.58 60.63 L 283.11 61.72 L 282.68 63.31 L 282.25 64.9 L 281.82 66.49 L 281.39 68.08 L 280.96 69.68 L 280.82 71.22 L 280.68 72.76 L 280.52 73.1 L 280.24 73.56 L 280.24 73.56 L 280.52 73.1 L 280.71 72.78 L 281.97 71.91 L 283.23 71.04 L 284.13 69.99 L 285.02 68.94 L 285.92 67.89 L 287.13 66.85 L 288.35 65.81 L 289.57 64.77 L 290.79 63.72 L 292.15 62.82 L 293.5 61.93 L 294.97 61.21 L 295.62 60.78 L 296.7 60.58 L 297.52 60.63 L 298.22 61 L 298.74 61.71 L 299.23 63.18 L 299.15 64.25 L 299.07 65.32 L 298.9 66.83 L 298.72 68.34 L 298.54 69.85 L 298.47 71.26 L 298.99 72.34 L 299.56 72.8 L 300.24 72.98 L 301.07 72.92 L 301.66 72.82" fill="none" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="83.96 83.96" stroke-dashoffset="84.46"><animate attributeName="stroke-dashoffset" values="84.46;9.5" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.388s" begin="4.416s" fill="freeze" /></path></mask>
+<mask id="tk-m15" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 312.3 63.53 L 313.35 63.96 L 314.38 64.3 L 315.4 64.65 L 316.2 64.88 L 317.61 64.99 L 319.15 64.83 L 320.94 64.04 L 322.11 63.19 L 322.87 62.39 L 323.63 61.59 L 324.29 60.55 L 324.65 59.32 L 324.23 57.81 L 323.29 56.7 L 322.16 56.09 L 320.91 55.89 L 319.36 55.93 L 318.66 56.21 L 317.68 56.69 L 316.74 57.4 L 315.8 58.11 L 315.04 58.89 L 314.28 59.68 L 313.66 60.5 L 313.04 61.33 L 312.47 62.24 L 311.9 63.16 L 311.44 64.46 L 310.95 65.81 L 310.71 67.74 L 310.46 69.66 L 310.62 71.1 L 310.78 72.55 L 311.3 73.47 L 311.82 74.39 L 313.17 75.48 L 314.98 76.03 L 316.91 76.08 L 318.27 75.57 L 319.47 74.77 L 320.67 73.97 L 321.51 73.15 L 321.87 72.74 L 322.05 72.53" fill="none" stroke="#fff" stroke-width="7.92" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="65.46 65.46" stroke-dashoffset="65.96"><animate attributeName="stroke-dashoffset" values="65.96;8.92" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.295s" begin="4.904s" fill="freeze" /></path></mask>
+<mask id="tk-m16" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 333.42 55.44 L 333.55 57.37 L 333.47 58.97 L 333.4 60.57 L 333.32 62.17 L 333.35 63.61 L 333.37 65.05 L 333.4 66.49 L 333.55 67.73 L 333.71 68.97 L 333.99 69.53 L 334.38 71.42 L 334.76 72.39 L 335.39 73.44 L 336.25 74.37" fill="none" stroke="#fff" stroke-width="7.76" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28.41 28.41" stroke-dashoffset="28.91"><animate attributeName="stroke-dashoffset" values="28.91;8.76" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.102s" begin="5.299s" fill="freeze" /></path></mask>
+<mask id="tk-m17" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 346.79 57.21 L 346.09 58.78 L 345.4 60.35 L 344.7 61.91 L 344.03 63.5 L 343.36 65.09 L 342.55 66.83 L 341.74 68.56 L 340.93 70.3 L 340.12 72.04 L 339.31 73.78 L 338.5 75.52 L 337.81 76.96 L 337.11 78.41 L 336.25 79.8 L 335.39 81.2 L 334.54 82.59 L 333.68 83.98 L 332.78 85.2 L 331.88 86.41 L 330.43 87.67 L 328.99 88.93 L 327.46 89.75 L 326.38 89.92 L 325.3 90.1 L 323.53 89.88 L 322.24 89.43 L 321.43 89.02 L 320.85 88.6" fill="none" stroke="#fff" stroke-width="8.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="54.7 54.7" stroke-dashoffset="55.2"><animate attributeName="stroke-dashoffset" values="54.7;9.3" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.236s" begin="5.551s" fill="freeze" /></path></mask>
+<mask id="tk-m18" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 397.7 38.98 L 397.15 40.08 L 396.59 41.18 L 395.88 42.82 L 395.16 44.46 L 394.45 46.1 L 393.74 47.74 L 393.03 49.38 L 392.32 51.02 L 391.59 52.89 L 390.87 54.75 L 390.14 56.61 L 389.83 57.71 L 389.52 58.82 L 388.92 60.39 L 388.32 61.96 L 387.94 63.49 L 387.56 65.01 L 387.51 66.53 L 387.46 68.05 L 387.09 69.01 L 386.71 69.98 L 386.71 69.98 L 387.1 69.02 L 387.49 68.05 L 388.77 67.08 L 390.05 66.11 L 391.17 65.03 L 392.29 63.95 L 393.41 62.87 L 394.81 61.84 L 396.21 60.81 L 397.61 59.78 L 398.93 59.24 L 400.24 58.7 L 401.34 58.59 L 402.43 58.48 L 403.57 58.67 L 404.11 58.97 L 405.06 60.2 L 405.36 61.19 L 405.36 62.38 L 404.99 63.41 L 404.63 64.44 L 404.18 65.07 L 403.28 66.6 L 402.49 67.64 L 401.7 68.68 L 400.71 69.66 L 399.71 70.64 L 398.46 71.57 L 397.2 72.49 L 395.95 73.41 L 394.49 74.23 L 393.03 75.04 L 391.47 75.47 L 389.9 75.9 L 389.3 75.9" fill="none" stroke="#fff" stroke-width="8.94" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90.81 90.81" stroke-dashoffset="91.31"><animate attributeName="stroke-dashoffset" values="91.31;9.94" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.421s" begin="5.937s" fill="freeze" /></path></mask>
+<mask id="tk-m19" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 418.29 57.19 L 417.86 58.34 L 417.09 59.93 L 416.33 61.53 L 415.79 62.9 L 415.25 64.27 L 414.71 65.64 L 414.34 67.04 L 413.96 68.44 L 413.77 69.91 L 413.59 71.38 L 413.8 72.94 L 414.55 73.9 L 415.55 74.63 L 416.39 74.71 L 416.86 74.6 L 417.9 74.2 L 418.94 73.79 L 420.01 73.06 L 421.08 72.32 L 421.85 71.48 L 422.61 70.65 L 423.76 69.76 L 424.75 69.49" fill="none" stroke="#fff" stroke-width="8.38" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="39.36 39.36" stroke-dashoffset="39.86"><animate attributeName="stroke-dashoffset" values="39.86;9.38" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.156s" begin="6.458s" fill="freeze" /></path></mask>
+<mask id="tk-m20" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 428.54 58.62 L 428.23 60.23 L 427.92 61.85 L 427.46 63.08 L 427 64.32 L 426.43 65.6 L 425.87 66.88 L 425.32 68.2 L 425.3 69.46 L 425.29 70.73 L 425.32 72.67 L 425.64 73.82 L 425.96 74.97 L 426.66 75.95 L 427.35 76.93" fill="none" stroke="#fff" stroke-width="8.51" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="28.92 28.92" stroke-dashoffset="29.42"><animate attributeName="stroke-dashoffset" values="28.92;9.51" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.101s" begin="6.764s" fill="freeze" /></path></mask>
+<mask id="tk-m21" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 442.82 49 L 443.5 48.15 L 444.12 47.14" fill="none" stroke="#fff" stroke-width="8.19" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11.47 11.47" stroke-dashoffset="11.97"><animate attributeName="stroke-dashoffset" values="11.97;9.19" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.012s" begin="6.965s" fill="freeze" /></path></mask>
+<mask id="tk-m22" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 440.01 61.72 L 439.37 63.57 L 438.73 65.43 L 438.09 67.28 L 437.44 69.14 L 436.8 71 L 436.42 72.45 L 436.04 73.9 L 435.95 75.2" fill="none" stroke="#fff" stroke-width="7.96" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="23.09 23.09" stroke-dashoffset="23.59"><animate attributeName="stroke-dashoffset" values="23.09;8.96" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.074s" begin="7.127s" fill="freeze" /></path></mask>
+<mask id="tk-m23" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 459.27 39.02 L 459.2 39.62 L 458.88 41.3 L 458.22 42.93 L 457.55 44.55 L 456.89 46.17 L 456.23 47.79 L 455.56 49.41 L 454.88 51.07 L 454.2 52.74 L 453.52 54.4 L 452.84 56.07 L 452.36 57.54 L 451.76 59.03 L 451.67 59.49 L 451.5 59.92 L 451.32 60.51 L 450.99 61.54 L 450.78 61.91 L 450.32 63.18 L 449.79 64.96 L 449.26 66.74 L 448.74 68.52 L 448.21 70.3 L 447.68 72.08 L 447.46 73.71 L 447.24 75.34 L 447.43 77.06" fill="none" stroke="#fff" stroke-width="8.31" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="49.43 49.43" stroke-dashoffset="49.93"><animate attributeName="stroke-dashoffset" values="49.93;9.31" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.209s" begin="7.301s" fill="freeze" /></path></mask>
+<mask id="tk-m24" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 472.77 68.98 L 471.57 69.16 L 470.59 69.53 L 469.06 70.76 L 467.54 71.98 L 466.55 72.68 L 465.57 73.38 L 464.6 73.82 L 463.63 74.27 L 462.33 74.58 L 460.79 74.57 L 459.62 73.84 L 458.95 72.78 L 458.92 71.38 L 459.38 69.66 L 459.84 67.95 L 460.52 66.47 L 461.2 65 L 461.99 63.9 L 462.78 62.8 L 463.57 61.7 L 464.49 60.8 L 465.41 59.91 L 466.66 59.24 L 467.74 59 L 468.88 59.16 L 470.01 59.32 L 471.28 59.82 L 472.2 60.39 L 472.92 60.78 L 473.94 61.15 L 474.37 61.86 L 474.91 60.16 L 475.44 58.46 L 475.9 56.98 L 476.35 55.5 L 476.81 54.02 L 477.26 52.54 L 477.8 51.12 L 478.34 49.7 L 478.89 48.29 L 479.5 46.69 L 480.1 45.1 L 480.82 43.57 L 481.53 42.04 L 482.24 40.51" fill="none" stroke="#fff" stroke-width="8.71" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="73.56 73.56" stroke-dashoffset="74.06"><animate attributeName="stroke-dashoffset" values="74.06;9.71" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.333s" begin="7.61s" fill="freeze" /></path></mask>
+<mask id="tk-m25" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 474.37 61.86 L 474.01 62.99 L 473.85 64.8 L 473.57 66.18 L 473.29 67.57 L 473.21 69.01 L 473.13 70.44 L 473.04 71.88 L 472.94 73.31 L 473.02 74.74 L 473.09 76.17 L 473.35 77.24 L 473.6 78.3" fill="none" stroke="#fff" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="25.83 25.83" stroke-dashoffset="26.33"><animate attributeName="stroke-dashoffset" values="25.83;9.2" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.087s" begin="8.093s" fill="freeze" /></path></mask>
+<mask id="tk-m26" maskUnits="userSpaceOnUse" x="12.61" y="23.88" width="505.51" height="76.37"><path d="M 494.34 45.04 L 493.62 44.47 L 492.99 43.84 L 492.84 43.09 L 493.13 42.03 L 493.41 40.96 L 494.19 39.45 L 494.96 38.44 L 495.73 37.43 L 497.08 36.26 L 498.13 35.66 L 499.17 35.06 L 500.49 34.44 L 501.49 34.22 L 502.68 34.09 L 503.07 34.15 L 504.72 34.25 L 505.64 34.5 L 506.73 35.17 L 507.52 35.94 L 507.86 36.46 L 507.88 37.79 L 507.9 39.13 L 507.92 40.46 L 507.71 41.57 L 507.49 42.68 L 506.95 44.51 L 506.41 46.35 L 505.74 47.63 L 505.07 48.91 L 504.07 50.01 L 503.07 51.1 L 502.3 51.76 L 501.53 52.42 L 500.45 53.29 L 499.37 54.17 L 498.72 54.83 L 497.85 55.48 L 496.99 56.14 L 495.77 57.36 L 494.62 58.95 L 493.46 60.53 L 492.95 61.65 L 492.44 62.76 L 491.99 64.36" fill="none" stroke="#fff" stroke-width="8.41" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="65.92 65.92" stroke-dashoffset="66.42"><animate attributeName="stroke-dashoffset" values="66.42;9.41" keyTimes="0;1" calcMode="spline" keySplines="0.3333 0.6667 0.6667 1" dur="0.294s" begin="8.28s" fill="freeze" /></path></mask>
 </defs>
 <g mask="url(#tk-m0)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
 <line x1="24.81" y1="56.6" x2="24.74" y2="57.26" stroke-width="3.15" />
@@ -138,655 +145,719 @@
 <ellipse cx="53.34" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 53.34 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="0.6966s" fill="freeze" /></ellipse>
 <ellipse cx="76.18" cy="72.7" rx="1.64" ry="0.72" transform="rotate(-7.96 76.18 72.7)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="0.972s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m3)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="83.66" y1="72.92" x2="84.39" y2="74.59" stroke-width="3.41" />
-<line x1="84.39" y1="74.59" x2="85.52" y2="75.69" stroke-width="3.3" />
-<line x1="85.52" y1="75.69" x2="86.09" y2="75.98" stroke-width="3.38" />
-<line x1="86.09" y1="75.98" x2="87.11" y2="76.03" stroke-width="3.31" />
-<line x1="87.11" y1="76.03" x2="88.85" y2="75.64" stroke-width="3.09" />
-<line x1="88.85" y1="75.64" x2="89.85" y2="75.07" stroke-width="2.98" />
-<line x1="89.85" y1="75.07" x2="90.86" y2="74.5" stroke-width="2.96" />
-<line x1="90.86" y1="74.5" x2="91.93" y2="73.68" stroke-width="3.03" />
-<line x1="91.93" y1="73.68" x2="93" y2="72.86" stroke-width="3.19" />
-<line x1="93" y1="72.86" x2="94.17" y2="71.59" stroke-width="3.33" />
-<line x1="94.17" y1="71.59" x2="95.34" y2="70.32" stroke-width="3.43" />
-<line x1="95.34" y1="70.32" x2="96.12" y2="69.15" stroke-width="3.51" />
-<line x1="96.12" y1="69.15" x2="96.91" y2="67.99" stroke-width="3.55" />
-<line x1="96.91" y1="67.99" x2="97.72" y2="66.22" stroke-width="3.63" />
-<line x1="97.72" y1="66.22" x2="98.54" y2="64.46" stroke-width="3.73" />
-<line x1="98.54" y1="64.46" x2="98.74" y2="63.39" stroke-width="3.77" />
-<line x1="98.74" y1="63.39" x2="98.95" y2="62.31" stroke-width="3.76" />
-<line x1="98.95" y1="62.31" x2="98.95" y2="61.12" stroke-width="3.77" />
-<line x1="98.95" y1="61.12" x2="98.96" y2="59.93" stroke-width="3.79" />
-<line x1="98.96" y1="59.93" x2="98.66" y2="58.65" stroke-width="3.8" />
-<line x1="98.66" y1="58.65" x2="97.79" y2="57.63" stroke-width="3.72" />
-<line x1="97.79" y1="57.63" x2="96.9" y2="57.17" stroke-width="3.61" />
-<line x1="96.9" y1="57.17" x2="96.35" y2="56.84" stroke-width="3.65" />
-<line x1="96.35" y1="56.84" x2="96.08" y2="56.74" stroke-width="3.86" />
-<line x1="96.08" y1="56.74" x2="94.38" y2="56.88" stroke-width="3.87" />
-<line x1="94.38" y1="56.88" x2="92.52" y2="57.58" stroke-width="3.73" />
-<line x1="92.52" y1="57.58" x2="91.16" y2="58.51" stroke-width="3.73" />
-<line x1="91.16" y1="58.51" x2="90.3" y2="59.3" stroke-width="3.8" />
-<line x1="90.3" y1="59.3" x2="89.44" y2="60.09" stroke-width="3.87" />
-<line x1="89.44" y1="60.09" x2="88.73" y2="60.93" stroke-width="3.93" />
-<line x1="88.73" y1="60.93" x2="88.02" y2="61.77" stroke-width="3.98" />
-<line x1="88.02" y1="61.77" x2="87.41" y2="62.66" stroke-width="4.05" />
-<line x1="87.41" y1="62.66" x2="86.79" y2="63.55" stroke-width="4.14" />
-<line x1="86.79" y1="63.55" x2="86.14" y2="64.78" stroke-width="4.19" />
-<line x1="86.14" y1="64.78" x2="85.49" y2="66.01" stroke-width="4.19" />
-<line x1="85.49" y1="66.01" x2="84.84" y2="67.23" stroke-width="4.2" />
-<line x1="84.84" y1="67.23" x2="84.21" y2="69.08" stroke-width="3.97" />
-<line x1="84.21" y1="69.08" x2="83.96" y2="70.31" stroke-width="3.67" />
-<line x1="83.96" y1="70.31" x2="83.7" y2="71.54" stroke-width="3.53" />
-<line x1="83.7" y1="71.54" x2="83.66" y2="72.92" stroke-width="3.51" />
+<line x1="98.71" y1="65.08" x2="97.74" y2="65.43" stroke-width="4.57" />
+<line x1="97.74" y1="65.43" x2="97.69" y2="65.44" stroke-width="3.64" />
+<line x1="97.69" y1="65.44" x2="96.51" y2="66.35" stroke-width="3.62" />
+<line x1="96.51" y1="66.35" x2="95.58" y2="67.36" stroke-width="3.67" />
+<line x1="95.58" y1="67.36" x2="94.65" y2="68.37" stroke-width="3.74" />
+<line x1="94.65" y1="68.37" x2="93.72" y2="69.38" stroke-width="3.81" />
+<line x1="93.72" y1="69.38" x2="92.24" y2="70.67" stroke-width="3.83" />
+<line x1="92.24" y1="70.67" x2="90.76" y2="71.95" stroke-width="3.8" />
+<line x1="90.76" y1="71.95" x2="89.28" y2="73.24" stroke-width="3.78" />
+<line x1="89.28" y1="73.24" x2="88.08" y2="73.91" stroke-width="3.79" />
+<line x1="88.08" y1="73.91" x2="86.87" y2="74.58" stroke-width="3.85" />
+<line x1="86.87" y1="74.58" x2="85.16" y2="75.04" stroke-width="3.94" />
+<line x1="85.16" y1="75.04" x2="84.02" y2="74.88" stroke-width="4.05" />
+<line x1="84.02" y1="74.88" x2="83.17" y2="73.9" stroke-width="3.92" />
+<line x1="83.17" y1="73.9" x2="82.91" y2="72.7" stroke-width="3.69" />
+<line x1="82.91" y1="72.7" x2="83.34" y2="71.43" stroke-width="3.63" />
+<line x1="83.34" y1="71.43" x2="84.02" y2="69.87" stroke-width="3.65" />
+<line x1="84.02" y1="69.87" x2="84.71" y2="68.32" stroke-width="3.67" />
+<line x1="84.71" y1="68.32" x2="85.41" y2="67.03" stroke-width="3.72" />
+<line x1="85.41" y1="67.03" x2="86.11" y2="65.74" stroke-width="3.8" />
+<line x1="86.11" y1="65.74" x2="87.27" y2="64.11" stroke-width="3.77" />
+<line x1="87.27" y1="64.11" x2="88.42" y2="62.49" stroke-width="3.63" />
+<line x1="88.42" y1="62.49" x2="88.77" y2="61.92" stroke-width="3.57" />
+<line x1="88.77" y1="61.92" x2="89" y2="61.4" stroke-width="3.76" />
+<line x1="89" y1="61.4" x2="89.29" y2="61.01" stroke-width="3.95" />
+<line x1="89.29" y1="61.01" x2="90.6" y2="59.61" stroke-width="3.92" />
+<line x1="90.6" y1="59.61" x2="91.9" y2="58.21" stroke-width="3.85" />
+<line x1="91.9" y1="58.21" x2="92.78" y2="57.49" stroke-width="3.8" />
+<line x1="92.78" y1="57.49" x2="93.66" y2="56.77" stroke-width="3.79" />
+<line x1="93.66" y1="56.77" x2="94.8" y2="56.21" stroke-width="3.78" />
+<line x1="94.8" y1="56.21" x2="95.91" y2="56.03" stroke-width="3.78" />
+<line x1="95.91" y1="56.03" x2="97.02" y2="56.44" stroke-width="3.6" />
+<line x1="97.02" y1="56.44" x2="97.9" y2="57.12" stroke-width="3.29" />
+<line x1="97.9" y1="57.12" x2="99" y2="58.17" stroke-width="3.21" />
+<line x1="99" y1="58.17" x2="99.66" y2="58.99" stroke-width="3.37" />
+<line x1="99.66" y1="58.99" x2="100.32" y2="59.81" stroke-width="3.61" />
+<line x1="100.32" y1="59.81" x2="100.58" y2="60.29" stroke-width="4.02" />
+<line x1="100.58" y1="60.29" x2="100.51" y2="60.66" stroke-width="4.21" />
+<line x1="100.51" y1="60.66" x2="100.25" y2="61.48" stroke-width="4.11" />
+<line x1="100.25" y1="61.48" x2="99.84" y2="62.39" stroke-width="4.23" />
+<line x1="99.84" y1="62.39" x2="99.43" y2="63.31" stroke-width="4.48" />
+<line x1="99.43" y1="63.31" x2="99.43" y2="64.19" stroke-width="4.43" />
+<line x1="99.43" y1="64.19" x2="99.5" y2="65.29" stroke-width="4.09" />
+<line x1="99.5" y1="65.29" x2="99.58" y2="66.38" stroke-width="3.76" />
+<line x1="99.58" y1="66.38" x2="99.64" y2="67.3" stroke-width="3.67" />
+<line x1="99.64" y1="67.3" x2="99.98" y2="68.49" stroke-width="3.66" />
+<line x1="99.98" y1="68.49" x2="100.45" y2="69.54" stroke-width="3.5" />
+<line x1="100.45" y1="69.54" x2="100.91" y2="70.6" stroke-width="3.34" />
+<line x1="100.91" y1="70.6" x2="101.52" y2="71.5" stroke-width="3.23" />
+<line x1="101.52" y1="71.5" x2="102.13" y2="72.41" stroke-width="3.16" />
+<line x1="102.13" y1="72.41" x2="103.02" y2="73.08" stroke-width="3.15" />
+<line x1="103.02" y1="73.08" x2="103.91" y2="73.75" stroke-width="3.19" />
+<line x1="103.91" y1="73.75" x2="105.2" y2="74.18" stroke-width="3.15" />
+<line x1="105.2" y1="74.18" x2="105.94" y2="74.25" stroke-width="2.98" />
 </g>
+<ellipse cx="97.38" cy="64.28" rx="1.2" ry="1.1" transform="rotate(-107.2 97.38 64.28)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.0747s" fill="freeze" /></ellipse>
+<ellipse cx="101.82" cy="59.97" rx="1.28" ry="0.97" transform="rotate(-14.27 101.82 59.97)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.2415s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m4)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="150.15" y1="45.46" x2="149.37" y2="46.77" stroke-width="4.01" />
-<line x1="149.37" y1="46.77" x2="148.6" y2="48.08" stroke-width="4.11" />
-<line x1="148.6" y1="48.08" x2="147.95" y2="49.23" stroke-width="4.12" />
-<line x1="147.95" y1="49.23" x2="147.31" y2="50.38" stroke-width="4.06" />
-<line x1="147.31" y1="50.38" x2="146.68" y2="51.94" stroke-width="4.11" />
-<line x1="146.68" y1="51.94" x2="146.19" y2="52.84" stroke-width="4.09" />
-<line x1="146.19" y1="52.84" x2="145.29" y2="54.53" stroke-width="3.97" />
-<line x1="145.29" y1="54.53" x2="144.39" y2="56.22" stroke-width="3.91" />
-<line x1="144.39" y1="56.22" x2="143.49" y2="57.91" stroke-width="3.84" />
-<line x1="143.49" y1="57.91" x2="142.59" y2="59.6" stroke-width="3.78" />
-<line x1="142.59" y1="59.6" x2="142.03" y2="60.73" stroke-width="3.71" />
-<line x1="142.03" y1="60.73" x2="141.55" y2="62.28" stroke-width="3.73" />
-<line x1="141.55" y1="62.28" x2="141.07" y2="63.82" stroke-width="3.83" />
-<line x1="141.07" y1="63.82" x2="140.59" y2="65.36" stroke-width="3.93" />
-<line x1="140.59" y1="65.36" x2="140.11" y2="66.91" stroke-width="4.04" />
-<line x1="140.11" y1="66.91" x2="139.88" y2="68.43" stroke-width="4.02" />
-<line x1="139.88" y1="68.43" x2="139.65" y2="69.95" stroke-width="3.88" />
-<line x1="139.65" y1="69.95" x2="139.43" y2="71.47" stroke-width="3.74" />
-<line x1="139.43" y1="71.47" x2="139.37" y2="73.1" stroke-width="3.59" />
-<line x1="139.37" y1="73.1" x2="139.63" y2="73.95" stroke-width="3.34" />
-<line x1="139.63" y1="73.95" x2="139.89" y2="74.65" stroke-width="3.16" />
-<line x1="139.89" y1="74.65" x2="140.62" y2="75.62" stroke-width="3.24" />
-<line x1="140.62" y1="75.62" x2="142.02" y2="76.42" stroke-width="3.51" />
-<line x1="142.02" y1="76.42" x2="143.19" y2="76.48" stroke-width="3.71" />
-<line x1="143.19" y1="76.48" x2="144.37" y2="76.54" stroke-width="3.69" />
-<line x1="144.37" y1="76.54" x2="146.31" y2="76.32" stroke-width="3.58" />
-<line x1="146.31" y1="76.32" x2="147.3" y2="76.04" stroke-width="3.4" />
-<line x1="147.3" y1="76.04" x2="148.3" y2="75.76" stroke-width="3.22" />
-<line x1="148.3" y1="75.76" x2="149.96" y2="74.86" stroke-width="3.07" />
-<line x1="149.96" y1="74.86" x2="151.61" y2="73.96" stroke-width="2.93" />
-<line x1="151.61" y1="73.96" x2="152.33" y2="73.36" stroke-width="2.61" />
+<line x1="123.53" y1="45.46" x2="122.75" y2="46.77" stroke-width="4.01" />
+<line x1="122.75" y1="46.77" x2="121.97" y2="48.08" stroke-width="4.11" />
+<line x1="121.97" y1="48.08" x2="121.33" y2="49.23" stroke-width="4.12" />
+<line x1="121.33" y1="49.23" x2="120.68" y2="50.38" stroke-width="4.06" />
+<line x1="120.68" y1="50.38" x2="120.05" y2="51.94" stroke-width="4.11" />
+<line x1="120.05" y1="51.94" x2="119.57" y2="52.84" stroke-width="4.09" />
+<line x1="119.57" y1="52.84" x2="118.67" y2="54.53" stroke-width="3.97" />
+<line x1="118.67" y1="54.53" x2="117.77" y2="56.22" stroke-width="3.91" />
+<line x1="117.77" y1="56.22" x2="116.87" y2="57.91" stroke-width="3.84" />
+<line x1="116.87" y1="57.91" x2="115.97" y2="59.6" stroke-width="3.78" />
+<line x1="115.97" y1="59.6" x2="115.4" y2="60.73" stroke-width="3.71" />
+<line x1="115.4" y1="60.73" x2="114.92" y2="62.28" stroke-width="3.73" />
+<line x1="114.92" y1="62.28" x2="114.44" y2="63.82" stroke-width="3.83" />
+<line x1="114.44" y1="63.82" x2="113.97" y2="65.36" stroke-width="3.93" />
+<line x1="113.97" y1="65.36" x2="113.49" y2="66.91" stroke-width="4.04" />
+<line x1="113.49" y1="66.91" x2="113.26" y2="68.43" stroke-width="4.02" />
+<line x1="113.26" y1="68.43" x2="113.03" y2="69.95" stroke-width="3.88" />
+<line x1="113.03" y1="69.95" x2="112.8" y2="71.47" stroke-width="3.74" />
+<line x1="112.8" y1="71.47" x2="112.75" y2="73.1" stroke-width="3.59" />
+<line x1="112.75" y1="73.1" x2="113.01" y2="73.95" stroke-width="3.34" />
+<line x1="113.01" y1="73.95" x2="113.26" y2="74.65" stroke-width="3.16" />
+<line x1="113.26" y1="74.65" x2="113.99" y2="75.62" stroke-width="3.24" />
+<line x1="113.99" y1="75.62" x2="115.39" y2="76.42" stroke-width="3.51" />
+<line x1="115.39" y1="76.42" x2="116.57" y2="76.48" stroke-width="3.71" />
+<line x1="116.57" y1="76.48" x2="117.74" y2="76.54" stroke-width="3.69" />
+<line x1="117.74" y1="76.54" x2="119.68" y2="76.32" stroke-width="3.58" />
+<line x1="119.68" y1="76.32" x2="120.68" y2="76.04" stroke-width="3.4" />
+<line x1="120.68" y1="76.04" x2="121.68" y2="75.76" stroke-width="3.22" />
+<line x1="121.68" y1="75.76" x2="123.33" y2="74.86" stroke-width="3.07" />
+<line x1="123.33" y1="74.86" x2="124.99" y2="73.96" stroke-width="2.93" />
+<line x1="124.99" y1="73.96" x2="125.71" y2="73.36" stroke-width="2.61" />
 </g>
-<ellipse cx="150.81" cy="45.2" rx="1.7" ry="1.59" transform="rotate(-21.2 150.81 45.2)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.499s" fill="freeze" /></ellipse>
-<ellipse cx="152.68" cy="72.46" rx="0.97" ry="0.71" transform="rotate(-69.1 152.68 72.46)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.736s" fill="freeze" /></ellipse>
+<ellipse cx="124.19" cy="45.2" rx="1.7" ry="1.59" transform="rotate(-21.2 124.19 45.2)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.518s" fill="freeze" /></ellipse>
+<ellipse cx="126.05" cy="72.46" rx="0.97" ry="0.71" transform="rotate(-69.1 126.05 72.46)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.755s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m5)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="140.44" y1="54.37" x2="142.13" y2="54.58" stroke-width="3.53" />
-<line x1="142.13" y1="54.58" x2="143.33" y2="54.57" stroke-width="3.79" />
-<line x1="143.33" y1="54.57" x2="144.52" y2="54.56" stroke-width="3.83" />
-<line x1="144.52" y1="54.56" x2="146.4" y2="54.4" stroke-width="3.87" />
-<line x1="146.4" y1="54.4" x2="148.29" y2="54.25" stroke-width="3.9" />
-<line x1="148.29" y1="54.25" x2="150.17" y2="54.1" stroke-width="3.93" />
-<line x1="150.17" y1="54.1" x2="152.06" y2="53.95" stroke-width="3.96" />
-<line x1="152.06" y1="53.95" x2="153.94" y2="53.79" stroke-width="3.99" />
-<line x1="153.94" y1="53.79" x2="154.45" y2="53.8" stroke-width="3.95" />
-<line x1="154.45" y1="53.8" x2="154.6" y2="53.8" stroke-width="3.76" />
+<line x1="113.82" y1="54.37" x2="115.51" y2="54.58" stroke-width="3.53" />
+<line x1="115.51" y1="54.58" x2="116.7" y2="54.57" stroke-width="3.79" />
+<line x1="116.7" y1="54.57" x2="117.9" y2="54.56" stroke-width="3.83" />
+<line x1="117.9" y1="54.56" x2="119.78" y2="54.4" stroke-width="3.87" />
+<line x1="119.78" y1="54.4" x2="121.67" y2="54.25" stroke-width="3.9" />
+<line x1="121.67" y1="54.25" x2="123.55" y2="54.1" stroke-width="3.93" />
+<line x1="123.55" y1="54.1" x2="125.43" y2="53.95" stroke-width="3.96" />
+<line x1="125.43" y1="53.95" x2="127.32" y2="53.79" stroke-width="3.99" />
+<line x1="127.32" y1="53.79" x2="127.83" y2="53.8" stroke-width="3.95" />
+<line x1="127.83" y1="53.8" x2="127.98" y2="53.8" stroke-width="3.76" />
 </g>
-<ellipse cx="155.35" cy="54.64" rx="1.13" ry="1.08" transform="rotate(48.53 155.35 54.64)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.96s" fill="freeze" /></ellipse>
+<ellipse cx="128.73" cy="54.64" rx="1.13" ry="1.08" transform="rotate(48.53 128.73 54.64)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="1.979s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m6)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="174.49" y1="65.08" x2="173.51" y2="65.43" stroke-width="4.57" />
-<line x1="173.51" y1="65.43" x2="173.47" y2="65.44" stroke-width="3.64" />
-<line x1="173.47" y1="65.44" x2="172.29" y2="66.35" stroke-width="3.62" />
-<line x1="172.29" y1="66.35" x2="171.36" y2="67.36" stroke-width="3.67" />
-<line x1="171.36" y1="67.36" x2="170.43" y2="68.37" stroke-width="3.74" />
-<line x1="170.43" y1="68.37" x2="169.5" y2="69.38" stroke-width="3.81" />
-<line x1="169.5" y1="69.38" x2="168.02" y2="70.67" stroke-width="3.83" />
-<line x1="168.02" y1="70.67" x2="166.54" y2="71.95" stroke-width="3.8" />
-<line x1="166.54" y1="71.95" x2="165.06" y2="73.24" stroke-width="3.78" />
-<line x1="165.06" y1="73.24" x2="163.85" y2="73.91" stroke-width="3.79" />
-<line x1="163.85" y1="73.91" x2="162.65" y2="74.58" stroke-width="3.85" />
-<line x1="162.65" y1="74.58" x2="160.94" y2="75.04" stroke-width="3.94" />
-<line x1="160.94" y1="75.04" x2="159.79" y2="74.88" stroke-width="4.05" />
-<line x1="159.79" y1="74.88" x2="158.94" y2="73.9" stroke-width="3.92" />
-<line x1="158.94" y1="73.9" x2="158.69" y2="72.7" stroke-width="3.69" />
-<line x1="158.69" y1="72.7" x2="159.11" y2="71.43" stroke-width="3.63" />
-<line x1="159.11" y1="71.43" x2="159.8" y2="69.87" stroke-width="3.65" />
-<line x1="159.8" y1="69.87" x2="160.49" y2="68.32" stroke-width="3.67" />
-<line x1="160.49" y1="68.32" x2="161.19" y2="67.03" stroke-width="3.72" />
-<line x1="161.19" y1="67.03" x2="161.89" y2="65.74" stroke-width="3.8" />
-<line x1="161.89" y1="65.74" x2="163.04" y2="64.11" stroke-width="3.77" />
-<line x1="163.04" y1="64.11" x2="164.2" y2="62.49" stroke-width="3.63" />
-<line x1="164.2" y1="62.49" x2="164.55" y2="61.92" stroke-width="3.57" />
-<line x1="164.55" y1="61.92" x2="164.78" y2="61.4" stroke-width="3.76" />
-<line x1="164.78" y1="61.4" x2="165.07" y2="61.01" stroke-width="3.95" />
-<line x1="165.07" y1="61.01" x2="166.37" y2="59.61" stroke-width="3.92" />
-<line x1="166.37" y1="59.61" x2="167.68" y2="58.21" stroke-width="3.85" />
-<line x1="167.68" y1="58.21" x2="168.56" y2="57.49" stroke-width="3.8" />
-<line x1="168.56" y1="57.49" x2="169.44" y2="56.77" stroke-width="3.79" />
-<line x1="169.44" y1="56.77" x2="170.57" y2="56.21" stroke-width="3.78" />
-<line x1="170.57" y1="56.21" x2="171.68" y2="56.03" stroke-width="3.78" />
-<line x1="171.68" y1="56.03" x2="172.79" y2="56.44" stroke-width="3.6" />
-<line x1="172.79" y1="56.44" x2="173.67" y2="57.12" stroke-width="3.29" />
-<line x1="173.67" y1="57.12" x2="174.78" y2="58.17" stroke-width="3.21" />
-<line x1="174.78" y1="58.17" x2="175.44" y2="58.99" stroke-width="3.37" />
-<line x1="175.44" y1="58.99" x2="176.1" y2="59.81" stroke-width="3.61" />
-<line x1="176.1" y1="59.81" x2="176.36" y2="60.29" stroke-width="4.02" />
-<line x1="176.36" y1="60.29" x2="176.29" y2="60.66" stroke-width="4.21" />
-<line x1="176.29" y1="60.66" x2="176.02" y2="61.48" stroke-width="4.11" />
-<line x1="176.02" y1="61.48" x2="175.62" y2="62.39" stroke-width="4.23" />
-<line x1="175.62" y1="62.39" x2="175.21" y2="63.31" stroke-width="4.48" />
-<line x1="175.21" y1="63.31" x2="175.21" y2="64.19" stroke-width="4.43" />
-<line x1="175.21" y1="64.19" x2="175.28" y2="65.29" stroke-width="4.09" />
-<line x1="175.28" y1="65.29" x2="175.35" y2="66.38" stroke-width="3.76" />
-<line x1="175.35" y1="66.38" x2="175.42" y2="67.3" stroke-width="3.67" />
-<line x1="175.42" y1="67.3" x2="175.76" y2="68.49" stroke-width="3.66" />
-<line x1="175.76" y1="68.49" x2="176.22" y2="69.54" stroke-width="3.5" />
-<line x1="176.22" y1="69.54" x2="176.69" y2="70.6" stroke-width="3.34" />
-<line x1="176.69" y1="70.6" x2="177.3" y2="71.5" stroke-width="3.23" />
-<line x1="177.3" y1="71.5" x2="177.9" y2="72.41" stroke-width="3.16" />
-<line x1="177.9" y1="72.41" x2="178.8" y2="73.08" stroke-width="3.15" />
-<line x1="178.8" y1="73.08" x2="179.69" y2="73.75" stroke-width="3.19" />
-<line x1="179.69" y1="73.75" x2="180.97" y2="74.18" stroke-width="3.15" />
-<line x1="180.97" y1="74.18" x2="181.72" y2="74.25" stroke-width="2.98" />
+<line x1="178.69" y1="68.98" x2="177.49" y2="69.16" stroke-width="3.78" />
+<line x1="177.49" y1="69.16" x2="176.51" y2="69.53" stroke-width="2.6" />
+<line x1="176.51" y1="69.53" x2="174.98" y2="70.76" stroke-width="2.65" />
+<line x1="174.98" y1="70.76" x2="173.46" y2="71.98" stroke-width="2.66" />
+<line x1="173.46" y1="71.98" x2="172.47" y2="72.68" stroke-width="2.7" />
+<line x1="172.47" y1="72.68" x2="171.49" y2="73.38" stroke-width="2.77" />
+<line x1="171.49" y1="73.38" x2="170.52" y2="73.82" stroke-width="2.86" />
+<line x1="170.52" y1="73.82" x2="169.55" y2="74.27" stroke-width="2.96" />
+<line x1="169.55" y1="74.27" x2="168.25" y2="74.58" stroke-width="3.12" />
+<line x1="168.25" y1="74.58" x2="166.71" y2="74.57" stroke-width="3.37" />
+<line x1="166.71" y1="74.57" x2="165.54" y2="73.84" stroke-width="3.52" />
+<line x1="165.54" y1="73.84" x2="164.87" y2="72.78" stroke-width="3.58" />
+<line x1="164.87" y1="72.78" x2="164.84" y2="71.38" stroke-width="3.6" />
+<line x1="164.84" y1="71.38" x2="165.3" y2="69.66" stroke-width="3.59" />
+<line x1="165.3" y1="69.66" x2="165.76" y2="67.95" stroke-width="3.63" />
+<line x1="165.76" y1="67.95" x2="166.44" y2="66.47" stroke-width="3.67" />
+<line x1="166.44" y1="66.47" x2="167.12" y2="65" stroke-width="3.7" />
+<line x1="167.12" y1="65" x2="167.91" y2="63.9" stroke-width="3.73" />
+<line x1="167.91" y1="63.9" x2="168.7" y2="62.8" stroke-width="3.75" />
+<line x1="168.7" y1="62.8" x2="169.49" y2="61.7" stroke-width="3.78" />
+<line x1="169.49" y1="61.7" x2="170.41" y2="60.8" stroke-width="3.83" />
+<line x1="170.41" y1="60.8" x2="171.33" y2="59.91" stroke-width="3.93" />
+<line x1="171.33" y1="59.91" x2="172.58" y2="59.24" stroke-width="3.95" />
+<line x1="172.58" y1="59.24" x2="173.66" y2="59" stroke-width="3.84" />
+<line x1="173.66" y1="59" x2="174.8" y2="59.16" stroke-width="3.57" />
+<line x1="174.8" y1="59.16" x2="175.93" y2="59.32" stroke-width="3.22" />
+<line x1="175.93" y1="59.32" x2="177.2" y2="59.82" stroke-width="3.03" />
+<line x1="177.2" y1="59.82" x2="178.12" y2="60.39" stroke-width="3.21" />
+<line x1="178.12" y1="60.39" x2="178.84" y2="60.78" stroke-width="3.33" />
+<line x1="178.84" y1="60.78" x2="179.86" y2="61.15" stroke-width="4.28" />
+<line x1="179.86" y1="61.15" x2="180.29" y2="61.86" stroke-width="4.71" />
+<line x1="180.29" y1="61.86" x2="180.83" y2="60.16" stroke-width="4.1" />
+<line x1="180.83" y1="60.16" x2="181.36" y2="58.46" stroke-width="4.01" />
+<line x1="181.36" y1="58.46" x2="181.82" y2="56.98" stroke-width="4.01" />
+<line x1="181.82" y1="56.98" x2="182.27" y2="55.5" stroke-width="4.09" />
+<line x1="182.27" y1="55.5" x2="182.73" y2="54.02" stroke-width="4.18" />
+<line x1="182.73" y1="54.02" x2="183.18" y2="52.54" stroke-width="4.27" />
+<line x1="183.18" y1="52.54" x2="183.72" y2="51.12" stroke-width="4.32" />
+<line x1="183.72" y1="51.12" x2="184.26" y2="49.7" stroke-width="4.35" />
+<line x1="184.26" y1="49.7" x2="184.81" y2="48.29" stroke-width="4.38" />
+<line x1="184.81" y1="48.29" x2="185.42" y2="46.69" stroke-width="4.41" />
+<line x1="185.42" y1="46.69" x2="186.02" y2="45.1" stroke-width="4.45" />
+<line x1="186.02" y1="45.1" x2="186.74" y2="43.57" stroke-width="4.47" />
+<line x1="186.74" y1="43.57" x2="187.45" y2="42.04" stroke-width="4.5" />
+<line x1="187.45" y1="42.04" x2="188.16" y2="40.51" stroke-width="4.52" />
 </g>
-<ellipse cx="173.16" cy="64.28" rx="1.2" ry="1.1" transform="rotate(-107.2 173.16 64.28)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.0627s" fill="freeze" /></ellipse>
-<ellipse cx="177.6" cy="59.97" rx="1.28" ry="0.97" transform="rotate(-14.27 177.6 59.97)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.2295s" fill="freeze" /></ellipse>
+<ellipse cx="188.13" cy="39.69" rx="1.95" ry="1.81" transform="rotate(-91.85 188.13 39.69)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.462s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m7)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="193.26" y1="57.19" x2="192.83" y2="58.34" stroke-width="3.47" />
-<line x1="192.83" y1="58.34" x2="192.07" y2="59.93" stroke-width="3.83" />
-<line x1="192.07" y1="59.93" x2="191.3" y2="61.53" stroke-width="3.96" />
-<line x1="191.3" y1="61.53" x2="190.77" y2="62.9" stroke-width="4.04" />
-<line x1="190.77" y1="62.9" x2="190.23" y2="64.27" stroke-width="4.06" />
-<line x1="190.23" y1="64.27" x2="189.69" y2="65.64" stroke-width="4.07" />
-<line x1="189.69" y1="65.64" x2="189.31" y2="67.04" stroke-width="4.03" />
-<line x1="189.31" y1="67.04" x2="188.93" y2="68.44" stroke-width="3.94" />
-<line x1="188.93" y1="68.44" x2="188.75" y2="69.91" stroke-width="3.88" />
-<line x1="188.75" y1="69.91" x2="188.56" y2="71.38" stroke-width="3.87" />
-<line x1="188.56" y1="71.38" x2="188.77" y2="72.94" stroke-width="4.09" />
-<line x1="188.77" y1="72.94" x2="189.53" y2="73.9" stroke-width="4.28" />
-<line x1="189.53" y1="73.9" x2="190.52" y2="74.63" stroke-width="4.38" />
-<line x1="190.52" y1="74.63" x2="191.37" y2="74.71" stroke-width="4.23" />
-<line x1="191.37" y1="74.71" x2="191.84" y2="74.6" stroke-width="3.88" />
-<line x1="191.84" y1="74.6" x2="192.88" y2="74.2" stroke-width="3.66" />
-<line x1="192.88" y1="74.2" x2="193.92" y2="73.79" stroke-width="3.34" />
-<line x1="193.92" y1="73.79" x2="194.99" y2="73.06" stroke-width="3.12" />
-<line x1="194.99" y1="73.06" x2="196.06" y2="72.32" stroke-width="3" />
-<line x1="196.06" y1="72.32" x2="196.82" y2="71.48" stroke-width="2.88" />
-<line x1="196.82" y1="71.48" x2="197.59" y2="70.65" stroke-width="2.75" />
-<line x1="197.59" y1="70.65" x2="198.73" y2="69.76" stroke-width="2.65" />
-<line x1="198.73" y1="69.76" x2="199.72" y2="69.49" stroke-width="3.66" />
+<line x1="180.29" y1="61.86" x2="179.93" y2="62.99" stroke-width="4.18" />
+<line x1="179.93" y1="62.99" x2="179.77" y2="64.8" stroke-width="4.04" />
+<line x1="179.77" y1="64.8" x2="179.49" y2="66.18" stroke-width="3.97" />
+<line x1="179.49" y1="66.18" x2="179.21" y2="67.57" stroke-width="4.17" />
+<line x1="179.21" y1="67.57" x2="179.13" y2="69.01" stroke-width="4.2" />
+<line x1="179.13" y1="69.01" x2="179.05" y2="70.44" stroke-width="4.06" />
+<line x1="179.05" y1="70.44" x2="178.96" y2="71.88" stroke-width="4" />
+<line x1="178.96" y1="71.88" x2="178.86" y2="73.31" stroke-width="4.01" />
+<line x1="178.86" y1="73.31" x2="178.94" y2="74.74" stroke-width="3.93" />
+<line x1="178.94" y1="74.74" x2="179.01" y2="76.17" stroke-width="3.75" />
+<line x1="179.01" y1="76.17" x2="179.27" y2="77.24" stroke-width="3.59" />
+<line x1="179.27" y1="77.24" x2="179.52" y2="78.3" stroke-width="3.43" />
 </g>
-<ellipse cx="193.31" cy="56.58" rx="1.41" ry="1.27" transform="rotate(-85.66 193.31 56.58)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.506s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m8)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="203.51" y1="58.62" x2="203.2" y2="60.23" stroke-width="4.51" />
-<line x1="203.2" y1="60.23" x2="202.89" y2="61.85" stroke-width="4.27" />
-<line x1="202.89" y1="61.85" x2="202.43" y2="63.08" stroke-width="4.11" />
-<line x1="202.43" y1="63.08" x2="201.97" y2="64.32" stroke-width="4.03" />
-<line x1="201.97" y1="64.32" x2="201.41" y2="65.6" stroke-width="4.01" />
-<line x1="201.41" y1="65.6" x2="200.84" y2="66.88" stroke-width="4.05" />
-<line x1="200.84" y1="66.88" x2="200.29" y2="68.2" stroke-width="4.14" />
-<line x1="200.29" y1="68.2" x2="200.28" y2="69.46" stroke-width="3.97" />
-<line x1="200.28" y1="69.46" x2="200.27" y2="70.73" stroke-width="3.47" />
-<line x1="200.27" y1="70.73" x2="200.3" y2="72.67" stroke-width="3.28" />
-<line x1="200.3" y1="72.67" x2="200.62" y2="73.82" stroke-width="3.44" />
-<line x1="200.62" y1="73.82" x2="200.94" y2="74.97" stroke-width="3.64" />
-<line x1="200.94" y1="74.97" x2="201.63" y2="75.95" stroke-width="3.84" />
-<line x1="201.63" y1="75.95" x2="202.33" y2="76.93" stroke-width="4.04" />
+<line x1="196.67" y1="49" x2="197.36" y2="48.15" stroke-width="4.14" />
+<line x1="197.36" y1="48.15" x2="197.97" y2="47.14" stroke-width="4.19" />
 </g>
-<ellipse cx="203.74" cy="57.88" rx="1.93" ry="1.85" transform="rotate(-73.05 203.74 57.88)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.812s" fill="freeze" /></ellipse>
+<ellipse cx="195.5" cy="48.6" rx="1.24" ry="0.62" transform="rotate(-161.34 195.5 48.6)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.799s" fill="freeze" /></ellipse>
+<ellipse cx="197.86" cy="46.16" rx="2.05" ry="1.7" transform="rotate(-96.6 197.86 46.16)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.811s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m9)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="211.36" y1="69.06" x2="211.5" y2="67.26" stroke-width="3.88" />
-<line x1="211.5" y1="67.26" x2="211.85" y2="65.85" stroke-width="3.86" />
-<line x1="211.85" y1="65.85" x2="212.19" y2="64.43" stroke-width="3.85" />
-<line x1="212.19" y1="64.43" x2="212.91" y2="62.99" stroke-width="3.79" />
-<line x1="212.91" y1="62.99" x2="213.64" y2="61.54" stroke-width="3.68" />
-<line x1="213.64" y1="61.54" x2="214.69" y2="60.25" stroke-width="3.62" />
-<line x1="214.69" y1="60.25" x2="215.74" y2="58.96" stroke-width="3.61" />
-<line x1="215.74" y1="58.96" x2="216.94" y2="57.91" stroke-width="3.65" />
-<line x1="216.94" y1="57.91" x2="218.14" y2="56.86" stroke-width="3.75" />
-<line x1="218.14" y1="56.86" x2="219.17" y2="56.37" stroke-width="3.83" />
-<line x1="219.17" y1="56.37" x2="220.21" y2="55.87" stroke-width="3.89" />
-<line x1="220.21" y1="55.87" x2="220.9" y2="55.77" stroke-width="3.82" />
-<line x1="220.9" y1="55.77" x2="222.36" y2="55.96" stroke-width="3.64" />
-<line x1="222.36" y1="55.96" x2="223.63" y2="56.77" stroke-width="3.53" />
-<line x1="223.63" y1="56.77" x2="224.62" y2="58.3" stroke-width="3.9" />
-<line x1="224.62" y1="58.3" x2="225.12" y2="59.83" stroke-width="4.7" />
-<line x1="225.12" y1="59.83" x2="225.22" y2="60.83" stroke-width="5.25" />
-<line x1="225.22" y1="60.83" x2="224.8" y2="61.94" stroke-width="5.16" />
-<line x1="224.8" y1="61.94" x2="224.38" y2="63.05" stroke-width="4.67" />
-<line x1="224.38" y1="63.05" x2="223.87" y2="64.12" stroke-width="4.29" />
-<line x1="223.87" y1="64.12" x2="223.25" y2="65.6" stroke-width="4.2" />
-<line x1="223.25" y1="65.6" x2="222.33" y2="66.55" stroke-width="3.98" />
-<line x1="222.33" y1="66.55" x2="221.42" y2="67.51" stroke-width="3.49" />
-<line x1="221.42" y1="67.51" x2="221.23" y2="67.62" stroke-width="3.11" />
-<line x1="221.23" y1="67.62" x2="220.51" y2="68.49" stroke-width="3" />
-<line x1="220.51" y1="68.49" x2="220.49" y2="68.65" stroke-width="2.93" />
-<line x1="220.49" y1="68.65" x2="220.7" y2="68.99" stroke-width="2.48" />
-<line x1="220.7" y1="68.99" x2="221.06" y2="69.45" stroke-width="1.12" />
-<line x1="221.06" y1="69.45" x2="221.32" y2="69.75" stroke-width="0.07" />
-<line x1="221.32" y1="69.75" x2="222.04" y2="69.28" stroke-width="0.08" />
-<line x1="222.04" y1="69.28" x2="221.44" y2="69.79" stroke-width="0.08" />
-<line x1="221.44" y1="69.79" x2="221.04" y2="69.46" stroke-width="0.07" />
-<line x1="221.04" y1="69.46" x2="220.62" y2="69.07" stroke-width="1.11" />
-<line x1="220.62" y1="69.07" x2="220.28" y2="68.88" stroke-width="2.46" />
-<line x1="220.28" y1="68.88" x2="220.11" y2="68.91" stroke-width="2.88" />
-<line x1="220.11" y1="68.91" x2="219.2" y2="69.74" stroke-width="2.96" />
-<line x1="219.2" y1="69.74" x2="218.29" y2="70.56" stroke-width="2.99" />
-<line x1="218.29" y1="70.56" x2="216.9" y2="71.39" stroke-width="3.08" />
-<line x1="216.9" y1="71.39" x2="215.72" y2="71.86" stroke-width="3.26" />
-<line x1="215.72" y1="71.86" x2="214.55" y2="71.91" stroke-width="3.3" />
-<line x1="214.55" y1="71.91" x2="213.37" y2="71.96" stroke-width="3.17" />
-<line x1="213.37" y1="71.96" x2="212" y2="71.11" stroke-width="3.29" />
-<line x1="212" y1="71.11" x2="211.57" y2="70.22" stroke-width="3.56" />
-<line x1="211.57" y1="70.22" x2="211.36" y2="69.06" stroke-width="3.77" />
+<line x1="193.87" y1="61.72" x2="193.22" y2="63.57" stroke-width="3.96" />
+<line x1="193.22" y1="63.57" x2="192.58" y2="65.43" stroke-width="3.95" />
+<line x1="192.58" y1="65.43" x2="191.94" y2="67.28" stroke-width="3.94" />
+<line x1="191.94" y1="67.28" x2="191.3" y2="69.14" stroke-width="3.93" />
+<line x1="191.3" y1="69.14" x2="190.66" y2="71" stroke-width="3.91" />
+<line x1="190.66" y1="71" x2="190.28" y2="72.45" stroke-width="3.82" />
+<line x1="190.28" y1="72.45" x2="189.9" y2="73.9" stroke-width="3.64" />
+<line x1="189.9" y1="73.9" x2="189.8" y2="75.2" stroke-width="3.28" />
 </g>
+<ellipse cx="193.71" cy="60.93" rx="1.79" ry="1.59" transform="rotate(-101.47 193.71 60.93)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="2.961s" fill="freeze" /></ellipse>
+<ellipse cx="190.04" cy="76.38" rx="1.2" ry="0.9" transform="rotate(78.55 190.04 76.38)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.035s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m10)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="208.52" y1="83.81" x2="209.31" y2="85.36" stroke-width="2.19" />
-<line x1="209.31" y1="85.36" x2="210.09" y2="86.91" stroke-width="2.55" />
-<line x1="210.09" y1="86.91" x2="210.88" y2="87.77" stroke-width="2.83" />
-<line x1="210.88" y1="87.77" x2="211.8" y2="88.41" stroke-width="3.08" />
-<line x1="211.8" y1="88.41" x2="213.63" y2="89.13" stroke-width="3.54" />
-<line x1="213.63" y1="89.13" x2="215.3" y2="88.9" stroke-width="4.06" />
-<line x1="215.3" y1="88.9" x2="215.97" y2="88.38" stroke-width="4.13" />
-<line x1="215.97" y1="88.38" x2="217.09" y2="87" stroke-width="3.79" />
-<line x1="217.09" y1="87" x2="217.75" y2="85.76" stroke-width="3.54" />
-<line x1="217.75" y1="85.76" x2="218.41" y2="84.52" stroke-width="3.42" />
-<line x1="218.41" y1="84.52" x2="219.03" y2="82.71" stroke-width="3.36" />
-<line x1="219.03" y1="82.71" x2="219.64" y2="80.9" stroke-width="3.36" />
-<line x1="219.64" y1="80.9" x2="220.25" y2="79.09" stroke-width="3.35" />
-<line x1="220.25" y1="79.09" x2="220.71" y2="77.51" stroke-width="3.33" />
-<line x1="220.71" y1="77.51" x2="221.16" y2="75.92" stroke-width="3.27" />
-<line x1="221.16" y1="75.92" x2="221.61" y2="74.34" stroke-width="3.21" />
-<line x1="221.61" y1="74.34" x2="222.06" y2="72.75" stroke-width="3.15" />
-<line x1="222.06" y1="72.75" x2="222.51" y2="71.16" stroke-width="3.09" />
-<line x1="222.51" y1="71.16" x2="222.63" y2="70.83" stroke-width="3.04" />
-<line x1="222.63" y1="70.83" x2="223.21" y2="69.97" stroke-width="2.66" />
-<line x1="223.21" y1="69.97" x2="223.5" y2="68.99" stroke-width="2.3" />
-<line x1="223.5" y1="68.99" x2="223.3" y2="67.83" stroke-width="2.31" />
-<line x1="223.3" y1="67.83" x2="222.73" y2="66.87" stroke-width="3.52" />
+<line x1="215.81" y1="68.98" x2="214.61" y2="69.16" stroke-width="3.78" />
+<line x1="214.61" y1="69.16" x2="213.63" y2="69.53" stroke-width="2.6" />
+<line x1="213.63" y1="69.53" x2="212.1" y2="70.76" stroke-width="2.65" />
+<line x1="212.1" y1="70.76" x2="210.58" y2="71.98" stroke-width="2.66" />
+<line x1="210.58" y1="71.98" x2="209.59" y2="72.68" stroke-width="2.7" />
+<line x1="209.59" y1="72.68" x2="208.61" y2="73.38" stroke-width="2.77" />
+<line x1="208.61" y1="73.38" x2="207.64" y2="73.82" stroke-width="2.86" />
+<line x1="207.64" y1="73.82" x2="206.67" y2="74.27" stroke-width="2.96" />
+<line x1="206.67" y1="74.27" x2="205.37" y2="74.58" stroke-width="3.12" />
+<line x1="205.37" y1="74.58" x2="203.83" y2="74.57" stroke-width="3.37" />
+<line x1="203.83" y1="74.57" x2="202.66" y2="73.84" stroke-width="3.52" />
+<line x1="202.66" y1="73.84" x2="201.99" y2="72.78" stroke-width="3.58" />
+<line x1="201.99" y1="72.78" x2="201.96" y2="71.38" stroke-width="3.6" />
+<line x1="201.96" y1="71.38" x2="202.42" y2="69.66" stroke-width="3.59" />
+<line x1="202.42" y1="69.66" x2="202.88" y2="67.95" stroke-width="3.63" />
+<line x1="202.88" y1="67.95" x2="203.56" y2="66.47" stroke-width="3.67" />
+<line x1="203.56" y1="66.47" x2="204.24" y2="65" stroke-width="3.7" />
+<line x1="204.24" y1="65" x2="205.03" y2="63.9" stroke-width="3.73" />
+<line x1="205.03" y1="63.9" x2="205.82" y2="62.8" stroke-width="3.75" />
+<line x1="205.82" y1="62.8" x2="206.61" y2="61.7" stroke-width="3.78" />
+<line x1="206.61" y1="61.7" x2="207.53" y2="60.8" stroke-width="3.83" />
+<line x1="207.53" y1="60.8" x2="208.45" y2="59.91" stroke-width="3.93" />
+<line x1="208.45" y1="59.91" x2="209.7" y2="59.24" stroke-width="3.95" />
+<line x1="209.7" y1="59.24" x2="210.78" y2="59" stroke-width="3.84" />
+<line x1="210.78" y1="59" x2="211.92" y2="59.16" stroke-width="3.57" />
+<line x1="211.92" y1="59.16" x2="213.05" y2="59.32" stroke-width="3.22" />
+<line x1="213.05" y1="59.32" x2="214.32" y2="59.82" stroke-width="3.03" />
+<line x1="214.32" y1="59.82" x2="215.24" y2="60.39" stroke-width="3.21" />
+<line x1="215.24" y1="60.39" x2="215.96" y2="60.78" stroke-width="3.33" />
+<line x1="215.96" y1="60.78" x2="216.98" y2="61.15" stroke-width="4.28" />
+<line x1="216.98" y1="61.15" x2="217.41" y2="61.86" stroke-width="4.71" />
+<line x1="217.41" y1="61.86" x2="217.95" y2="60.16" stroke-width="4.1" />
+<line x1="217.95" y1="60.16" x2="218.48" y2="58.46" stroke-width="4.01" />
+<line x1="218.48" y1="58.46" x2="218.94" y2="56.98" stroke-width="4.01" />
+<line x1="218.94" y1="56.98" x2="219.39" y2="55.5" stroke-width="4.09" />
+<line x1="219.39" y1="55.5" x2="219.85" y2="54.02" stroke-width="4.18" />
+<line x1="219.85" y1="54.02" x2="220.3" y2="52.54" stroke-width="4.27" />
+<line x1="220.3" y1="52.54" x2="220.84" y2="51.12" stroke-width="4.32" />
+<line x1="220.84" y1="51.12" x2="221.38" y2="49.7" stroke-width="4.35" />
+<line x1="221.38" y1="49.7" x2="221.93" y2="48.29" stroke-width="4.38" />
+<line x1="221.93" y1="48.29" x2="222.54" y2="46.69" stroke-width="4.41" />
+<line x1="222.54" y1="46.69" x2="223.14" y2="45.1" stroke-width="4.45" />
+<line x1="223.14" y1="45.1" x2="223.86" y2="43.57" stroke-width="4.47" />
+<line x1="223.86" y1="43.57" x2="224.57" y2="42.04" stroke-width="4.5" />
+<line x1="224.57" y1="42.04" x2="225.28" y2="40.51" stroke-width="4.52" />
 </g>
-<ellipse cx="208.04" cy="83.28" rx="0.72" ry="0.6" transform="rotate(-132.58 208.04 83.28)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.425s" fill="freeze" /></ellipse>
+<ellipse cx="225.25" cy="39.69" rx="1.95" ry="1.81" transform="rotate(-91.85 225.25 39.69)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.468s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m11)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="244.7" y1="38.47" x2="244.71" y2="39.55" stroke-width="3.11" />
-<line x1="244.71" y1="39.55" x2="244.47" y2="40.83" stroke-width="3.73" />
-<line x1="244.47" y1="40.83" x2="243.82" y2="42.56" stroke-width="3.95" />
-<line x1="243.82" y1="42.56" x2="243.17" y2="44.29" stroke-width="3.92" />
-<line x1="243.17" y1="44.29" x2="242.52" y2="46.01" stroke-width="3.89" />
-<line x1="242.52" y1="46.01" x2="241.87" y2="47.74" stroke-width="3.86" />
-<line x1="241.87" y1="47.74" x2="241.23" y2="49.47" stroke-width="3.83" />
-<line x1="241.23" y1="49.47" x2="240.58" y2="51.2" stroke-width="3.8" />
-<line x1="240.58" y1="51.2" x2="239.93" y2="52.93" stroke-width="3.77" />
-<line x1="239.93" y1="52.93" x2="239.28" y2="54.66" stroke-width="3.74" />
-<line x1="239.28" y1="54.66" x2="238.63" y2="56.38" stroke-width="3.71" />
-<line x1="238.63" y1="56.38" x2="237.98" y2="58.11" stroke-width="3.68" />
-<line x1="237.98" y1="58.11" x2="237.58" y2="59.54" stroke-width="3.69" />
-<line x1="237.58" y1="59.54" x2="237.11" y2="60.63" stroke-width="3.68" />
-<line x1="237.11" y1="60.63" x2="236.64" y2="61.72" stroke-width="3.6" />
-<line x1="236.64" y1="61.72" x2="236.21" y2="63.31" stroke-width="3.57" />
-<line x1="236.21" y1="63.31" x2="235.78" y2="64.9" stroke-width="3.58" />
-<line x1="235.78" y1="64.9" x2="235.35" y2="66.49" stroke-width="3.6" />
-<line x1="235.35" y1="66.49" x2="234.92" y2="68.08" stroke-width="3.61" />
-<line x1="234.92" y1="68.08" x2="234.49" y2="69.68" stroke-width="3.63" />
-<line x1="234.49" y1="69.68" x2="234.35" y2="71.22" stroke-width="3.89" />
-<line x1="234.35" y1="71.22" x2="234.22" y2="72.76" stroke-width="4.39" />
-<line x1="234.22" y1="72.76" x2="234.06" y2="73.1" stroke-width="4.5" />
-<line x1="234.06" y1="73.1" x2="233.77" y2="73.56" stroke-width="3.85" />
-<line x1="233.77" y1="73.56" x2="233.77" y2="73.56" stroke-width="3.34" />
-<line x1="233.77" y1="73.56" x2="234.06" y2="73.1" stroke-width="3.85" />
-<line x1="234.06" y1="73.1" x2="234.25" y2="72.78" stroke-width="4.49" />
-<line x1="234.25" y1="72.78" x2="235.51" y2="71.91" stroke-width="4.18" />
-<line x1="235.51" y1="71.91" x2="236.77" y2="71.04" stroke-width="3.29" />
-<line x1="236.77" y1="71.04" x2="237.66" y2="69.99" stroke-width="2.89" />
-<line x1="237.66" y1="69.99" x2="238.56" y2="68.94" stroke-width="2.99" />
-<line x1="238.56" y1="68.94" x2="239.45" y2="67.89" stroke-width="3.09" />
-<line x1="239.45" y1="67.89" x2="240.67" y2="66.85" stroke-width="3.18" />
-<line x1="240.67" y1="66.85" x2="241.89" y2="65.81" stroke-width="3.26" />
-<line x1="241.89" y1="65.81" x2="243.11" y2="64.77" stroke-width="3.34" />
-<line x1="243.11" y1="64.77" x2="244.32" y2="63.72" stroke-width="3.42" />
-<line x1="244.32" y1="63.72" x2="245.68" y2="62.82" stroke-width="3.5" />
-<line x1="245.68" y1="62.82" x2="247.04" y2="61.93" stroke-width="3.57" />
-<line x1="247.04" y1="61.93" x2="248.5" y2="61.21" stroke-width="3.54" />
-<line x1="248.5" y1="61.21" x2="249.15" y2="60.78" stroke-width="3.72" />
-<line x1="249.15" y1="60.78" x2="250.24" y2="60.58" stroke-width="3.98" />
-<line x1="250.24" y1="60.58" x2="251.05" y2="60.63" stroke-width="4.09" />
-<line x1="251.05" y1="60.63" x2="251.75" y2="61" stroke-width="4.07" />
-<line x1="251.75" y1="61" x2="252.28" y2="61.71" stroke-width="3.92" />
-<line x1="252.28" y1="61.71" x2="252.77" y2="63.18" stroke-width="3.83" />
-<line x1="252.77" y1="63.18" x2="252.69" y2="64.25" stroke-width="3.71" />
-<line x1="252.69" y1="64.25" x2="252.61" y2="65.32" stroke-width="3.58" />
-<line x1="252.61" y1="65.32" x2="252.43" y2="66.83" stroke-width="3.51" />
-<line x1="252.43" y1="66.83" x2="252.26" y2="68.34" stroke-width="3.51" />
-<line x1="252.26" y1="68.34" x2="252.08" y2="69.85" stroke-width="3.51" />
-<line x1="252.08" y1="69.85" x2="252.01" y2="71.26" stroke-width="3.37" />
-<line x1="252.01" y1="71.26" x2="252.53" y2="72.34" stroke-width="3.26" />
-<line x1="252.53" y1="72.34" x2="253.1" y2="72.8" stroke-width="3.36" />
-<line x1="253.1" y1="72.8" x2="253.78" y2="72.98" stroke-width="3.59" />
-<line x1="253.78" y1="72.98" x2="254.61" y2="72.92" stroke-width="3.68" />
-<line x1="254.61" y1="72.92" x2="255.19" y2="72.82" stroke-width="3.42" />
+<line x1="217.41" y1="61.86" x2="217.05" y2="62.99" stroke-width="4.18" />
+<line x1="217.05" y1="62.99" x2="216.89" y2="64.8" stroke-width="4.04" />
+<line x1="216.89" y1="64.8" x2="216.61" y2="66.18" stroke-width="3.97" />
+<line x1="216.61" y1="66.18" x2="216.33" y2="67.57" stroke-width="4.17" />
+<line x1="216.33" y1="67.57" x2="216.25" y2="69.01" stroke-width="4.2" />
+<line x1="216.25" y1="69.01" x2="216.17" y2="70.44" stroke-width="4.06" />
+<line x1="216.17" y1="70.44" x2="216.08" y2="71.88" stroke-width="4" />
+<line x1="216.08" y1="71.88" x2="215.98" y2="73.31" stroke-width="4.01" />
+<line x1="215.98" y1="73.31" x2="216.06" y2="74.74" stroke-width="3.93" />
+<line x1="216.06" y1="74.74" x2="216.13" y2="76.17" stroke-width="3.75" />
+<line x1="216.13" y1="76.17" x2="216.39" y2="77.24" stroke-width="3.59" />
+<line x1="216.39" y1="77.24" x2="216.64" y2="78.3" stroke-width="3.43" />
 </g>
-<ellipse cx="233.18" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 233.18 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.8126s" fill="freeze" /></ellipse>
-<ellipse cx="233.18" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 233.18 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.8126s" fill="freeze" /></ellipse>
-<ellipse cx="256.02" cy="72.7" rx="1.64" ry="0.72" transform="rotate(-7.96 256.02 72.7)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.088s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m12)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="275.4" y1="45.46" x2="274.62" y2="46.77" stroke-width="4.01" />
-<line x1="274.62" y1="46.77" x2="273.84" y2="48.08" stroke-width="4.11" />
-<line x1="273.84" y1="48.08" x2="273.2" y2="49.23" stroke-width="4.12" />
-<line x1="273.2" y1="49.23" x2="272.56" y2="50.38" stroke-width="4.06" />
-<line x1="272.56" y1="50.38" x2="271.93" y2="51.94" stroke-width="4.11" />
-<line x1="271.93" y1="51.94" x2="271.44" y2="52.84" stroke-width="4.09" />
-<line x1="271.44" y1="52.84" x2="270.54" y2="54.53" stroke-width="3.97" />
-<line x1="270.54" y1="54.53" x2="269.64" y2="56.22" stroke-width="3.91" />
-<line x1="269.64" y1="56.22" x2="268.74" y2="57.91" stroke-width="3.84" />
-<line x1="268.74" y1="57.91" x2="267.84" y2="59.6" stroke-width="3.78" />
-<line x1="267.84" y1="59.6" x2="267.27" y2="60.73" stroke-width="3.71" />
-<line x1="267.27" y1="60.73" x2="266.8" y2="62.28" stroke-width="3.73" />
-<line x1="266.8" y1="62.28" x2="266.32" y2="63.82" stroke-width="3.83" />
-<line x1="266.32" y1="63.82" x2="265.84" y2="65.36" stroke-width="3.93" />
-<line x1="265.84" y1="65.36" x2="265.36" y2="66.91" stroke-width="4.04" />
-<line x1="265.36" y1="66.91" x2="265.13" y2="68.43" stroke-width="4.02" />
-<line x1="265.13" y1="68.43" x2="264.9" y2="69.95" stroke-width="3.88" />
-<line x1="264.9" y1="69.95" x2="264.67" y2="71.47" stroke-width="3.74" />
-<line x1="264.67" y1="71.47" x2="264.62" y2="73.1" stroke-width="3.59" />
-<line x1="264.62" y1="73.1" x2="264.88" y2="73.95" stroke-width="3.34" />
-<line x1="264.88" y1="73.95" x2="265.14" y2="74.65" stroke-width="3.16" />
-<line x1="265.14" y1="74.65" x2="265.86" y2="75.62" stroke-width="3.24" />
-<line x1="265.86" y1="75.62" x2="267.26" y2="76.42" stroke-width="3.51" />
-<line x1="267.26" y1="76.42" x2="268.44" y2="76.48" stroke-width="3.71" />
-<line x1="268.44" y1="76.48" x2="269.62" y2="76.54" stroke-width="3.69" />
-<line x1="269.62" y1="76.54" x2="271.55" y2="76.32" stroke-width="3.58" />
-<line x1="271.55" y1="76.32" x2="272.55" y2="76.04" stroke-width="3.4" />
-<line x1="272.55" y1="76.04" x2="273.55" y2="75.76" stroke-width="3.22" />
-<line x1="273.55" y1="75.76" x2="275.21" y2="74.86" stroke-width="3.07" />
-<line x1="275.21" y1="74.86" x2="276.86" y2="73.96" stroke-width="2.93" />
-<line x1="276.86" y1="73.96" x2="277.58" y2="73.36" stroke-width="2.61" />
+<line x1="270.98" y1="45.46" x2="270.21" y2="46.77" stroke-width="4.01" />
+<line x1="270.21" y1="46.77" x2="269.43" y2="48.08" stroke-width="4.11" />
+<line x1="269.43" y1="48.08" x2="268.78" y2="49.23" stroke-width="4.12" />
+<line x1="268.78" y1="49.23" x2="268.14" y2="50.38" stroke-width="4.06" />
+<line x1="268.14" y1="50.38" x2="267.51" y2="51.94" stroke-width="4.11" />
+<line x1="267.51" y1="51.94" x2="267.02" y2="52.84" stroke-width="4.09" />
+<line x1="267.02" y1="52.84" x2="266.12" y2="54.53" stroke-width="3.97" />
+<line x1="266.12" y1="54.53" x2="265.22" y2="56.22" stroke-width="3.91" />
+<line x1="265.22" y1="56.22" x2="264.32" y2="57.91" stroke-width="3.84" />
+<line x1="264.32" y1="57.91" x2="263.42" y2="59.6" stroke-width="3.78" />
+<line x1="263.42" y1="59.6" x2="262.86" y2="60.73" stroke-width="3.71" />
+<line x1="262.86" y1="60.73" x2="262.38" y2="62.28" stroke-width="3.73" />
+<line x1="262.38" y1="62.28" x2="261.9" y2="63.82" stroke-width="3.83" />
+<line x1="261.9" y1="63.82" x2="261.42" y2="65.36" stroke-width="3.93" />
+<line x1="261.42" y1="65.36" x2="260.94" y2="66.91" stroke-width="4.04" />
+<line x1="260.94" y1="66.91" x2="260.71" y2="68.43" stroke-width="4.02" />
+<line x1="260.71" y1="68.43" x2="260.49" y2="69.95" stroke-width="3.88" />
+<line x1="260.49" y1="69.95" x2="260.26" y2="71.47" stroke-width="3.74" />
+<line x1="260.26" y1="71.47" x2="260.2" y2="73.1" stroke-width="3.59" />
+<line x1="260.2" y1="73.1" x2="260.47" y2="73.95" stroke-width="3.34" />
+<line x1="260.47" y1="73.95" x2="260.72" y2="74.65" stroke-width="3.16" />
+<line x1="260.72" y1="74.65" x2="261.45" y2="75.62" stroke-width="3.24" />
+<line x1="261.45" y1="75.62" x2="262.85" y2="76.42" stroke-width="3.51" />
+<line x1="262.85" y1="76.42" x2="264.02" y2="76.48" stroke-width="3.71" />
+<line x1="264.02" y1="76.48" x2="265.2" y2="76.54" stroke-width="3.69" />
+<line x1="265.2" y1="76.54" x2="267.14" y2="76.32" stroke-width="3.58" />
+<line x1="267.14" y1="76.32" x2="268.14" y2="76.04" stroke-width="3.4" />
+<line x1="268.14" y1="76.04" x2="269.14" y2="75.76" stroke-width="3.22" />
+<line x1="269.14" y1="75.76" x2="270.79" y2="74.86" stroke-width="3.07" />
+<line x1="270.79" y1="74.86" x2="272.44" y2="73.96" stroke-width="2.93" />
+<line x1="272.44" y1="73.96" x2="273.16" y2="73.36" stroke-width="2.61" />
 </g>
-<ellipse cx="276.06" cy="45.2" rx="1.7" ry="1.59" transform="rotate(-21.2 276.06 45.2)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.188s" fill="freeze" /></ellipse>
-<ellipse cx="277.93" cy="72.46" rx="0.97" ry="0.71" transform="rotate(-69.1 277.93 72.46)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.425s" fill="freeze" /></ellipse>
+<ellipse cx="271.64" cy="45.2" rx="1.7" ry="1.59" transform="rotate(-21.2 271.64 45.2)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="3.855s" fill="freeze" /></ellipse>
+<ellipse cx="273.51" cy="72.46" rx="0.97" ry="0.71" transform="rotate(-69.1 273.51 72.46)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.092s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m13)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="265.69" y1="54.37" x2="267.38" y2="54.58" stroke-width="3.53" />
-<line x1="267.38" y1="54.58" x2="268.57" y2="54.57" stroke-width="3.79" />
-<line x1="268.57" y1="54.57" x2="269.77" y2="54.56" stroke-width="3.83" />
-<line x1="269.77" y1="54.56" x2="271.65" y2="54.4" stroke-width="3.87" />
-<line x1="271.65" y1="54.4" x2="273.54" y2="54.25" stroke-width="3.9" />
-<line x1="273.54" y1="54.25" x2="275.42" y2="54.1" stroke-width="3.93" />
-<line x1="275.42" y1="54.1" x2="277.31" y2="53.95" stroke-width="3.96" />
-<line x1="277.31" y1="53.95" x2="279.19" y2="53.79" stroke-width="3.99" />
-<line x1="279.19" y1="53.79" x2="279.7" y2="53.8" stroke-width="3.95" />
-<line x1="279.7" y1="53.8" x2="279.85" y2="53.8" stroke-width="3.76" />
+<line x1="261.27" y1="54.37" x2="262.96" y2="54.58" stroke-width="3.53" />
+<line x1="262.96" y1="54.58" x2="264.16" y2="54.57" stroke-width="3.79" />
+<line x1="264.16" y1="54.57" x2="265.35" y2="54.56" stroke-width="3.83" />
+<line x1="265.35" y1="54.56" x2="267.24" y2="54.4" stroke-width="3.87" />
+<line x1="267.24" y1="54.4" x2="269.12" y2="54.25" stroke-width="3.9" />
+<line x1="269.12" y1="54.25" x2="271.01" y2="54.1" stroke-width="3.93" />
+<line x1="271.01" y1="54.1" x2="272.89" y2="53.95" stroke-width="3.96" />
+<line x1="272.89" y1="53.95" x2="274.78" y2="53.79" stroke-width="3.99" />
+<line x1="274.78" y1="53.79" x2="275.29" y2="53.8" stroke-width="3.95" />
+<line x1="275.29" y1="53.8" x2="275.43" y2="53.8" stroke-width="3.76" />
 </g>
-<ellipse cx="280.6" cy="54.64" rx="1.13" ry="1.08" transform="rotate(48.53 280.6 54.64)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.649s" fill="freeze" /></ellipse>
+<ellipse cx="276.18" cy="54.64" rx="1.13" ry="1.08" transform="rotate(48.53 276.18 54.64)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.316s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m14)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="320.62" y1="56.6" x2="320.55" y2="57.26" stroke-width="3.15" />
-<line x1="320.55" y1="57.26" x2="320.34" y2="58.55" stroke-width="3.85" />
-<line x1="320.34" y1="58.55" x2="320.1" y2="59.86" stroke-width="4.11" />
-<line x1="320.1" y1="59.86" x2="319.63" y2="61.65" stroke-width="4.03" />
-<line x1="319.63" y1="61.65" x2="319.32" y2="63.48" stroke-width="3.97" />
-<line x1="319.32" y1="63.48" x2="319.01" y2="65.31" stroke-width="4.13" />
-<line x1="319.01" y1="65.31" x2="318.92" y2="66.66" stroke-width="4.15" />
-<line x1="318.92" y1="66.66" x2="318.82" y2="68.02" stroke-width="4.04" />
-<line x1="318.82" y1="68.02" x2="318.73" y2="69.37" stroke-width="3.92" />
-<line x1="318.73" y1="69.37" x2="318.92" y2="70.35" stroke-width="3.93" />
-<line x1="318.92" y1="70.35" x2="319.11" y2="71.34" stroke-width="4.05" />
-<line x1="319.11" y1="71.34" x2="319.44" y2="72.13" stroke-width="4.27" />
-<line x1="319.44" y1="72.13" x2="320.43" y2="72.75" stroke-width="4.62" />
-<line x1="320.43" y1="72.75" x2="321.75" y2="72.79" stroke-width="4.42" />
-<line x1="321.75" y1="72.79" x2="322.38" y2="72.45" stroke-width="3.99" />
-<line x1="322.38" y1="72.45" x2="323.85" y2="71.46" stroke-width="3.7" />
-<line x1="323.85" y1="71.46" x2="324.55" y2="70.65" stroke-width="3.38" />
-<line x1="324.55" y1="70.65" x2="325.25" y2="69.84" stroke-width="3.2" />
-<line x1="325.25" y1="69.84" x2="326.03" y2="68.93" stroke-width="3.12" />
-<line x1="326.03" y1="68.93" x2="326.85" y2="68.14" stroke-width="3.36" />
+<line x1="291.17" y1="38.47" x2="291.18" y2="39.55" stroke-width="3.11" />
+<line x1="291.18" y1="39.55" x2="290.93" y2="40.83" stroke-width="3.73" />
+<line x1="290.93" y1="40.83" x2="290.28" y2="42.56" stroke-width="3.95" />
+<line x1="290.28" y1="42.56" x2="289.63" y2="44.29" stroke-width="3.92" />
+<line x1="289.63" y1="44.29" x2="288.99" y2="46.01" stroke-width="3.89" />
+<line x1="288.99" y1="46.01" x2="288.34" y2="47.74" stroke-width="3.86" />
+<line x1="288.34" y1="47.74" x2="287.69" y2="49.47" stroke-width="3.83" />
+<line x1="287.69" y1="49.47" x2="287.04" y2="51.2" stroke-width="3.8" />
+<line x1="287.04" y1="51.2" x2="286.39" y2="52.93" stroke-width="3.77" />
+<line x1="286.39" y1="52.93" x2="285.74" y2="54.66" stroke-width="3.74" />
+<line x1="285.74" y1="54.66" x2="285.1" y2="56.38" stroke-width="3.71" />
+<line x1="285.1" y1="56.38" x2="284.45" y2="58.11" stroke-width="3.68" />
+<line x1="284.45" y1="58.11" x2="284.04" y2="59.54" stroke-width="3.69" />
+<line x1="284.04" y1="59.54" x2="283.58" y2="60.63" stroke-width="3.68" />
+<line x1="283.58" y1="60.63" x2="283.11" y2="61.72" stroke-width="3.6" />
+<line x1="283.11" y1="61.72" x2="282.68" y2="63.31" stroke-width="3.57" />
+<line x1="282.68" y1="63.31" x2="282.25" y2="64.9" stroke-width="3.58" />
+<line x1="282.25" y1="64.9" x2="281.82" y2="66.49" stroke-width="3.6" />
+<line x1="281.82" y1="66.49" x2="281.39" y2="68.08" stroke-width="3.61" />
+<line x1="281.39" y1="68.08" x2="280.96" y2="69.68" stroke-width="3.63" />
+<line x1="280.96" y1="69.68" x2="280.82" y2="71.22" stroke-width="3.89" />
+<line x1="280.82" y1="71.22" x2="280.68" y2="72.76" stroke-width="4.39" />
+<line x1="280.68" y1="72.76" x2="280.52" y2="73.1" stroke-width="4.5" />
+<line x1="280.52" y1="73.1" x2="280.24" y2="73.56" stroke-width="3.85" />
+<line x1="280.24" y1="73.56" x2="280.24" y2="73.56" stroke-width="3.34" />
+<line x1="280.24" y1="73.56" x2="280.52" y2="73.1" stroke-width="3.85" />
+<line x1="280.52" y1="73.1" x2="280.71" y2="72.78" stroke-width="4.49" />
+<line x1="280.71" y1="72.78" x2="281.97" y2="71.91" stroke-width="4.18" />
+<line x1="281.97" y1="71.91" x2="283.23" y2="71.04" stroke-width="3.29" />
+<line x1="283.23" y1="71.04" x2="284.13" y2="69.99" stroke-width="2.89" />
+<line x1="284.13" y1="69.99" x2="285.02" y2="68.94" stroke-width="2.99" />
+<line x1="285.02" y1="68.94" x2="285.92" y2="67.89" stroke-width="3.09" />
+<line x1="285.92" y1="67.89" x2="287.13" y2="66.85" stroke-width="3.18" />
+<line x1="287.13" y1="66.85" x2="288.35" y2="65.81" stroke-width="3.26" />
+<line x1="288.35" y1="65.81" x2="289.57" y2="64.77" stroke-width="3.34" />
+<line x1="289.57" y1="64.77" x2="290.79" y2="63.72" stroke-width="3.42" />
+<line x1="290.79" y1="63.72" x2="292.15" y2="62.82" stroke-width="3.5" />
+<line x1="292.15" y1="62.82" x2="293.5" y2="61.93" stroke-width="3.57" />
+<line x1="293.5" y1="61.93" x2="294.97" y2="61.21" stroke-width="3.54" />
+<line x1="294.97" y1="61.21" x2="295.62" y2="60.78" stroke-width="3.72" />
+<line x1="295.62" y1="60.78" x2="296.7" y2="60.58" stroke-width="3.98" />
+<line x1="296.7" y1="60.58" x2="297.52" y2="60.63" stroke-width="4.09" />
+<line x1="297.52" y1="60.63" x2="298.22" y2="61" stroke-width="4.07" />
+<line x1="298.22" y1="61" x2="298.74" y2="61.71" stroke-width="3.92" />
+<line x1="298.74" y1="61.71" x2="299.23" y2="63.18" stroke-width="3.83" />
+<line x1="299.23" y1="63.18" x2="299.15" y2="64.25" stroke-width="3.71" />
+<line x1="299.15" y1="64.25" x2="299.07" y2="65.32" stroke-width="3.58" />
+<line x1="299.07" y1="65.32" x2="298.9" y2="66.83" stroke-width="3.51" />
+<line x1="298.9" y1="66.83" x2="298.72" y2="68.34" stroke-width="3.51" />
+<line x1="298.72" y1="68.34" x2="298.54" y2="69.85" stroke-width="3.51" />
+<line x1="298.54" y1="69.85" x2="298.47" y2="71.26" stroke-width="3.37" />
+<line x1="298.47" y1="71.26" x2="298.99" y2="72.34" stroke-width="3.26" />
+<line x1="298.99" y1="72.34" x2="299.56" y2="72.8" stroke-width="3.36" />
+<line x1="299.56" y1="72.8" x2="300.24" y2="72.98" stroke-width="3.59" />
+<line x1="300.24" y1="72.98" x2="301.07" y2="72.92" stroke-width="3.68" />
+<line x1="301.07" y1="72.92" x2="301.66" y2="72.82" stroke-width="3.42" />
 </g>
-<ellipse cx="320.31" cy="56.27" rx="1.11" ry="1.06" transform="rotate(-133.61 320.31 56.27)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.799s" fill="freeze" /></ellipse>
-<ellipse cx="320.26" cy="73.58" rx="2.05" ry="1.92" transform="rotate(101.64 320.26 73.58)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.8554s" fill="freeze" /></ellipse>
+<ellipse cx="279.64" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 279.64 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.5286s" fill="freeze" /></ellipse>
+<ellipse cx="279.64" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 279.64 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.5286s" fill="freeze" /></ellipse>
+<ellipse cx="302.49" cy="72.7" rx="1.64" ry="0.72" transform="rotate(-7.96 302.49 72.7)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="4.804s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m15)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="332.05" y1="58.47" x2="331.46" y2="60.06" stroke-width="4.05" />
-<line x1="331.46" y1="60.06" x2="330.88" y2="61.66" stroke-width="4.1" />
-<line x1="330.88" y1="61.66" x2="330.3" y2="63.25" stroke-width="4.15" />
-<line x1="330.3" y1="63.25" x2="329.79" y2="64.51" stroke-width="4.36" />
-<line x1="329.79" y1="64.51" x2="329.28" y2="65.77" stroke-width="4.72" />
-<line x1="329.28" y1="65.77" x2="328.06" y2="66.95" stroke-width="4.57" />
-<line x1="328.06" y1="66.95" x2="326.85" y2="68.14" stroke-width="3.91" />
-<line x1="326.85" y1="68.14" x2="328.66" y2="67.32" stroke-width="4.6" />
-<line x1="328.66" y1="67.32" x2="329.27" y2="68.39" stroke-width="4.45" />
-<line x1="329.27" y1="68.39" x2="329.61" y2="69.26" stroke-width="3.32" />
-<line x1="329.61" y1="69.26" x2="329.71" y2="70.3" stroke-width="3.32" />
-<line x1="329.71" y1="70.3" x2="329.82" y2="71.33" stroke-width="3.28" />
-<line x1="329.82" y1="71.33" x2="330.39" y2="72.6" stroke-width="3.49" />
-<line x1="330.39" y1="72.6" x2="331.47" y2="73.27" stroke-width="3.83" />
-<line x1="331.47" y1="73.27" x2="333.02" y2="73.38" stroke-width="3.97" />
-<line x1="333.02" y1="73.38" x2="334.37" y2="72.99" stroke-width="3.96" />
-<line x1="334.37" y1="72.99" x2="335.49" y2="72.26" stroke-width="3.86" />
-<line x1="335.49" y1="72.26" x2="336.61" y2="71.52" stroke-width="3.74" />
-<line x1="336.61" y1="71.52" x2="337.74" y2="70.43" stroke-width="3.7" />
-<line x1="337.74" y1="70.43" x2="338.87" y2="69.34" stroke-width="3.75" />
-<line x1="338.87" y1="69.34" x2="339.75" y2="68.22" stroke-width="3.8" />
-<line x1="339.75" y1="68.22" x2="340.63" y2="67.1" stroke-width="3.86" />
-<line x1="340.63" y1="67.1" x2="341.34" y2="66.17" stroke-width="3.98" />
-<line x1="341.34" y1="66.17" x2="342.05" y2="65.24" stroke-width="4.17" />
-<line x1="342.05" y1="65.24" x2="342.6" y2="64.19" stroke-width="4.2" />
-<line x1="342.6" y1="64.19" x2="343.15" y2="63.13" stroke-width="4.08" />
-<line x1="343.15" y1="63.13" x2="343.71" y2="61.7" stroke-width="4" />
-<line x1="343.71" y1="61.7" x2="344.11" y2="60.92" stroke-width="3.73" />
+<line x1="312.3" y1="63.53" x2="313.35" y2="63.96" stroke-width="3.82" />
+<line x1="313.35" y1="63.96" x2="314.38" y2="64.3" stroke-width="2.86" />
+<line x1="314.38" y1="64.3" x2="315.4" y2="64.65" stroke-width="2.89" />
+<line x1="315.4" y1="64.65" x2="316.2" y2="64.88" stroke-width="3.06" />
+<line x1="316.2" y1="64.88" x2="317.61" y2="64.99" stroke-width="3.3" />
+<line x1="317.61" y1="64.99" x2="319.15" y2="64.83" stroke-width="3.42" />
+<line x1="319.15" y1="64.83" x2="320.94" y2="64.04" stroke-width="3.41" />
+<line x1="320.94" y1="64.04" x2="322.11" y2="63.19" stroke-width="3.35" />
+<line x1="322.11" y1="63.19" x2="322.87" y2="62.39" stroke-width="3.33" />
+<line x1="322.87" y1="62.39" x2="323.63" y2="61.59" stroke-width="3.32" />
+<line x1="323.63" y1="61.59" x2="324.29" y2="60.55" stroke-width="3.35" />
+<line x1="324.29" y1="60.55" x2="324.65" y2="59.32" stroke-width="3.53" />
+<line x1="324.65" y1="59.32" x2="324.23" y2="57.81" stroke-width="3.62" />
+<line x1="324.23" y1="57.81" x2="323.29" y2="56.7" stroke-width="3.54" />
+<line x1="323.29" y1="56.7" x2="322.16" y2="56.09" stroke-width="3.43" />
+<line x1="322.16" y1="56.09" x2="320.91" y2="55.89" stroke-width="3.33" />
+<line x1="320.91" y1="55.89" x2="319.36" y2="55.93" stroke-width="3.44" />
+<line x1="319.36" y1="55.93" x2="318.66" y2="56.21" stroke-width="3.48" />
+<line x1="318.66" y1="56.21" x2="317.68" y2="56.69" stroke-width="3.42" />
+<line x1="317.68" y1="56.69" x2="316.74" y2="57.4" stroke-width="3.48" />
+<line x1="316.74" y1="57.4" x2="315.8" y2="58.11" stroke-width="3.56" />
+<line x1="315.8" y1="58.11" x2="315.04" y2="58.89" stroke-width="3.62" />
+<line x1="315.04" y1="58.89" x2="314.28" y2="59.68" stroke-width="3.67" />
+<line x1="314.28" y1="59.68" x2="313.66" y2="60.5" stroke-width="3.71" />
+<line x1="313.66" y1="60.5" x2="313.04" y2="61.33" stroke-width="3.74" />
+<line x1="313.04" y1="61.33" x2="312.47" y2="62.24" stroke-width="3.74" />
+<line x1="312.47" y1="62.24" x2="311.9" y2="63.16" stroke-width="3.73" />
+<line x1="311.9" y1="63.16" x2="311.44" y2="64.46" stroke-width="3.85" />
+<line x1="311.44" y1="64.46" x2="310.95" y2="65.81" stroke-width="3.92" />
+<line x1="310.95" y1="65.81" x2="310.71" y2="67.74" stroke-width="3.78" />
+<line x1="310.71" y1="67.74" x2="310.46" y2="69.66" stroke-width="3.61" />
+<line x1="310.46" y1="69.66" x2="310.62" y2="71.1" stroke-width="3.47" />
+<line x1="310.62" y1="71.1" x2="310.78" y2="72.55" stroke-width="3.34" />
+<line x1="310.78" y1="72.55" x2="311.3" y2="73.47" stroke-width="3.25" />
+<line x1="311.3" y1="73.47" x2="311.82" y2="74.39" stroke-width="3.21" />
+<line x1="311.82" y1="74.39" x2="313.17" y2="75.48" stroke-width="3.25" />
+<line x1="313.17" y1="75.48" x2="314.98" y2="76.03" stroke-width="3.43" />
+<line x1="314.98" y1="76.03" x2="316.91" y2="76.08" stroke-width="3.39" />
+<line x1="316.91" y1="76.08" x2="318.27" y2="75.57" stroke-width="3.1" />
+<line x1="318.27" y1="75.57" x2="319.47" y2="74.77" stroke-width="2.86" />
+<line x1="319.47" y1="74.77" x2="320.67" y2="73.97" stroke-width="2.68" />
+<line x1="320.67" y1="73.97" x2="321.51" y2="73.15" stroke-width="2.58" />
+<line x1="321.51" y1="73.15" x2="321.87" y2="72.74" stroke-width="2.54" />
+<line x1="321.87" y1="72.74" x2="322.05" y2="72.53" stroke-width="2.33" />
 </g>
-<ellipse cx="344.46" cy="60.4" rx="1.49" ry="1.39" transform="rotate(-56.04 344.46 60.4)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="5.283s" fill="freeze" /></ellipse>
+<ellipse cx="322.76" cy="72.33" rx="0.74" ry="0.49" transform="rotate(-15.87 322.76 72.33)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="5.199s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m16)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="360.67" y1="38.47" x2="360.68" y2="39.55" stroke-width="3.11" />
-<line x1="360.68" y1="39.55" x2="360.43" y2="40.83" stroke-width="3.73" />
-<line x1="360.43" y1="40.83" x2="359.79" y2="42.56" stroke-width="3.95" />
-<line x1="359.79" y1="42.56" x2="359.14" y2="44.29" stroke-width="3.92" />
-<line x1="359.14" y1="44.29" x2="358.49" y2="46.01" stroke-width="3.89" />
-<line x1="358.49" y1="46.01" x2="357.84" y2="47.74" stroke-width="3.86" />
-<line x1="357.84" y1="47.74" x2="357.19" y2="49.47" stroke-width="3.83" />
-<line x1="357.19" y1="49.47" x2="356.55" y2="51.2" stroke-width="3.8" />
-<line x1="356.55" y1="51.2" x2="355.9" y2="52.93" stroke-width="3.77" />
-<line x1="355.9" y1="52.93" x2="355.25" y2="54.66" stroke-width="3.74" />
-<line x1="355.25" y1="54.66" x2="354.6" y2="56.38" stroke-width="3.71" />
-<line x1="354.6" y1="56.38" x2="353.95" y2="58.11" stroke-width="3.68" />
-<line x1="353.95" y1="58.11" x2="353.55" y2="59.54" stroke-width="3.69" />
-<line x1="353.55" y1="59.54" x2="353.08" y2="60.63" stroke-width="3.68" />
-<line x1="353.08" y1="60.63" x2="352.61" y2="61.72" stroke-width="3.6" />
-<line x1="352.61" y1="61.72" x2="352.18" y2="63.31" stroke-width="3.57" />
-<line x1="352.18" y1="63.31" x2="351.75" y2="64.9" stroke-width="3.58" />
-<line x1="351.75" y1="64.9" x2="351.32" y2="66.49" stroke-width="3.6" />
-<line x1="351.32" y1="66.49" x2="350.89" y2="68.08" stroke-width="3.61" />
-<line x1="350.89" y1="68.08" x2="350.46" y2="69.68" stroke-width="3.63" />
-<line x1="350.46" y1="69.68" x2="350.32" y2="71.22" stroke-width="3.89" />
-<line x1="350.32" y1="71.22" x2="350.18" y2="72.76" stroke-width="4.39" />
-<line x1="350.18" y1="72.76" x2="350.02" y2="73.1" stroke-width="4.5" />
-<line x1="350.02" y1="73.1" x2="349.74" y2="73.56" stroke-width="3.85" />
-<line x1="349.74" y1="73.56" x2="349.74" y2="73.56" stroke-width="3.34" />
-<line x1="349.74" y1="73.56" x2="350.02" y2="73.1" stroke-width="3.85" />
-<line x1="350.02" y1="73.1" x2="350.22" y2="72.78" stroke-width="4.49" />
-<line x1="350.22" y1="72.78" x2="351.48" y2="71.91" stroke-width="4.18" />
-<line x1="351.48" y1="71.91" x2="352.74" y2="71.04" stroke-width="3.29" />
-<line x1="352.74" y1="71.04" x2="353.63" y2="69.99" stroke-width="2.89" />
-<line x1="353.63" y1="69.99" x2="354.53" y2="68.94" stroke-width="2.99" />
-<line x1="354.53" y1="68.94" x2="355.42" y2="67.89" stroke-width="3.09" />
-<line x1="355.42" y1="67.89" x2="356.64" y2="66.85" stroke-width="3.18" />
-<line x1="356.64" y1="66.85" x2="357.86" y2="65.81" stroke-width="3.26" />
-<line x1="357.86" y1="65.81" x2="359.07" y2="64.77" stroke-width="3.34" />
-<line x1="359.07" y1="64.77" x2="360.29" y2="63.72" stroke-width="3.42" />
-<line x1="360.29" y1="63.72" x2="361.65" y2="62.82" stroke-width="3.5" />
-<line x1="361.65" y1="62.82" x2="363.01" y2="61.93" stroke-width="3.57" />
-<line x1="363.01" y1="61.93" x2="364.47" y2="61.21" stroke-width="3.54" />
-<line x1="364.47" y1="61.21" x2="365.12" y2="60.78" stroke-width="3.72" />
-<line x1="365.12" y1="60.78" x2="366.21" y2="60.58" stroke-width="3.98" />
-<line x1="366.21" y1="60.58" x2="367.02" y2="60.63" stroke-width="4.09" />
-<line x1="367.02" y1="60.63" x2="367.72" y2="61" stroke-width="4.07" />
-<line x1="367.72" y1="61" x2="368.24" y2="61.71" stroke-width="3.92" />
-<line x1="368.24" y1="61.71" x2="368.73" y2="63.18" stroke-width="3.83" />
-<line x1="368.73" y1="63.18" x2="368.65" y2="64.25" stroke-width="3.71" />
-<line x1="368.65" y1="64.25" x2="368.58" y2="65.32" stroke-width="3.58" />
-<line x1="368.58" y1="65.32" x2="368.4" y2="66.83" stroke-width="3.51" />
-<line x1="368.4" y1="66.83" x2="368.22" y2="68.34" stroke-width="3.51" />
-<line x1="368.22" y1="68.34" x2="368.05" y2="69.85" stroke-width="3.51" />
-<line x1="368.05" y1="69.85" x2="367.98" y2="71.26" stroke-width="3.37" />
-<line x1="367.98" y1="71.26" x2="368.49" y2="72.34" stroke-width="3.26" />
-<line x1="368.49" y1="72.34" x2="369.07" y2="72.8" stroke-width="3.36" />
-<line x1="369.07" y1="72.8" x2="369.74" y2="72.98" stroke-width="3.59" />
-<line x1="369.74" y1="72.98" x2="370.58" y2="72.92" stroke-width="3.68" />
-<line x1="370.58" y1="72.92" x2="371.16" y2="72.82" stroke-width="3.42" />
+<line x1="333.42" y1="55.44" x2="333.55" y2="57.37" stroke-width="3.36" />
+<line x1="333.55" y1="57.37" x2="333.47" y2="58.97" stroke-width="3.57" />
+<line x1="333.47" y1="58.97" x2="333.4" y2="60.57" stroke-width="3.65" />
+<line x1="333.4" y1="60.57" x2="333.32" y2="62.17" stroke-width="3.73" />
+<line x1="333.32" y1="62.17" x2="333.35" y2="63.61" stroke-width="3.76" />
+<line x1="333.35" y1="63.61" x2="333.37" y2="65.05" stroke-width="3.73" />
+<line x1="333.37" y1="65.05" x2="333.4" y2="66.49" stroke-width="3.69" />
+<line x1="333.4" y1="66.49" x2="333.55" y2="67.73" stroke-width="3.64" />
+<line x1="333.55" y1="67.73" x2="333.71" y2="68.97" stroke-width="3.56" />
+<line x1="333.71" y1="68.97" x2="333.99" y2="69.53" stroke-width="3.3" />
+<line x1="333.99" y1="69.53" x2="334.38" y2="71.42" stroke-width="3.23" />
+<line x1="334.38" y1="71.42" x2="334.76" y2="72.39" stroke-width="3.36" />
+<line x1="334.76" y1="72.39" x2="335.39" y2="73.44" stroke-width="3.3" />
+<line x1="335.39" y1="73.44" x2="336.25" y2="74.37" stroke-width="3.22" />
 </g>
-<ellipse cx="349.14" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 349.14 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="5.4956s" fill="freeze" /></ellipse>
-<ellipse cx="349.14" cy="73.57" rx="1.43" ry="1.34" transform="rotate(-180.6 349.14 73.57)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="5.4956s" fill="freeze" /></ellipse>
-<ellipse cx="371.99" cy="72.7" rx="1.64" ry="0.72" transform="rotate(-7.96 371.99 72.7)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="5.771s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m17)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="379.47" y1="72.92" x2="380.2" y2="74.59" stroke-width="3.41" />
-<line x1="380.2" y1="74.59" x2="381.33" y2="75.69" stroke-width="3.3" />
-<line x1="381.33" y1="75.69" x2="381.9" y2="75.98" stroke-width="3.38" />
-<line x1="381.9" y1="75.98" x2="382.91" y2="76.03" stroke-width="3.31" />
-<line x1="382.91" y1="76.03" x2="384.66" y2="75.64" stroke-width="3.09" />
-<line x1="384.66" y1="75.64" x2="385.66" y2="75.07" stroke-width="2.98" />
-<line x1="385.66" y1="75.07" x2="386.67" y2="74.5" stroke-width="2.96" />
-<line x1="386.67" y1="74.5" x2="387.73" y2="73.68" stroke-width="3.03" />
-<line x1="387.73" y1="73.68" x2="388.8" y2="72.86" stroke-width="3.19" />
-<line x1="388.8" y1="72.86" x2="389.98" y2="71.59" stroke-width="3.33" />
-<line x1="389.98" y1="71.59" x2="391.15" y2="70.32" stroke-width="3.43" />
-<line x1="391.15" y1="70.32" x2="391.93" y2="69.15" stroke-width="3.51" />
-<line x1="391.93" y1="69.15" x2="392.71" y2="67.99" stroke-width="3.55" />
-<line x1="392.71" y1="67.99" x2="393.53" y2="66.22" stroke-width="3.63" />
-<line x1="393.53" y1="66.22" x2="394.35" y2="64.46" stroke-width="3.73" />
-<line x1="394.35" y1="64.46" x2="394.55" y2="63.39" stroke-width="3.77" />
-<line x1="394.55" y1="63.39" x2="394.76" y2="62.31" stroke-width="3.76" />
-<line x1="394.76" y1="62.31" x2="394.76" y2="61.12" stroke-width="3.77" />
-<line x1="394.76" y1="61.12" x2="394.76" y2="59.93" stroke-width="3.79" />
-<line x1="394.76" y1="59.93" x2="394.46" y2="58.65" stroke-width="3.8" />
-<line x1="394.46" y1="58.65" x2="393.6" y2="57.63" stroke-width="3.72" />
-<line x1="393.6" y1="57.63" x2="392.71" y2="57.17" stroke-width="3.61" />
-<line x1="392.71" y1="57.17" x2="392.16" y2="56.84" stroke-width="3.65" />
-<line x1="392.16" y1="56.84" x2="391.89" y2="56.74" stroke-width="3.86" />
-<line x1="391.89" y1="56.74" x2="390.19" y2="56.88" stroke-width="3.87" />
-<line x1="390.19" y1="56.88" x2="388.33" y2="57.58" stroke-width="3.73" />
-<line x1="388.33" y1="57.58" x2="386.97" y2="58.51" stroke-width="3.73" />
-<line x1="386.97" y1="58.51" x2="386.11" y2="59.3" stroke-width="3.8" />
-<line x1="386.11" y1="59.3" x2="385.25" y2="60.09" stroke-width="3.87" />
-<line x1="385.25" y1="60.09" x2="384.54" y2="60.93" stroke-width="3.93" />
-<line x1="384.54" y1="60.93" x2="383.83" y2="61.77" stroke-width="3.98" />
-<line x1="383.83" y1="61.77" x2="383.22" y2="62.66" stroke-width="4.05" />
-<line x1="383.22" y1="62.66" x2="382.6" y2="63.55" stroke-width="4.14" />
-<line x1="382.6" y1="63.55" x2="381.95" y2="64.78" stroke-width="4.19" />
-<line x1="381.95" y1="64.78" x2="381.3" y2="66.01" stroke-width="4.19" />
-<line x1="381.3" y1="66.01" x2="380.65" y2="67.23" stroke-width="4.2" />
-<line x1="380.65" y1="67.23" x2="380.02" y2="69.08" stroke-width="3.97" />
-<line x1="380.02" y1="69.08" x2="379.77" y2="70.31" stroke-width="3.67" />
-<line x1="379.77" y1="70.31" x2="379.51" y2="71.54" stroke-width="3.53" />
-<line x1="379.51" y1="71.54" x2="379.47" y2="72.92" stroke-width="3.51" />
+<line x1="346.79" y1="57.21" x2="346.09" y2="58.78" stroke-width="4.07" />
+<line x1="346.09" y1="58.78" x2="345.4" y2="60.35" stroke-width="4.18" />
+<line x1="345.4" y1="60.35" x2="344.7" y2="61.91" stroke-width="4.3" />
+<line x1="344.7" y1="61.91" x2="344.03" y2="63.5" stroke-width="4.23" />
+<line x1="344.03" y1="63.5" x2="343.36" y2="65.09" stroke-width="3.99" />
+<line x1="343.36" y1="65.09" x2="342.55" y2="66.83" stroke-width="3.86" />
+<line x1="342.55" y1="66.83" x2="341.74" y2="68.56" stroke-width="3.84" />
+<line x1="341.74" y1="68.56" x2="340.93" y2="70.3" stroke-width="3.83" />
+<line x1="340.93" y1="70.3" x2="340.12" y2="72.04" stroke-width="3.81" />
+<line x1="340.12" y1="72.04" x2="339.31" y2="73.78" stroke-width="3.8" />
+<line x1="339.31" y1="73.78" x2="338.5" y2="75.52" stroke-width="3.78" />
+<line x1="338.5" y1="75.52" x2="337.81" y2="76.96" stroke-width="3.84" />
+<line x1="337.81" y1="76.96" x2="337.11" y2="78.41" stroke-width="3.97" />
+<line x1="337.11" y1="78.41" x2="336.25" y2="79.8" stroke-width="4" />
+<line x1="336.25" y1="79.8" x2="335.39" y2="81.2" stroke-width="3.94" />
+<line x1="335.39" y1="81.2" x2="334.54" y2="82.59" stroke-width="3.88" />
+<line x1="334.54" y1="82.59" x2="333.68" y2="83.98" stroke-width="3.82" />
+<line x1="333.68" y1="83.98" x2="332.78" y2="85.2" stroke-width="3.79" />
+<line x1="332.78" y1="85.2" x2="331.88" y2="86.41" stroke-width="3.77" />
+<line x1="331.88" y1="86.41" x2="330.43" y2="87.67" stroke-width="3.68" />
+<line x1="330.43" y1="87.67" x2="328.99" y2="88.93" stroke-width="3.51" />
+<line x1="328.99" y1="88.93" x2="327.46" y2="89.75" stroke-width="3.41" />
+<line x1="327.46" y1="89.75" x2="326.38" y2="89.92" stroke-width="3.34" />
+<line x1="326.38" y1="89.92" x2="325.3" y2="90.1" stroke-width="3.25" />
+<line x1="325.3" y1="90.1" x2="323.53" y2="89.88" stroke-width="3.1" />
+<line x1="323.53" y1="89.88" x2="322.24" y2="89.43" stroke-width="2.94" />
+<line x1="322.24" y1="89.43" x2="321.43" y2="89.02" stroke-width="2.78" />
+<line x1="321.43" y1="89.02" x2="320.85" y2="88.6" stroke-width="2.52" />
 </g>
 <g mask="url(#tk-m18)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="406.32" y1="57.35" x2="405.95" y2="58.52" stroke-width="4.09" />
-<line x1="405.95" y1="58.52" x2="405.57" y2="59.7" stroke-width="4.01" />
-<line x1="405.57" y1="59.7" x2="404.98" y2="61.18" stroke-width="3.99" />
-<line x1="404.98" y1="61.18" x2="404.38" y2="62.66" stroke-width="4.02" />
-<line x1="404.38" y1="62.66" x2="403.79" y2="64.14" stroke-width="4.05" />
-<line x1="403.79" y1="64.14" x2="403.5" y2="65.17" stroke-width="4.02" />
-<line x1="403.5" y1="65.17" x2="403.21" y2="66.2" stroke-width="3.93" />
-<line x1="403.21" y1="66.2" x2="403.01" y2="67.28" stroke-width="3.9" />
-<line x1="403.01" y1="67.28" x2="402.81" y2="68.36" stroke-width="3.94" />
-<line x1="402.81" y1="68.36" x2="402.81" y2="69.9" stroke-width="4.31" />
-<line x1="402.81" y1="69.9" x2="402.81" y2="71.43" stroke-width="5.01" />
-<line x1="402.81" y1="71.43" x2="402.17" y2="72.76" stroke-width="4.97" />
-<line x1="402.17" y1="72.76" x2="402.17" y2="72.76" stroke-width="4.57" />
-<line x1="402.17" y1="72.76" x2="402.17" y2="72.76" stroke-width="4.57" />
-<line x1="402.17" y1="72.76" x2="402.84" y2="71.45" stroke-width="4.97" />
-<line x1="402.84" y1="71.45" x2="404.19" y2="70.46" stroke-width="5.09" />
-<line x1="404.19" y1="70.46" x2="405.53" y2="69.48" stroke-width="4.54" />
-<line x1="405.53" y1="69.48" x2="406.81" y2="68.29" stroke-width="4.17" />
-<line x1="406.81" y1="68.29" x2="408.09" y2="67.11" stroke-width="3.97" />
-<line x1="408.09" y1="67.11" x2="409.36" y2="65.92" stroke-width="3.77" />
-<line x1="409.36" y1="65.92" x2="410.76" y2="64.77" stroke-width="3.63" />
-<line x1="410.76" y1="64.77" x2="412.16" y2="63.63" stroke-width="3.55" />
-<line x1="412.16" y1="63.63" x2="413.48" y2="62.87" stroke-width="3.56" />
-<line x1="413.48" y1="62.87" x2="414.8" y2="62.12" stroke-width="3.66" />
-<line x1="414.8" y1="62.12" x2="415.96" y2="61.79" stroke-width="3.82" />
-<line x1="415.96" y1="61.79" x2="416.88" y2="61.95" stroke-width="4.21" />
-<line x1="416.88" y1="61.95" x2="417.55" y2="62.54" stroke-width="4.49" />
-<line x1="417.55" y1="62.54" x2="417.78" y2="63.2" stroke-width="4.24" />
-<line x1="417.78" y1="63.2" x2="417.58" y2="64.6" stroke-width="3.8" />
-<line x1="417.58" y1="64.6" x2="416.91" y2="66.45" stroke-width="3.62" />
-<line x1="416.91" y1="66.45" x2="416.25" y2="68.31" stroke-width="3.63" />
-<line x1="416.25" y1="68.31" x2="416.03" y2="69.84" stroke-width="3.97" />
-<line x1="416.03" y1="69.84" x2="415.81" y2="71.37" stroke-width="4.64" />
-<line x1="415.81" y1="71.37" x2="415.23" y2="72.3" stroke-width="4.74" />
-<line x1="415.23" y1="72.3" x2="414.64" y2="73.22" stroke-width="4.29" />
-<line x1="414.64" y1="73.22" x2="414.28" y2="73.78" stroke-width="3.48" />
-<line x1="414.28" y1="73.78" x2="414.97" y2="74.47" stroke-width="2.08" />
-<line x1="414.97" y1="74.47" x2="415.9" y2="74.89" stroke-width="0.65" />
-<line x1="415.9" y1="74.89" x2="414.97" y2="74.47" stroke-width="0.65" />
-<line x1="414.97" y1="74.47" x2="414.28" y2="73.78" stroke-width="2.08" />
-<line x1="414.28" y1="73.78" x2="414.64" y2="73.22" stroke-width="3.48" />
-<line x1="414.64" y1="73.22" x2="415.24" y2="72.31" stroke-width="4.29" />
-<line x1="415.24" y1="72.31" x2="415.84" y2="71.39" stroke-width="4.74" />
-<line x1="415.84" y1="71.39" x2="417.2" y2="70.61" stroke-width="4.54" />
-<line x1="417.2" y1="70.61" x2="418.57" y2="69.83" stroke-width="3.69" />
-<line x1="418.57" y1="69.83" x2="419.67" y2="68.86" stroke-width="3.26" />
-<line x1="419.67" y1="68.86" x2="420.76" y2="67.89" stroke-width="3.26" />
-<line x1="420.76" y1="67.89" x2="421.86" y2="66.92" stroke-width="3.26" />
-<line x1="421.86" y1="66.92" x2="423.05" y2="66.03" stroke-width="3.29" />
-<line x1="423.05" y1="66.03" x2="424.24" y2="65.13" stroke-width="3.35" />
-<line x1="424.24" y1="65.13" x2="425.85" y2="64.3" stroke-width="3.48" />
-<line x1="425.85" y1="64.3" x2="426.9" y2="64.07" stroke-width="3.77" />
-<line x1="426.9" y1="64.07" x2="427.27" y2="64.1" stroke-width="4.09" />
-<line x1="427.27" y1="64.1" x2="428.16" y2="64.86" stroke-width="4.12" />
-<line x1="428.16" y1="64.86" x2="428.58" y2="66.21" stroke-width="3.8" />
-<line x1="428.58" y1="66.21" x2="428.63" y2="67.93" stroke-width="3.63" />
-<line x1="428.63" y1="67.93" x2="428.67" y2="69.66" stroke-width="3.71" />
-<line x1="428.67" y1="69.66" x2="428.72" y2="71.38" stroke-width="3.79" />
-<line x1="428.72" y1="71.38" x2="428.98" y2="72.57" stroke-width="3.78" />
-<line x1="428.98" y1="72.57" x2="429.25" y2="73.75" stroke-width="3.67" />
-<line x1="429.25" y1="73.75" x2="430.54" y2="74.72" stroke-width="3.4" />
-<line x1="430.54" y1="74.72" x2="431.91" y2="74.96" stroke-width="3" />
-<line x1="431.91" y1="74.96" x2="432.99" y2="74.86" stroke-width="2.5" />
+<line x1="397.7" y1="38.98" x2="397.15" y2="40.08" stroke-width="3.77" />
+<line x1="397.15" y1="40.08" x2="396.59" y2="41.18" stroke-width="3.96" />
+<line x1="396.59" y1="41.18" x2="395.88" y2="42.82" stroke-width="4.02" />
+<line x1="395.88" y1="42.82" x2="395.16" y2="44.46" stroke-width="3.96" />
+<line x1="395.16" y1="44.46" x2="394.45" y2="46.1" stroke-width="3.89" />
+<line x1="394.45" y1="46.1" x2="393.74" y2="47.74" stroke-width="3.83" />
+<line x1="393.74" y1="47.74" x2="393.03" y2="49.38" stroke-width="3.76" />
+<line x1="393.03" y1="49.38" x2="392.32" y2="51.02" stroke-width="3.7" />
+<line x1="392.32" y1="51.02" x2="391.59" y2="52.89" stroke-width="3.69" />
+<line x1="391.59" y1="52.89" x2="390.87" y2="54.75" stroke-width="3.74" />
+<line x1="390.87" y1="54.75" x2="390.14" y2="56.61" stroke-width="3.78" />
+<line x1="390.14" y1="56.61" x2="389.83" y2="57.71" stroke-width="3.75" />
+<line x1="389.83" y1="57.71" x2="389.52" y2="58.82" stroke-width="3.62" />
+<line x1="389.52" y1="58.82" x2="388.92" y2="60.39" stroke-width="3.59" />
+<line x1="388.92" y1="60.39" x2="388.32" y2="61.96" stroke-width="3.66" />
+<line x1="388.32" y1="61.96" x2="387.94" y2="63.49" stroke-width="3.72" />
+<line x1="387.94" y1="63.49" x2="387.56" y2="65.01" stroke-width="3.78" />
+<line x1="387.56" y1="65.01" x2="387.51" y2="66.53" stroke-width="4.13" />
+<line x1="387.51" y1="66.53" x2="387.46" y2="68.05" stroke-width="4.78" />
+<line x1="387.46" y1="68.05" x2="387.09" y2="69.01" stroke-width="4.94" />
+<line x1="387.09" y1="69.01" x2="386.71" y2="69.98" stroke-width="4.6" />
+<line x1="386.71" y1="69.98" x2="386.71" y2="69.98" stroke-width="4.43" />
+<line x1="386.71" y1="69.98" x2="387.1" y2="69.02" stroke-width="4.6" />
+<line x1="387.1" y1="69.02" x2="387.49" y2="68.05" stroke-width="4.94" />
+<line x1="387.49" y1="68.05" x2="388.77" y2="67.08" stroke-width="4.65" />
+<line x1="388.77" y1="67.08" x2="390.05" y2="66.11" stroke-width="3.74" />
+<line x1="390.05" y1="66.11" x2="391.17" y2="65.03" stroke-width="3.29" />
+<line x1="391.17" y1="65.03" x2="392.29" y2="63.95" stroke-width="3.28" />
+<line x1="392.29" y1="63.95" x2="393.41" y2="62.87" stroke-width="3.27" />
+<line x1="393.41" y1="62.87" x2="394.81" y2="61.84" stroke-width="3.33" />
+<line x1="394.81" y1="61.84" x2="396.21" y2="60.81" stroke-width="3.46" />
+<line x1="396.21" y1="60.81" x2="397.61" y2="59.78" stroke-width="3.59" />
+<line x1="397.61" y1="59.78" x2="398.93" y2="59.24" stroke-width="3.64" />
+<line x1="398.93" y1="59.24" x2="400.24" y2="58.7" stroke-width="3.61" />
+<line x1="400.24" y1="58.7" x2="401.34" y2="58.59" stroke-width="3.61" />
+<line x1="401.34" y1="58.59" x2="402.43" y2="58.48" stroke-width="3.64" />
+<line x1="402.43" y1="58.48" x2="403.57" y2="58.67" stroke-width="3.69" />
+<line x1="403.57" y1="58.67" x2="404.11" y2="58.97" stroke-width="3.64" />
+<line x1="404.11" y1="58.97" x2="405.06" y2="60.2" stroke-width="3.53" />
+<line x1="405.06" y1="60.2" x2="405.36" y2="61.19" stroke-width="3.51" />
+<line x1="405.36" y1="61.19" x2="405.36" y2="62.38" stroke-width="3.56" />
+<line x1="405.36" y1="62.38" x2="404.99" y2="63.41" stroke-width="3.6" />
+<line x1="404.99" y1="63.41" x2="404.63" y2="64.44" stroke-width="3.63" />
+<line x1="404.63" y1="64.44" x2="404.18" y2="65.07" stroke-width="3.56" />
+<line x1="404.18" y1="65.07" x2="403.28" y2="66.6" stroke-width="3.58" />
+<line x1="403.28" y1="66.6" x2="402.49" y2="67.64" stroke-width="3.68" />
+<line x1="402.49" y1="67.64" x2="401.7" y2="68.68" stroke-width="3.65" />
+<line x1="401.7" y1="68.68" x2="400.71" y2="69.66" stroke-width="3.71" />
+<line x1="400.71" y1="69.66" x2="399.71" y2="70.64" stroke-width="3.86" />
+<line x1="399.71" y1="70.64" x2="398.46" y2="71.57" stroke-width="3.92" />
+<line x1="398.46" y1="71.57" x2="397.2" y2="72.49" stroke-width="3.91" />
+<line x1="397.2" y1="72.49" x2="395.95" y2="73.41" stroke-width="3.89" />
+<line x1="395.95" y1="73.41" x2="394.49" y2="74.23" stroke-width="3.86" />
+<line x1="394.49" y1="74.23" x2="393.03" y2="75.04" stroke-width="3.83" />
+<line x1="393.03" y1="75.04" x2="391.47" y2="75.47" stroke-width="3.7" />
+<line x1="391.47" y1="75.47" x2="389.9" y2="75.9" stroke-width="3.49" />
+<line x1="389.9" y1="75.9" x2="389.3" y2="75.9" stroke-width="3.22" />
 </g>
-<ellipse cx="406.08" cy="56.46" rx="1.96" ry="1.65" transform="rotate(-105.08 406.08 56.46)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.248s" fill="freeze" /></ellipse>
-<ellipse cx="402.4" cy="74.36" rx="1.62" ry="1.03" transform="rotate(81.93 402.4 74.36)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.2923s" fill="freeze" /></ellipse>
-<ellipse cx="402.4" cy="74.36" rx="1.62" ry="1.03" transform="rotate(81.93 402.4 74.36)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.2923s" fill="freeze" /></ellipse>
-<ellipse cx="402.07" cy="73.63" rx="2.02" ry="1.83" transform="rotate(96.31 402.07 73.63)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.2923s" fill="freeze" /></ellipse>
-<ellipse cx="413.7" cy="73.63" rx="1.33" ry="1.16" transform="rotate(-165.58 413.7 73.63)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.3991s" fill="freeze" /></ellipse>
-<ellipse cx="413.7" cy="73.63" rx="1.33" ry="1.16" transform="rotate(-165.58 413.7 73.63)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.4156s" fill="freeze" /></ellipse>
+<ellipse cx="386.77" cy="70.88" rx="2.01" ry="1.77" transform="rotate(86.63 386.77 70.88)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.0344s" fill="freeze" /></ellipse>
+<ellipse cx="386.77" cy="70.88" rx="2.01" ry="1.77" transform="rotate(86.63 386.77 70.88)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.0344s" fill="freeze" /></ellipse>
+<ellipse cx="388.22" cy="75.58" rx="1.13" ry="0.69" transform="rotate(-163.35 388.22 75.58)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.358s" fill="freeze" /></ellipse>
 <g mask="url(#tk-m19)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
-<line x1="448.19" y1="45.04" x2="447.47" y2="44.47" stroke-width="1.99" />
-<line x1="447.47" y1="44.47" x2="446.85" y2="43.84" stroke-width="3.08" />
-<line x1="446.85" y1="43.84" x2="446.7" y2="43.09" stroke-width="3.84" />
-<line x1="446.7" y1="43.09" x2="446.98" y2="42.03" stroke-width="3.91" />
-<line x1="446.98" y1="42.03" x2="447.26" y2="40.96" stroke-width="3.85" />
-<line x1="447.26" y1="40.96" x2="448.05" y2="39.45" stroke-width="3.79" />
-<line x1="448.05" y1="39.45" x2="448.82" y2="38.44" stroke-width="3.77" />
-<line x1="448.82" y1="38.44" x2="449.58" y2="37.43" stroke-width="3.76" />
-<line x1="449.58" y1="37.43" x2="450.93" y2="36.26" stroke-width="3.72" />
-<line x1="450.93" y1="36.26" x2="451.98" y2="35.66" stroke-width="3.6" />
-<line x1="451.98" y1="35.66" x2="453.03" y2="35.06" stroke-width="3.44" />
-<line x1="453.03" y1="35.06" x2="454.34" y2="34.44" stroke-width="3.4" />
-<line x1="454.34" y1="34.44" x2="455.34" y2="34.22" stroke-width="3.33" />
-<line x1="455.34" y1="34.22" x2="456.53" y2="34.09" stroke-width="3.15" />
-<line x1="456.53" y1="34.09" x2="456.92" y2="34.15" stroke-width="2.93" />
-<line x1="456.92" y1="34.15" x2="458.57" y2="34.25" stroke-width="2.87" />
-<line x1="458.57" y1="34.25" x2="459.5" y2="34.5" stroke-width="3.03" />
-<line x1="459.5" y1="34.5" x2="460.58" y2="35.17" stroke-width="3.26" />
-<line x1="460.58" y1="35.17" x2="461.38" y2="35.94" stroke-width="3.57" />
-<line x1="461.38" y1="35.94" x2="461.72" y2="36.46" stroke-width="3.97" />
-<line x1="461.72" y1="36.46" x2="461.74" y2="37.79" stroke-width="4.18" />
-<line x1="461.74" y1="37.79" x2="461.76" y2="39.13" stroke-width="4.16" />
-<line x1="461.76" y1="39.13" x2="461.78" y2="40.46" stroke-width="4.14" />
-<line x1="461.78" y1="40.46" x2="461.56" y2="41.57" stroke-width="4.12" />
-<line x1="461.56" y1="41.57" x2="461.35" y2="42.68" stroke-width="4.11" />
-<line x1="461.35" y1="42.68" x2="460.81" y2="44.51" stroke-width="4.03" />
-<line x1="460.81" y1="44.51" x2="460.27" y2="46.35" stroke-width="3.88" />
-<line x1="460.27" y1="46.35" x2="459.6" y2="47.63" stroke-width="3.79" />
-<line x1="459.6" y1="47.63" x2="458.93" y2="48.91" stroke-width="3.76" />
-<line x1="458.93" y1="48.91" x2="457.92" y2="50.01" stroke-width="3.68" />
-<line x1="457.92" y1="50.01" x2="456.92" y2="51.1" stroke-width="3.57" />
-<line x1="456.92" y1="51.1" x2="456.15" y2="51.76" stroke-width="3.54" />
-<line x1="456.15" y1="51.76" x2="455.39" y2="52.42" stroke-width="3.58" />
-<line x1="455.39" y1="52.42" x2="454.3" y2="53.29" stroke-width="3.74" />
-<line x1="454.3" y1="53.29" x2="453.22" y2="54.17" stroke-width="4.01" />
-<line x1="453.22" y1="54.17" x2="452.57" y2="54.83" stroke-width="4.01" />
-<line x1="452.57" y1="54.83" x2="451.71" y2="55.48" stroke-width="3.91" />
-<line x1="451.71" y1="55.48" x2="450.85" y2="56.14" stroke-width="3.96" />
-<line x1="450.85" y1="56.14" x2="449.63" y2="57.36" stroke-width="4.04" />
-<line x1="449.63" y1="57.36" x2="448.47" y2="58.95" stroke-width="4.18" />
-<line x1="448.47" y1="58.95" x2="447.32" y2="60.53" stroke-width="4.36" />
-<line x1="447.32" y1="60.53" x2="446.8" y2="61.65" stroke-width="4.41" />
-<line x1="446.8" y1="61.65" x2="446.29" y2="62.76" stroke-width="4.34" />
-<line x1="446.29" y1="62.76" x2="445.84" y2="64.36" stroke-width="4.03" />
+<line x1="418.29" y1="57.19" x2="417.86" y2="58.34" stroke-width="3.47" />
+<line x1="417.86" y1="58.34" x2="417.09" y2="59.93" stroke-width="3.83" />
+<line x1="417.09" y1="59.93" x2="416.33" y2="61.53" stroke-width="3.96" />
+<line x1="416.33" y1="61.53" x2="415.79" y2="62.9" stroke-width="4.04" />
+<line x1="415.79" y1="62.9" x2="415.25" y2="64.27" stroke-width="4.06" />
+<line x1="415.25" y1="64.27" x2="414.71" y2="65.64" stroke-width="4.07" />
+<line x1="414.71" y1="65.64" x2="414.34" y2="67.04" stroke-width="4.03" />
+<line x1="414.34" y1="67.04" x2="413.96" y2="68.44" stroke-width="3.94" />
+<line x1="413.96" y1="68.44" x2="413.77" y2="69.91" stroke-width="3.88" />
+<line x1="413.77" y1="69.91" x2="413.59" y2="71.38" stroke-width="3.87" />
+<line x1="413.59" y1="71.38" x2="413.8" y2="72.94" stroke-width="4.09" />
+<line x1="413.8" y1="72.94" x2="414.55" y2="73.9" stroke-width="4.28" />
+<line x1="414.55" y1="73.9" x2="415.55" y2="74.63" stroke-width="4.38" />
+<line x1="415.55" y1="74.63" x2="416.39" y2="74.71" stroke-width="4.23" />
+<line x1="416.39" y1="74.71" x2="416.86" y2="74.6" stroke-width="3.88" />
+<line x1="416.86" y1="74.6" x2="417.9" y2="74.2" stroke-width="3.66" />
+<line x1="417.9" y1="74.2" x2="418.94" y2="73.79" stroke-width="3.34" />
+<line x1="418.94" y1="73.79" x2="420.01" y2="73.06" stroke-width="3.12" />
+<line x1="420.01" y1="73.06" x2="421.08" y2="72.32" stroke-width="3" />
+<line x1="421.08" y1="72.32" x2="421.85" y2="71.48" stroke-width="2.88" />
+<line x1="421.85" y1="71.48" x2="422.61" y2="70.65" stroke-width="2.75" />
+<line x1="422.61" y1="70.65" x2="423.76" y2="69.76" stroke-width="2.65" />
+<line x1="423.76" y1="69.76" x2="424.75" y2="69.49" stroke-width="3.66" />
 </g>
-<circle cx="443.06" cy="75.43" r="2.79" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.223s" fill="freeze" /></circle>
-<ellipse cx="443.55" cy="74.66" rx="2.32" ry="2.23" transform="rotate(-57.58 443.55 74.66)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.223s" fill="freeze" /></ellipse>
-<ellipse cx="444.09" cy="75.23" rx="2.45" ry="2.23" transform="rotate(-11.23 444.09 75.23)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.223s" fill="freeze" /></ellipse>
-<ellipse cx="442.31" cy="76.18" rx="2.45" ry="2.23" transform="rotate(135.1 442.31 76.18)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.223s" fill="freeze" /></ellipse>
-<ellipse cx="441.98" cy="75.81" rx="2.54" ry="2.23" transform="rotate(160.77 441.98 75.81)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.223s" fill="freeze" /></ellipse>
+<ellipse cx="418.34" cy="56.58" rx="1.41" ry="1.27" transform="rotate(-85.66 418.34 56.58)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.458s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m20)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="428.54" y1="58.62" x2="428.23" y2="60.23" stroke-width="4.51" />
+<line x1="428.23" y1="60.23" x2="427.92" y2="61.85" stroke-width="4.27" />
+<line x1="427.92" y1="61.85" x2="427.46" y2="63.08" stroke-width="4.11" />
+<line x1="427.46" y1="63.08" x2="427" y2="64.32" stroke-width="4.03" />
+<line x1="427" y1="64.32" x2="426.43" y2="65.6" stroke-width="4.01" />
+<line x1="426.43" y1="65.6" x2="425.87" y2="66.88" stroke-width="4.05" />
+<line x1="425.87" y1="66.88" x2="425.32" y2="68.2" stroke-width="4.14" />
+<line x1="425.32" y1="68.2" x2="425.3" y2="69.46" stroke-width="3.97" />
+<line x1="425.3" y1="69.46" x2="425.29" y2="70.73" stroke-width="3.47" />
+<line x1="425.29" y1="70.73" x2="425.32" y2="72.67" stroke-width="3.28" />
+<line x1="425.32" y1="72.67" x2="425.64" y2="73.82" stroke-width="3.44" />
+<line x1="425.64" y1="73.82" x2="425.96" y2="74.97" stroke-width="3.64" />
+<line x1="425.96" y1="74.97" x2="426.66" y2="75.95" stroke-width="3.84" />
+<line x1="426.66" y1="75.95" x2="427.35" y2="76.93" stroke-width="4.04" />
+</g>
+<ellipse cx="428.76" cy="57.88" rx="1.93" ry="1.85" transform="rotate(-73.05 428.76 57.88)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.764s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m21)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="442.82" y1="49" x2="443.5" y2="48.15" stroke-width="4.14" />
+<line x1="443.5" y1="48.15" x2="444.12" y2="47.14" stroke-width="4.19" />
+</g>
+<ellipse cx="441.64" cy="48.6" rx="1.24" ry="0.62" transform="rotate(-161.34 441.64 48.6)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.965s" fill="freeze" /></ellipse>
+<ellipse cx="444" cy="46.16" rx="2.05" ry="1.7" transform="rotate(-96.6 444 46.16)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="6.977s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m22)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="440.01" y1="61.72" x2="439.37" y2="63.57" stroke-width="3.96" />
+<line x1="439.37" y1="63.57" x2="438.73" y2="65.43" stroke-width="3.95" />
+<line x1="438.73" y1="65.43" x2="438.09" y2="67.28" stroke-width="3.94" />
+<line x1="438.09" y1="67.28" x2="437.44" y2="69.14" stroke-width="3.93" />
+<line x1="437.44" y1="69.14" x2="436.8" y2="71" stroke-width="3.91" />
+<line x1="436.8" y1="71" x2="436.42" y2="72.45" stroke-width="3.82" />
+<line x1="436.42" y1="72.45" x2="436.04" y2="73.9" stroke-width="3.64" />
+<line x1="436.04" y1="73.9" x2="435.95" y2="75.2" stroke-width="3.28" />
+</g>
+<ellipse cx="439.85" cy="60.93" rx="1.79" ry="1.59" transform="rotate(-101.47 439.85 60.93)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.127s" fill="freeze" /></ellipse>
+<ellipse cx="436.19" cy="76.38" rx="1.2" ry="0.9" transform="rotate(78.55 436.19 76.38)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.201s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m23)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="459.27" y1="39.02" x2="459.2" y2="39.62" stroke-width="3.7" />
+<line x1="459.2" y1="39.62" x2="458.88" y2="41.3" stroke-width="4.19" />
+<line x1="458.88" y1="41.3" x2="458.22" y2="42.93" stroke-width="4.31" />
+<line x1="458.22" y1="42.93" x2="457.55" y2="44.55" stroke-width="4.15" />
+<line x1="457.55" y1="44.55" x2="456.89" y2="46.17" stroke-width="4" />
+<line x1="456.89" y1="46.17" x2="456.23" y2="47.79" stroke-width="3.84" />
+<line x1="456.23" y1="47.79" x2="455.56" y2="49.41" stroke-width="3.69" />
+<line x1="455.56" y1="49.41" x2="454.88" y2="51.07" stroke-width="3.61" />
+<line x1="454.88" y1="51.07" x2="454.2" y2="52.74" stroke-width="3.61" />
+<line x1="454.2" y1="52.74" x2="453.52" y2="54.4" stroke-width="3.62" />
+<line x1="453.52" y1="54.4" x2="452.84" y2="56.07" stroke-width="3.62" />
+<line x1="452.84" y1="56.07" x2="452.36" y2="57.54" stroke-width="3.47" />
+<line x1="452.36" y1="57.54" x2="451.76" y2="59.03" stroke-width="3.38" />
+<line x1="451.76" y1="59.03" x2="451.67" y2="59.49" stroke-width="3.41" />
+<line x1="451.67" y1="59.49" x2="451.5" y2="59.92" stroke-width="3.2" />
+<line x1="451.5" y1="59.92" x2="451.32" y2="60.51" stroke-width="3.05" />
+<line x1="451.32" y1="60.51" x2="450.99" y2="61.54" stroke-width="3.19" />
+<line x1="450.99" y1="61.54" x2="450.78" y2="61.91" stroke-width="3.46" />
+<line x1="450.78" y1="61.91" x2="450.32" y2="63.18" stroke-width="3.65" />
+<line x1="450.32" y1="63.18" x2="449.79" y2="64.96" stroke-width="3.69" />
+<line x1="449.79" y1="64.96" x2="449.26" y2="66.74" stroke-width="3.69" />
+<line x1="449.26" y1="66.74" x2="448.74" y2="68.52" stroke-width="3.69" />
+<line x1="448.74" y1="68.52" x2="448.21" y2="70.3" stroke-width="3.7" />
+<line x1="448.21" y1="70.3" x2="447.68" y2="72.08" stroke-width="3.7" />
+<line x1="447.68" y1="72.08" x2="447.46" y2="73.71" stroke-width="3.65" />
+<line x1="447.46" y1="73.71" x2="447.24" y2="75.34" stroke-width="3.54" />
+<line x1="447.24" y1="75.34" x2="447.43" y2="77.06" stroke-width="3.26" />
+</g>
+<ellipse cx="458.91" cy="38.49" rx="1.49" ry="1.36" transform="rotate(-124.22 458.91 38.49)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.301s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m24)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="472.77" y1="68.98" x2="471.57" y2="69.16" stroke-width="3.78" />
+<line x1="471.57" y1="69.16" x2="470.59" y2="69.53" stroke-width="2.6" />
+<line x1="470.59" y1="69.53" x2="469.06" y2="70.76" stroke-width="2.65" />
+<line x1="469.06" y1="70.76" x2="467.54" y2="71.98" stroke-width="2.66" />
+<line x1="467.54" y1="71.98" x2="466.55" y2="72.68" stroke-width="2.7" />
+<line x1="466.55" y1="72.68" x2="465.57" y2="73.38" stroke-width="2.77" />
+<line x1="465.57" y1="73.38" x2="464.6" y2="73.82" stroke-width="2.86" />
+<line x1="464.6" y1="73.82" x2="463.63" y2="74.27" stroke-width="2.96" />
+<line x1="463.63" y1="74.27" x2="462.33" y2="74.58" stroke-width="3.12" />
+<line x1="462.33" y1="74.58" x2="460.79" y2="74.57" stroke-width="3.37" />
+<line x1="460.79" y1="74.57" x2="459.62" y2="73.84" stroke-width="3.52" />
+<line x1="459.62" y1="73.84" x2="458.95" y2="72.78" stroke-width="3.58" />
+<line x1="458.95" y1="72.78" x2="458.92" y2="71.38" stroke-width="3.6" />
+<line x1="458.92" y1="71.38" x2="459.38" y2="69.66" stroke-width="3.59" />
+<line x1="459.38" y1="69.66" x2="459.84" y2="67.95" stroke-width="3.63" />
+<line x1="459.84" y1="67.95" x2="460.52" y2="66.47" stroke-width="3.67" />
+<line x1="460.52" y1="66.47" x2="461.2" y2="65" stroke-width="3.7" />
+<line x1="461.2" y1="65" x2="461.99" y2="63.9" stroke-width="3.73" />
+<line x1="461.99" y1="63.9" x2="462.78" y2="62.8" stroke-width="3.75" />
+<line x1="462.78" y1="62.8" x2="463.57" y2="61.7" stroke-width="3.78" />
+<line x1="463.57" y1="61.7" x2="464.49" y2="60.8" stroke-width="3.83" />
+<line x1="464.49" y1="60.8" x2="465.41" y2="59.91" stroke-width="3.93" />
+<line x1="465.41" y1="59.91" x2="466.66" y2="59.24" stroke-width="3.95" />
+<line x1="466.66" y1="59.24" x2="467.74" y2="59" stroke-width="3.84" />
+<line x1="467.74" y1="59" x2="468.88" y2="59.16" stroke-width="3.57" />
+<line x1="468.88" y1="59.16" x2="470.01" y2="59.32" stroke-width="3.22" />
+<line x1="470.01" y1="59.32" x2="471.28" y2="59.82" stroke-width="3.03" />
+<line x1="471.28" y1="59.82" x2="472.2" y2="60.39" stroke-width="3.21" />
+<line x1="472.2" y1="60.39" x2="472.92" y2="60.78" stroke-width="3.33" />
+<line x1="472.92" y1="60.78" x2="473.94" y2="61.15" stroke-width="4.28" />
+<line x1="473.94" y1="61.15" x2="474.37" y2="61.86" stroke-width="4.71" />
+<line x1="474.37" y1="61.86" x2="474.91" y2="60.16" stroke-width="4.1" />
+<line x1="474.91" y1="60.16" x2="475.44" y2="58.46" stroke-width="4.01" />
+<line x1="475.44" y1="58.46" x2="475.9" y2="56.98" stroke-width="4.01" />
+<line x1="475.9" y1="56.98" x2="476.35" y2="55.5" stroke-width="4.09" />
+<line x1="476.35" y1="55.5" x2="476.81" y2="54.02" stroke-width="4.18" />
+<line x1="476.81" y1="54.02" x2="477.26" y2="52.54" stroke-width="4.27" />
+<line x1="477.26" y1="52.54" x2="477.8" y2="51.12" stroke-width="4.32" />
+<line x1="477.8" y1="51.12" x2="478.34" y2="49.7" stroke-width="4.35" />
+<line x1="478.34" y1="49.7" x2="478.89" y2="48.29" stroke-width="4.38" />
+<line x1="478.89" y1="48.29" x2="479.5" y2="46.69" stroke-width="4.41" />
+<line x1="479.5" y1="46.69" x2="480.1" y2="45.1" stroke-width="4.45" />
+<line x1="480.1" y1="45.1" x2="480.82" y2="43.57" stroke-width="4.47" />
+<line x1="480.82" y1="43.57" x2="481.53" y2="42.04" stroke-width="4.5" />
+<line x1="481.53" y1="42.04" x2="482.24" y2="40.51" stroke-width="4.52" />
+</g>
+<ellipse cx="482.21" cy="39.69" rx="1.95" ry="1.81" transform="rotate(-91.85 482.21 39.69)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="7.943s" fill="freeze" /></ellipse>
+<g mask="url(#tk-m25)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="474.37" y1="61.86" x2="474.01" y2="62.99" stroke-width="4.18" />
+<line x1="474.01" y1="62.99" x2="473.85" y2="64.8" stroke-width="4.04" />
+<line x1="473.85" y1="64.8" x2="473.57" y2="66.18" stroke-width="3.97" />
+<line x1="473.57" y1="66.18" x2="473.29" y2="67.57" stroke-width="4.17" />
+<line x1="473.29" y1="67.57" x2="473.21" y2="69.01" stroke-width="4.2" />
+<line x1="473.21" y1="69.01" x2="473.13" y2="70.44" stroke-width="4.06" />
+<line x1="473.13" y1="70.44" x2="473.04" y2="71.88" stroke-width="4" />
+<line x1="473.04" y1="71.88" x2="472.94" y2="73.31" stroke-width="4.01" />
+<line x1="472.94" y1="73.31" x2="473.02" y2="74.74" stroke-width="3.93" />
+<line x1="473.02" y1="74.74" x2="473.09" y2="76.17" stroke-width="3.75" />
+<line x1="473.09" y1="76.17" x2="473.35" y2="77.24" stroke-width="3.59" />
+<line x1="473.35" y1="77.24" x2="473.6" y2="78.3" stroke-width="3.43" />
+</g>
+<g mask="url(#tk-m26)" fill="none" stroke="#1d42ac" stroke-linecap="round" stroke-linejoin="round">
+<line x1="494.34" y1="45.04" x2="493.62" y2="44.47" stroke-width="1.99" />
+<line x1="493.62" y1="44.47" x2="492.99" y2="43.84" stroke-width="3.08" />
+<line x1="492.99" y1="43.84" x2="492.84" y2="43.09" stroke-width="3.84" />
+<line x1="492.84" y1="43.09" x2="493.13" y2="42.03" stroke-width="3.91" />
+<line x1="493.13" y1="42.03" x2="493.41" y2="40.96" stroke-width="3.85" />
+<line x1="493.41" y1="40.96" x2="494.19" y2="39.45" stroke-width="3.79" />
+<line x1="494.19" y1="39.45" x2="494.96" y2="38.44" stroke-width="3.77" />
+<line x1="494.96" y1="38.44" x2="495.73" y2="37.43" stroke-width="3.76" />
+<line x1="495.73" y1="37.43" x2="497.08" y2="36.26" stroke-width="3.72" />
+<line x1="497.08" y1="36.26" x2="498.13" y2="35.66" stroke-width="3.6" />
+<line x1="498.13" y1="35.66" x2="499.17" y2="35.06" stroke-width="3.44" />
+<line x1="499.17" y1="35.06" x2="500.49" y2="34.44" stroke-width="3.4" />
+<line x1="500.49" y1="34.44" x2="501.49" y2="34.22" stroke-width="3.33" />
+<line x1="501.49" y1="34.22" x2="502.68" y2="34.09" stroke-width="3.15" />
+<line x1="502.68" y1="34.09" x2="503.07" y2="34.15" stroke-width="2.93" />
+<line x1="503.07" y1="34.15" x2="504.72" y2="34.25" stroke-width="2.87" />
+<line x1="504.72" y1="34.25" x2="505.64" y2="34.5" stroke-width="3.03" />
+<line x1="505.64" y1="34.5" x2="506.73" y2="35.17" stroke-width="3.26" />
+<line x1="506.73" y1="35.17" x2="507.52" y2="35.94" stroke-width="3.57" />
+<line x1="507.52" y1="35.94" x2="507.86" y2="36.46" stroke-width="3.97" />
+<line x1="507.86" y1="36.46" x2="507.88" y2="37.79" stroke-width="4.18" />
+<line x1="507.88" y1="37.79" x2="507.9" y2="39.13" stroke-width="4.16" />
+<line x1="507.9" y1="39.13" x2="507.92" y2="40.46" stroke-width="4.14" />
+<line x1="507.92" y1="40.46" x2="507.71" y2="41.57" stroke-width="4.12" />
+<line x1="507.71" y1="41.57" x2="507.49" y2="42.68" stroke-width="4.11" />
+<line x1="507.49" y1="42.68" x2="506.95" y2="44.51" stroke-width="4.03" />
+<line x1="506.95" y1="44.51" x2="506.41" y2="46.35" stroke-width="3.88" />
+<line x1="506.41" y1="46.35" x2="505.74" y2="47.63" stroke-width="3.79" />
+<line x1="505.74" y1="47.63" x2="505.07" y2="48.91" stroke-width="3.76" />
+<line x1="505.07" y1="48.91" x2="504.07" y2="50.01" stroke-width="3.68" />
+<line x1="504.07" y1="50.01" x2="503.07" y2="51.1" stroke-width="3.57" />
+<line x1="503.07" y1="51.1" x2="502.3" y2="51.76" stroke-width="3.54" />
+<line x1="502.3" y1="51.76" x2="501.53" y2="52.42" stroke-width="3.58" />
+<line x1="501.53" y1="52.42" x2="500.45" y2="53.29" stroke-width="3.74" />
+<line x1="500.45" y1="53.29" x2="499.37" y2="54.17" stroke-width="4.01" />
+<line x1="499.37" y1="54.17" x2="498.72" y2="54.83" stroke-width="4.01" />
+<line x1="498.72" y1="54.83" x2="497.85" y2="55.48" stroke-width="3.91" />
+<line x1="497.85" y1="55.48" x2="496.99" y2="56.14" stroke-width="3.96" />
+<line x1="496.99" y1="56.14" x2="495.77" y2="57.36" stroke-width="4.04" />
+<line x1="495.77" y1="57.36" x2="494.62" y2="58.95" stroke-width="4.18" />
+<line x1="494.62" y1="58.95" x2="493.46" y2="60.53" stroke-width="4.36" />
+<line x1="493.46" y1="60.53" x2="492.95" y2="61.65" stroke-width="4.41" />
+<line x1="492.95" y1="61.65" x2="492.44" y2="62.76" stroke-width="4.34" />
+<line x1="492.44" y1="62.76" x2="491.99" y2="64.36" stroke-width="4.03" />
+</g>
+<circle cx="489.2" cy="75.43" r="2.79" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="8.724s" fill="freeze" /></circle>
+<ellipse cx="489.7" cy="74.66" rx="2.32" ry="2.23" transform="rotate(-57.58 489.7 74.66)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="8.724s" fill="freeze" /></ellipse>
+<ellipse cx="490.23" cy="75.23" rx="2.45" ry="2.23" transform="rotate(-11.23 490.23 75.23)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="8.724s" fill="freeze" /></ellipse>
+<ellipse cx="488.45" cy="76.18" rx="2.45" ry="2.23" transform="rotate(135.1 488.45 76.18)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="8.724s" fill="freeze" /></ellipse>
+<ellipse cx="488.12" cy="75.81" rx="2.54" ry="2.23" transform="rotate(160.77 488.12 75.81)" fill="#1d42ac" opacity="0"><set attributeName="opacity" to="1" begin="8.724s" fill="freeze" /></ellipse>
 </svg>

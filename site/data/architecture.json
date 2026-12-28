@@ -811,5 +811,989 @@
    "type": "studied_at",
    "to": "harvardgsd"
   }
- ]
+ ],
+ "works": {
+  "brunelleschi": [
+   [
+    1436,
+    "Florence Cathedral dome"
+   ],
+   [
+    1445,
+    "Ospedale degli Innocenti"
+   ],
+   [
+    1461,
+    "Pazzi Chapel"
+   ]
+  ],
+  "alberti": [
+   [
+    1470,
+    "Santa Maria Novella facade"
+   ],
+   [
+    1472,
+    "Sant'Andrea, Mantua"
+   ]
+  ],
+  "sinan": [
+   [
+    1548,
+    "Şehzade Mosque"
+   ],
+   [
+    1557,
+    "Süleymaniye Mosque"
+   ],
+   [
+    1575,
+    "Selimiye Mosque"
+   ]
+  ],
+  "palladio": [
+   [
+    1559,
+    "Villa Barbaro"
+   ],
+   [
+    1570,
+    "Palazzo Chiericati"
+   ],
+   [
+    1580,
+    "Teatro Olimpico"
+   ]
+  ],
+  "ledoux": [
+   [
+    1779,
+    "Royal Saltworks, Arc-et-Senans"
+   ]
+  ],
+  "schinkel": [
+   [
+    1821,
+    "Konzerthaus Berlin"
+   ],
+   [
+    1830,
+    "Altes Museum"
+   ],
+   [
+    1836,
+    "Bauakademie"
+   ]
+  ],
+  "semper": [
+   [
+    1841,
+    "Dresden Opera House"
+   ],
+   [
+    1888,
+    "Burgtheater"
+   ]
+  ],
+  "richardson": [
+   [
+    1877,
+    "Trinity Church, Boston"
+   ],
+   [
+    1887,
+    "Marshall Field Store"
+   ],
+   [
+    1888,
+    "Allegheny Courthouse"
+   ]
+  ],
+  "wagner": [
+   [
+    1899,
+    "Majolikahaus"
+   ],
+   [
+    1907,
+    "Kirche am Steinhof"
+   ],
+   [
+    1912,
+    "Postal Savings Bank"
+   ]
+  ],
+  "gaudi": [
+   [
+    1888,
+    "Palau Güell"
+   ],
+   [
+    1906,
+    "Casa Batlló"
+   ],
+   [
+    1912,
+    "Casa Milà"
+   ],
+   [
+    1914,
+    "Park Güell"
+   ]
+  ],
+  "sullivan": [
+   [
+    1889,
+    "Auditorium Building"
+   ],
+   [
+    1891,
+    "Wainwright Building"
+   ],
+   [
+    1904,
+    "Carson Pirie Scott Store"
+   ]
+  ],
+  "wright": [
+   [
+    1910,
+    "Robie House"
+   ],
+   [
+    1923,
+    "Imperial Hotel, Tokyo"
+   ],
+   [
+    1937,
+    "Fallingwater"
+   ],
+   [
+    1939,
+    "Johnson Wax Building"
+   ],
+   [
+    1959,
+    "Guggenheim Museum"
+   ]
+  ],
+  "behrens": [
+   [
+    1909,
+    "AEG Turbine Factory"
+   ]
+  ],
+  "loos": [
+   [
+    1910,
+    "Goldman & Salatsch Building"
+   ],
+   [
+    1928,
+    "Villa Müller"
+   ]
+  ],
+  "morgan": [
+   [
+    1913,
+    "Asilomar buildings"
+   ],
+   [
+    1947,
+    "Hearst Castle"
+   ]
+  ],
+  "perret": [
+   [
+    1903,
+    "Rue Franklin apartments"
+   ],
+   [
+    1913,
+    "Théâtre des Champs-Élysées"
+   ],
+   [
+    1923,
+    "Notre-Dame du Raincy"
+   ]
+  ],
+  "gropius": [
+   [
+    1913,
+    "Fagus Factory"
+   ],
+   [
+    1926,
+    "Bauhaus Dessau"
+   ],
+   [
+    1938,
+    "Gropius House"
+   ],
+   [
+    1963,
+    "Pan Am Building"
+   ]
+  ],
+  "mies": [
+   [
+    1929,
+    "Barcelona Pavilion"
+   ],
+   [
+    1930,
+    "Villa Tugendhat"
+   ],
+   [
+    1951,
+    "Farnsworth House"
+   ],
+   [
+    1956,
+    "Crown Hall"
+   ],
+   [
+    1958,
+    "Seagram Building"
+   ],
+   [
+    1968,
+    "Neue Nationalgalerie"
+   ]
+  ],
+  "corbusier": [
+   [
+    1931,
+    "Villa Savoye"
+   ],
+   [
+    1952,
+    "Unité d'Habitation"
+   ],
+   [
+    1955,
+    "Chandigarh High Court"
+   ],
+   [
+    1955,
+    "Ronchamp chapel"
+   ],
+   [
+    1960,
+    "La Tourette"
+   ],
+   [
+    1963,
+    "Carpenter Center"
+   ]
+  ],
+  "neutra": [
+   [
+    1929,
+    "Lovell Health House"
+   ],
+   [
+    1946,
+    "Kaufmann Desert House"
+   ]
+  ],
+  "aalto": [
+   [
+    1933,
+    "Paimio Sanatorium"
+   ],
+   [
+    1935,
+    "Viipuri Library"
+   ],
+   [
+    1939,
+    "Villa Mairea"
+   ],
+   [
+    1952,
+    "Säynätsalo Town Hall"
+   ],
+   [
+    1971,
+    "Finlandia Hall"
+   ]
+  ],
+  "fathy": [
+   [
+    1948,
+    "New Gourna Village"
+   ]
+  ],
+  "kahn": [
+   [
+    1953,
+    "Yale Art Gallery"
+   ],
+   [
+    1965,
+    "Salk Institute"
+   ],
+   [
+    1972,
+    "Kimbell Art Museum"
+   ],
+   [
+    1982,
+    "National Assembly, Dhaka"
+   ]
+  ],
+  "breuer": [
+   [
+    1958,
+    "UNESCO Headquarters"
+   ],
+   [
+    1961,
+    "Saint John's Abbey Church"
+   ],
+   [
+    1966,
+    "Whitney Museum"
+   ]
+  ],
+  "barragan": [
+   [
+    1948,
+    "Barragán House"
+   ],
+   [
+    1968,
+    "Cuadra San Cristóbal"
+   ],
+   [
+    1976,
+    "Gilardi House"
+   ]
+  ],
+  "maekawa": [
+   [
+    1961,
+    "Tokyo Bunka Kaikan"
+   ]
+  ],
+  "sakakura": [
+   [
+    1937,
+    "Japan Pavilion, Paris"
+   ],
+   [
+    1951,
+    "Kamakura Museum of Modern Art"
+   ]
+  ],
+  "johnson": [
+   [
+    1949,
+    "Glass House"
+   ],
+   [
+    1984,
+    "AT&T Building"
+   ]
+  ],
+  "niemeyer": [
+   [
+    1943,
+    "Pampulha church"
+   ],
+   [
+    1958,
+    "Palácio da Alvorada"
+   ],
+   [
+    1960,
+    "National Congress, Brasília"
+   ],
+   [
+    1970,
+    "Brasília Cathedral"
+   ],
+   [
+    1996,
+    "Niterói Museum"
+   ]
+  ],
+  "costa": [
+   [
+    1943,
+    "Ministry of Education, Rio"
+   ],
+   [
+    1960,
+    "Brasília Pilot Plan"
+   ]
+  ],
+  "tange": [
+   [
+    1955,
+    "Hiroshima Peace Museum"
+   ],
+   [
+    1964,
+    "St Mary's Cathedral, Tokyo"
+   ],
+   [
+    1964,
+    "Yoyogi National Gymnasium"
+   ],
+   [
+    1991,
+    "Tokyo Metropolitan Government"
+   ]
+  ],
+  "drew": [
+   [
+    1960,
+    "Chandigarh housing and schools"
+   ]
+  ],
+  "fry": [
+   [
+    1959,
+    "University College Ibadan"
+   ]
+  ],
+  "bobardi": [
+   [
+    1951,
+    "Glass House, São Paulo"
+   ],
+   [
+    1968,
+    "São Paulo Museum of Art"
+   ],
+   [
+    1986,
+    "SESC Pompéia"
+   ]
+  ],
+  "saarinen": [
+   [
+    1956,
+    "General Motors Technical Center"
+   ],
+   [
+    1962,
+    "Dulles Airport"
+   ],
+   [
+    1962,
+    "TWA Flight Center"
+   ],
+   [
+    1965,
+    "Gateway Arch"
+   ]
+  ],
+  "deSilva": [
+   [
+    1951,
+    "Karunaratne House"
+   ]
+  ],
+  "bawa": [
+   [
+    1962,
+    "Ena de Silva House"
+   ],
+   [
+    1982,
+    "Sri Lankan Parliament"
+   ],
+   [
+    1998,
+    "Lunuganga garden"
+   ]
+  ],
+  "utzon": [
+   [
+    1973,
+    "Sydney Opera House"
+   ],
+   [
+    1976,
+    "Bagsværd Church"
+   ],
+   [
+    1982,
+    "Kuwait National Assembly"
+   ]
+  ],
+  "rudolph": [
+   [
+    1963,
+    "Yale Art and Architecture Building"
+   ]
+  ],
+  "pei": [
+   [
+    1978,
+    "East Building, National Gallery"
+   ],
+   [
+    1989,
+    "Louvre Pyramid"
+   ],
+   [
+    1990,
+    "Bank of China Tower"
+   ],
+   [
+    2008,
+    "Museum of Islamic Art"
+   ]
+  ],
+  "venturi": [
+   [
+    1964,
+    "Vanna Venturi House"
+   ],
+   [
+    1991,
+    "Sainsbury Wing"
+   ]
+  ],
+  "doshi": [
+   [
+    1962,
+    "CEPT School of Architecture"
+   ],
+   [
+    1980,
+    "Sangath studio"
+   ],
+   [
+    1986,
+    "Aranya housing"
+   ],
+   [
+    1994,
+    "Amdavad ni Gufa"
+   ]
+  ],
+  "correa": [
+   [
+    1963,
+    "Gandhi Ashram Museum"
+   ],
+   [
+    1983,
+    "Kanchanjunga Apartments"
+   ],
+   [
+    1992,
+    "Jawahar Kala Kendra"
+   ]
+  ],
+  "maki": [
+   [
+    1969,
+    "Hillside Terrace, first phase"
+   ],
+   [
+    1985,
+    "Spiral"
+   ],
+   [
+    2013,
+    "4 World Trade Center"
+   ]
+  ],
+  "isozaki": [
+   [
+    1974,
+    "Gunma Museum of Modern Art"
+   ],
+   [
+    1986,
+    "MOCA Los Angeles"
+   ]
+  ],
+  "kurokawa": [
+   [
+    1972,
+    "Nakagin Capsule Tower"
+   ],
+   [
+    2007,
+    "National Art Center Tokyo"
+   ]
+  ],
+  "gehry": [
+   [
+    1978,
+    "Gehry House"
+   ],
+   [
+    1989,
+    "Vitra Design Museum"
+   ],
+   [
+    1997,
+    "Guggenheim Bilbao"
+   ],
+   [
+    2003,
+    "Disney Concert Hall"
+   ],
+   [
+    2014,
+    "Fondation Louis Vuitton"
+   ]
+  ],
+  "rossi": [
+   [
+    1974,
+    "Gallaratese housing"
+   ],
+   [
+    1979,
+    "Teatro del Mondo"
+   ],
+   [
+    1984,
+    "San Cataldo Cemetery"
+   ]
+  ],
+  "scottbrown": [
+   [
+    1991,
+    "Sainsbury Wing"
+   ]
+  ],
+  "eisenman": [
+   [
+    1989,
+    "Wexner Center"
+   ],
+   [
+    2005,
+    "Memorial to the Murdered Jews"
+   ]
+  ],
+  "rogers": [
+   [
+    1977,
+    "Centre Pompidou"
+   ],
+   [
+    1986,
+    "Lloyd's Building"
+   ],
+   [
+    1999,
+    "Millennium Dome"
+   ],
+   [
+    2005,
+    "Madrid Barajas T4"
+   ]
+  ],
+  "foster": [
+   [
+    1978,
+    "Sainsbury Centre"
+   ],
+   [
+    1986,
+    "HSBC Building, Hong Kong"
+   ],
+   [
+    1999,
+    "Reichstag dome"
+   ],
+   [
+    2004,
+    "30 St Mary Axe"
+   ],
+   [
+    2004,
+    "Millau Viaduct"
+   ]
+  ],
+  "piano": [
+   [
+    1977,
+    "Centre Pompidou"
+   ],
+   [
+    1986,
+    "Menil Collection"
+   ],
+   [
+    1994,
+    "Kansai Airport"
+   ],
+   [
+    1998,
+    "Tjibaou Cultural Centre"
+   ],
+   [
+    2012,
+    "The Shard"
+   ]
+  ],
+  "siza": [
+   [
+    1966,
+    "Leça swimming pools"
+   ],
+   [
+    1998,
+    "Portugal Pavilion"
+   ],
+   [
+    2008,
+    "Iberê Camargo Museum"
+   ]
+  ],
+  "moneo": [
+   [
+    1986,
+    "Museum of Roman Art, Mérida"
+   ],
+   [
+    1999,
+    "Kursaal"
+   ],
+   [
+    2002,
+    "Los Angeles Cathedral"
+   ]
+  ],
+  "ito": [
+   [
+    1984,
+    "Silver Hut"
+   ],
+   [
+    1986,
+    "Tower of Winds"
+   ],
+   [
+    2001,
+    "Sendai Mediatheque"
+   ],
+   [
+    2016,
+    "Taichung Opera House"
+   ]
+  ],
+  "ando": [
+   [
+    1976,
+    "Azuma House"
+   ],
+   [
+    1989,
+    "Church of the Light"
+   ],
+   [
+    1992,
+    "Benesse House"
+   ],
+   [
+    2004,
+    "Chichu Art Museum"
+   ]
+  ],
+  "koolhaas": [
+   [
+    1992,
+    "Kunsthal Rotterdam"
+   ],
+   [
+    2004,
+    "Seattle Central Library"
+   ],
+   [
+    2005,
+    "Casa da Música"
+   ],
+   [
+    2012,
+    "CCTV Headquarters"
+   ]
+  ],
+  "tschumi": [
+   [
+    1987,
+    "Parc de la Villette follies"
+   ],
+   [
+    2009,
+    "Acropolis Museum"
+   ]
+  ],
+  "libeskind": [
+   [
+    1999,
+    "Jewish Museum Berlin"
+   ],
+   [
+    2002,
+    "Imperial War Museum North"
+   ]
+  ],
+  "zumthor": [
+   [
+    1996,
+    "Therme Vals"
+   ],
+   [
+    1997,
+    "Kunsthaus Bregenz"
+   ],
+   [
+    2007,
+    "Bruder Klaus Chapel"
+   ]
+  ],
+  "murcutt": [
+   [
+    1983,
+    "Ball-Eastaway House"
+   ],
+   [
+    1999,
+    "Boyd Education Centre"
+   ]
+  ],
+  "hadid": [
+   [
+    1993,
+    "Vitra Fire Station"
+   ],
+   [
+    2009,
+    "MAXXI"
+   ],
+   [
+    2010,
+    "Guangzhou Opera House"
+   ],
+   [
+    2012,
+    "Heydar Aliyev Center"
+   ]
+  ],
+  "sejima": [
+   [
+    2004,
+    "21st Century Museum, Kanazawa"
+   ],
+   [
+    2009,
+    "Serpentine Pavilion"
+   ],
+   [
+    2010,
+    "Rolex Learning Center"
+   ]
+  ],
+  "nishizawa": [
+   [
+    2008,
+    "Towada Art Center"
+   ],
+   [
+    2010,
+    "Teshima Art Museum"
+   ]
+  ],
+  "ishigami": [
+   [
+    2008,
+    "KAIT Workshop"
+   ],
+   [
+    2018,
+    "Art Biotop Water Garden"
+   ]
+  ],
+  "fujimoto": [
+   [
+    2008,
+    "Final Wooden House"
+   ],
+   [
+    2011,
+    "House NA"
+   ],
+   [
+    2013,
+    "Serpentine Pavilion"
+   ]
+  ],
+  "wangshu": [
+   [
+    2007,
+    "Xiangshan Campus"
+   ],
+   [
+    2008,
+    "Ningbo History Museum"
+   ]
+  ],
+  "kere": [
+   [
+    2001,
+    "Gando Primary School"
+   ],
+   [
+    2017,
+    "Serpentine Pavilion"
+   ]
+  ],
+  "adjaye": [
+   [
+    2005,
+    "Idea Store Whitechapel"
+   ],
+   [
+    2016,
+    "African American History Museum"
+   ]
+  ],
+  "ingels": [
+   [
+    2010,
+    "8 House"
+   ],
+   [
+    2016,
+    "VIA 57 West"
+   ],
+   [
+    2019,
+    "CopenHill"
+   ]
+  ],
+  "gang": [
+   [
+    2009,
+    "Aqua Tower"
+   ],
+   [
+    2020,
+    "St. Regis Chicago"
+   ]
+  ],
+  "aravena": [
+   [
+    2004,
+    "Quinta Monroy housing"
+   ],
+   [
+    2014,
+    "UC Innovation Center"
+   ]
+  ]
+ }
 }

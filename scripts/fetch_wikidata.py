@@ -67,6 +67,17 @@ def main(field):
                 if x not in nodes: others[x] = r["xLabel"]
             time.sleep(1)
 
+    works = {}
+    for start in range(0, len(ids), 100):
+        values = " ".join("wd:" + i for i in ids[start:start + 100])
+        for r in query(f"""SELECT ?p ?w ?wLabel (MIN(YEAR(?d)) AS ?year) (SAMPLE(?s) AS ?links) WHERE {{
+              VALUES ?p {{ {values} }} ?w wdt:P84 ?p ; wdt:P571|wdt:P1619 ?d ; wikibase:sitelinks ?s . FILTER(?s >= 3)
+              SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }} }} GROUP BY ?p ?w ?wLabel"""):
+            works.setdefault(qid(r["p"]), []).append((int(r["links"]), int(r["year"]), r["wLabel"]))
+        time.sleep(1)
+    # The eight best known works of each architect, in order of year.
+    works = {i: sorted([y, name] for _, y, name in sorted(w, reverse=True)[:8]) for i, w in works.items()}
+
     # Keep schools, practices and groups that connect at least two people.
     degree = {}
     for a, _, b, _ in edges:
@@ -85,7 +96,7 @@ def main(field):
     if len(nodes) < 100: sys.exit("Too few results; keeping the existing file.")
     out = ROOT / "site" / "data" / f"{field}.json"
     out.write_text(json.dumps(dict(status="wikidata", note="From Wikidata (CC0).",
-                   nodes=list(nodes.values()), edges=out_edges), ensure_ascii=False, separators=(",", ":")))
+                   nodes=list(nodes.values()), edges=out_edges, works=works), ensure_ascii=False, separators=(",", ":")))
     print(f"wrote {len(nodes)} nodes, {len(out_edges)} links")
 
 if __name__ == "__main__":

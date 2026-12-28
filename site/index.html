@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Architecture Atlas</title>
 <link rel="preload" href="vendor/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="description" content="Who taught, employed and influenced whom in architecture, drawn as a map and a model.">
+<meta name="description" content="Architects on a timeline at their birth years, with their buildings at the years they were built.">
 <link rel="icon" href="favicon.svg">
 <script>
   // Set the theme before first paint.
@@ -15,17 +15,14 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body data-view="home">
-<main id="stage">
-  <canvas id="field" aria-hidden="true"></canvas>
-  <canvas id="gl" aria-hidden="true"></canvas>
-  <canvas id="map" tabindex="0" aria-label="Architects by birth year and region. Arrow keys move, plus and minus zoom. Use the index or search to select a name."></canvas>
-</main>
+<body data-view="timeline">
+<canvas id="field" aria-hidden="true"></canvas>
+<main id="timeline" aria-label="Timeline of architects and their works"><svg id="chart"></svg></main>
 <header>
   <a class="mark" href="./" aria-label="Architecture Atlas, home"><canvas id="mark" aria-hidden="true"></canvas></a>
-  <input id="search" list="names" type="search" placeholder="Search a name" aria-label="Search" autocomplete="off">
+  <input id="search" list="names" type="search" placeholder="Search a name or building" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
-  <button id="viewBtn" class="word">Map</button>
+  <button id="viewBtn" class="word">Covers</button>
   <button id="aboutBtn" class="word accent">About</button>
   <button id="theme" class="icon" aria-label="Switch theme"><canvas aria-hidden="true"></canvas>
     <!-- sun and moon drawn after Looseleaf's icons (MIT) -->
@@ -35,8 +32,7 @@
 </header>
 <div id="home">
   <section class="hero">
-    <h1><span>Who taught</span> <span>the architects</span> <span>you admire?</span></h1>
-    <p id="note" role="status"></p>
+    <h1><span>Architects,</span> <span>and what</span> <span>they built.</span></h1>
   </section>
   <div id="regions" role="group" aria-label="Regions"></div>
   <ul id="list"></ul>
@@ -44,11 +40,9 @@
 </div>
 <section id="panel" hidden aria-live="polite"></section>
 <footer>
-  <div class="seg" role="group" aria-label="View">
-    <button id="flatBtn" aria-pressed="true">Map</button><button id="modelBtn" aria-pressed="false">Model</button>
-  </div>
-  <button id="pathBtn" aria-pressed="false">Connect two</button>
-  <div class="year"><button id="play">Play</button><input id="year" type="range" aria-label="Show people born up to this year"><span id="yearOut"></span></div>
+  <p id="note" role="status"></p>
+  <button id="zoomOut" class="round" aria-label="Zoom out">−</button>
+  <button id="zoomIn" class="round" aria-label="Zoom in">+</button>
   <button popovertarget="posterMenu">Poster</button>
 </footer>
 <div id="posterMenu" popover>
@@ -57,16 +51,9 @@
 </div>
 
 <dialog id="about" aria-labelledby="aboutTitle">
-  <div class="head"><h2 id="aboutTitle">A map of who learned from whom</h2><form method="dialog"><button>Close</button></form></div>
-  <img id="note-art" alt="who taught whom?">
-  <p>Every mark is a person, school, practice or group. A line joins two that taught, employed, founded or influenced one another.</p>
-  <h3>How to read the model</h3>
-  <svg class="read" viewBox="0 0 420 210" role="group" aria-label="Three columns: taller means more connections, further right means born later">
-    <g class="col" tabindex="0" aria-label="Few connections"><polygon points="60,140 90,125 120,140 90,155"/><polygon class="side" points="60,140 90,155 90,175 60,160"/><polygon class="side" points="90,155 120,140 120,160 90,175"/><text x="62" y="195">few links</text></g>
-    <g class="col" tabindex="0" aria-label="Some connections"><polygon points="170,105 200,90 230,105 200,120"/><polygon class="side" points="170,105 200,120 200,175 170,160"/><polygon class="side" points="200,120 230,105 230,160 200,175"/><text x="180" y="195">some</text></g>
-    <g class="col" tabindex="0" aria-label="Many connections"><polygon points="280,45 310,30 340,45 310,60"/><polygon class="side" points="280,45 310,60 310,175 280,160"/><polygon class="side" points="310,60 340,45 340,160 310,175"/><text x="278" y="195">many links</text></g>
-    <line x1="40" y1="14" x2="380" y2="14"/><line x1="380" y1="14" x2="370" y2="9"/><line x1="380" y1="14" x2="370" y2="19"/><text x="40" y="34">born later</text>
-  </svg>
+  <div class="head"><h2 id="aboutTitle">Architects on a timeline</h2><form method="dialog"><button>Close</button></form></div>
+  <img id="note-art" alt="what did they build?">
+  <p>Each architect sits at the year they were born. Lines run from the name to their buildings, each at the year it was finished. Scroll or drag to move, and choose a name for the full list.</p>
   <h3>Drawing board</h3>
   <img class="plate" src="assets/brick-bond.jpg" alt="A stepped wall laid in Flemish bond" loading="lazy">
   <img class="plate" src="assets/plan-contours.png" alt="A rotunda plan drawn as contour lines" loading="lazy">
