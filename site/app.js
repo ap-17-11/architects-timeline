@@ -44,7 +44,7 @@ function draw() {
   if (!W) return;
   const css = getComputedStyle(document.documentElement), c = v => css.getPropertyValue(v).trim();
   ctx.clearRect(0,0,W,H);
-  ctx.font = '11px system-ui'; ctx.lineWidth = 1;
+  ctx.font = "11px 'Space Grotesk', system-ui"; ctx.lineWidth = 1;
   bands.forEach((b,i) => { const y = sy(i*BAND); ctx.fillStyle = c('--line'); ctx.fillRect(0,y,W,1);
     ctx.fillStyle = c('--muted'); ctx.fillText(b.toUpperCase(), 8, y+14); });
   for (const year of [1400,1500,1600,1700,1800,1850,1900,1925,1950,1975]) {
@@ -58,7 +58,7 @@ function draw() {
   const taken = nodes.map(n => [sx(n.x)-4, sy(n.y)-4, sx(n.x)+4, sy(n.y)+4]);
   bands.forEach((b,i) => taken.push([0, sy(i*BAND), 110, sy(i*BAND)+18]));
   const order = f ? [...nodes].sort((a,b) => f.has(b.id) - f.has(a.id)) : nodes;
-  ctx.font = '13px system-ui';
+  ctx.font = "13px 'Space Grotesk', system-ui";
   for (const n of order) {
     const x = sx(n.x), y = sy(n.y), on = !f || f.has(n.id);
     if (x < -150 || x > W+20 || y < -20 || y > H+20) continue;
@@ -135,6 +135,7 @@ $('search').addEventListener('change', e => { const n = nodes.find(n => n.name.t
 $('pathBtn').addEventListener('click', e => { pathMode = !pathMode; e.target.setAttribute('aria-pressed', pathMode); clear(); });
 addEventListener('keydown', e => { if (e.key === 'Escape') clear(); });
 addEventListener('resize', resize);
+document.fonts.addEventListener('loadingdone', draw);
 
 const pts = new Map(); let moved = 0;
 function zoom(mx,my,f) { const k = Math.max(.15, Math.min(4, view.k*f)); view.x = mx - (mx-view.x)*k/view.k; view.y = my - (my-view.y)*k/view.k; view.k = k; }
