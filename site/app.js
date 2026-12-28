@@ -3,6 +3,8 @@ import * as THREE from './vendor/three.module.js';
 import { branches } from './vendor/hairline.js';
 import { contours, getGlassEngine } from './vendor/extras.js';
 import { background } from './background.js';
+import { liquidMark } from './mark.js';
+import { cover, fold } from './grid.js';
 const { gsap, spectral } = window;
 
 const WORDS = {worked_for:['Worked for','Employed'], studied_at:['Studied at','Students'], studied_under:['Studied under','Taught'],
@@ -270,7 +272,7 @@ function select(id) {
     panel(`<h2>${esc(n.name)}</h2><p>${n.year} · ${esc(n.region)}</p>` + pattern(n) +
       Object.entries(groups).map(([k,v]) => `<h3>${k}</h3><ul>${v.map(a => item(a.id, a.e.source)).join('')}</ul>`).join('') +
       (gens.length > 1 ? '<h3>Lineage, going back</h3>' + gens.map((g,i) => `<p>${i+1}. ${g.map(x => esc(byId.get(x).name)).join(', ')}</p>`).join('') : '') +
-      `<p class="links"><a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">Look up on Wikipedia</a>` +
+      `<p class="links">` + (view_() === 'home' ? '<button class="onmap">Show on map</button>' : '') + `<a href="https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(n.name)}" target="_blank" rel="noopener">Look up on Wikipedia</a>` +
       (/^Q\d+$/.test(n.id) ? `<a href="https://www.wikidata.org/wiki/${n.id}" target="_blank" rel="noopener">Wikidata record</a>` : '') + '</p>');
     history.replaceState(null, '', '#' + encodeURIComponent(id));
     frameOn([id, ...adj.get(id).map(a => a.id)]);
@@ -297,22 +299,28 @@ async function savePoster(theme) {
   const title = path ? `${byId.get(path[0]).name} to ${byId.get(path.at(-1)).name}` : selected ? byId.get(selected).name : 'Who learned from whom';
   x.fillStyle = bg; x.fillRect(0, H*s-cut, c.width, 260);
   x.fillStyle = fg; x.fillRect(60, H*s-cut+40, c.width-120, 3);
-  x.font = "400 80px Newsreader, Georgia"; x.fillText(title, 60, H*s-cut+140, c.width-120);
+  x.font = "700 80px Archivo, system-ui"; x.fillText(title, 60, H*s-cut+140, c.width-120);
   x.fillStyle = muted; x.font = "500 30px Archivo, system-ui";
   x.fillText(`Architecture Atlas · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata'} · ${new Date().toISOString().slice(0,10)}`, 60, H*s-cut+205, c.width-120);
   poster = null; draw();
   c.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'architecture-atlas.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); });
 }
 
-// Index: every entry, A to Z, filtered by name and region.
+// Front page: covers, most connected first, filtered by the search box and region chips.
+const view_ = () => document.body.dataset.view;
+function show_view(name) {
+  document.body.dataset.view = name;
+  $('viewBtn').textContent = name === 'home' ? 'Map' : 'Covers';
+  if (name === 'map') { stopAscii?.(); stopAscii = null; resize(); } else { stop(); setYear(maxYear+12); }
+}
 function list() {
-  const q = fold($('filter').value);
-  const rows = [...nodes].sort((a,b) => a.name.localeCompare(b.name)).filter(n => (!region || n.region === region) && fold(n.name).includes(q));
-  $('list').innerHTML = rows.map(n => { const links = adj.get(n.id).length; return `<li><button data-id="${esc(n.id)}"><b>${esc(n.name)}</b><small>${n.year} · ${esc(n.region)}</small><em>${links} link${links === 1 ? '' : 's'}</em></button></li>`; }).join('');
+  const typed = fold($('search').value);
+  const rows = nodes.filter(n => (!region || n.region === region) && fold(n.name).includes(typed))
+    .sort((a,b) => adj.get(b.id).length - adj.get(a.id).length || a.name.localeCompare(b.name));
+  $('list').innerHTML = rows.map(n => cover(n, esc)).join('');
   $('empty').hidden = rows.length > 0;
   if (rows.length) { stopAscii?.(); stopAscii = null; } else play_ascii($('empty').querySelector('pre'));
 }
-const fold = s => s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().trim();
 
 // Theme button, with a Liquid Glass lens over it where WebGL2 is available.
 function paintTheme() {
@@ -372,25 +380,28 @@ function load(d) {
   }
   paintTheme(); resize(); home(0); setYear(maxYear+12);
   // One opening moment: the modern period assembles itself.
+  list();
   const linked = decodeURIComponent(location.hash.slice(1));
   if (byId.has(linked)) select(linked);
   else if (!calm) { show.year = 1860; playing = gsap.to(show, {year:maxYear+12, duration:3.2, ease:'power2.out', onUpdate:() => setYear(show.year), onComplete:stop}); }
 }
 
-$('panel').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; b.dataset.id ? select(b.dataset.id) : clear(); });
-$('search').addEventListener('change', e => { const n = nodes.find(n => n.name.toLowerCase() === e.target.value.trim().toLowerCase()); if (n) { select(n.id); e.target.value=''; e.target.blur(); } });
+$('panel').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.classList.contains('onmap')) { show_view('map'); select(selected); } else b.dataset.id ? select(b.dataset.id) : clear(); });
+$('search').addEventListener('change', e => { const n = nodes.find(n => n.name.toLowerCase() === e.target.value.trim().toLowerCase()); if (n) { select(n.id); e.target.value=''; e.target.blur(); if (view_() === 'home') list(); } });
 $('pathBtn').addEventListener('click', () => { pathMode = !pathMode; $('pathBtn').setAttribute('aria-pressed', pathMode); clear(); });
 $('regions').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   region = region === b.dataset.region ? null : b.dataset.region;
   for (const x of $('regions').children) x.setAttribute('aria-pressed', x.dataset.region === region);
-  list(); clear();
-  region ? frameOn(nodes.filter(n => n.region === region).map(n => n.id)) : home(.9);
+  list();
 });
-$('indexBtn').addEventListener('click', () => { $('index').showModal(); list(); });
-$('filter').addEventListener('input', list);
-$('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('index').close(); select(b.dataset.id); } });
-$('index').addEventListener('close', () => { stopAscii?.(); stopAscii = null; });
+$('list').addEventListener('click', e => { const b = e.target.closest('button'); if (b) select(b.dataset.id); });
+$('viewBtn').addEventListener('click', () => {
+  const next = view_() === 'home' ? 'map' : 'home';
+  show_view(next); if (selected) select(selected); else if (next === 'map') home(0);
+});
+$('search').addEventListener('input', () => { if (view_() === 'home') list(); });
+liquidMark($('mark')).catch(err => console.warn('Logo effect unavailable', err));
 $('flatBtn').addEventListener('click', () => setModel(false));
 $('modelBtn').addEventListener('click', () => setModel(true));
 $('play').addEventListener('click', play);

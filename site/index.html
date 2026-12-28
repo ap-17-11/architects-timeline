@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Architecture Atlas</title>
+<link rel="preload" href="vendor/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="Who taught, employed and influenced whom in architecture, drawn as a map and a model.">
 <link rel="icon" href="favicon.svg">
 <script>
@@ -14,25 +15,33 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-view="home">
 <main id="stage">
   <canvas id="field" aria-hidden="true"></canvas>
   <canvas id="gl" aria-hidden="true"></canvas>
   <canvas id="map" tabindex="0" aria-label="Architects by birth year and region. Arrow keys move, plus and minus zoom. Use the index or search to select a name."></canvas>
 </main>
 <header>
-  <h1>Architecture Atlas</h1>
+  <a class="mark" href="./" aria-label="Architecture Atlas, home"><canvas id="mark" aria-hidden="true"></canvas></a>
   <input id="search" list="names" type="search" placeholder="Search a name" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
-  <button id="indexBtn">Index</button>
-  <button id="aboutBtn">About</button>
+  <button id="viewBtn" class="word">Map</button>
+  <button id="aboutBtn" class="word accent">About</button>
   <button id="theme" class="icon" aria-label="Switch theme"><canvas aria-hidden="true"></canvas>
     <!-- sun and moon drawn after Looseleaf's icons (MIT) -->
     <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12.3 4.6 12.1 2.3M17.4 6.8 18.8 5.4M19.6 12.4 21.7 12.6M17.1 17.5 18.3 18.8M12.2 19.6 12.4 21.7M6.9 17.3 5.5 18.5M4.5 11.9 2.4 12.2M7.1 6.8 5.9 5.3"/></svg>
     <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3.9A8.8 8.9 0 1 0 20.4 14 7 7.1 0 0 1 13 3.9Z"/></svg>
   </button>
-  <p id="note" role="status"></p>
 </header>
+<div id="home">
+  <section class="hero">
+    <h1><span>Who taught</span> <span>the architects</span> <span>you admire?</span></h1>
+    <p id="note" role="status"></p>
+  </section>
+  <div id="regions" role="group" aria-label="Regions"></div>
+  <ul id="list"></ul>
+  <div id="empty" hidden><p>No name matches. Try fewer letters.</p><pre class="ascii" aria-hidden="true"></pre></div>
+</div>
 <section id="panel" hidden aria-live="polite"></section>
 <footer>
   <div class="seg" role="group" aria-label="View">
@@ -46,14 +55,6 @@
   <button data-poster="">As on screen</button><button data-poster="blueprint">Blueprint</button>
   <button data-poster="noir">Noir</button><button data-poster="warm_beige">Warm beige</button>
 </div>
-
-<dialog id="index" aria-labelledby="indexTitle">
-  <div class="head"><h2 id="indexTitle">Index</h2><form method="dialog"><button>Close</button></form></div>
-  <input id="filter" class="pill" type="search" placeholder="Filter by name" aria-label="Filter the index">
-  <div id="regions" role="group" aria-label="Regions"></div>
-  <ul id="list"></ul>
-  <div id="empty" hidden><p>No name matches. Try fewer letters.</p><pre class="ascii" aria-hidden="true"></pre></div>
-</dialog>
 
 <dialog id="about" aria-labelledby="aboutTitle">
   <div class="head"><h2 id="aboutTitle">A map of who learned from whom</h2><form method="dialog"><button>Close</button></form></div>
