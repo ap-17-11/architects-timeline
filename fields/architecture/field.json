@@ -1,6 +1,6 @@
 {
   "id": "architecture",
   "occupations": ["Q42973", "Q2815948"],
-  "works_per_architect": 15,
+  "works_per_architect": 30,
   "comment": "Every person Wikidata records with one of these occupations and a birth year. Q42973 architect, Q2815948 landscape architect."
 }

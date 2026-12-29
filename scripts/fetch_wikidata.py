@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Build site/data/<field>.json from Wikidata (CC0): every architect, their country, styles and works.
+Works also come from OpenStreetMap (ODbL), where buildings are tagged with their architect.
 Usage: fetch_wikidata.py architecture"""
-import json, sys, time, pathlib, urllib.error, urllib.parse, urllib.request
+import json, re, sys, time, pathlib, unicodedata, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 API = "https://query.wikidata.org/sparql"
+AGENT = "architects-mapped/1.0 (https://github.com/ap-17-11/architects-timeline)"
 # Continent items (Q48 is the whole of Asia), with country lists for the regions that are not whole continents. Order matters:
 # the lists are tried first, so that Egypt is Africa and Mexico is Latin America.
 CONTINENT = {"Q46": "Europe", "Q49": "North America", "Q15": "Africa", "Q55643": "Oceania", "Q538": "Oceania", "Q48": "Rest of Asia", "Q18": "Latin America"}
@@ -35,7 +37,7 @@ def style(label):
 
 def query(q, tries=6):
     body = urllib.parse.urlencode({"query": q, "format": "json"}).encode()
-    req = urllib.request.Request(API, data=body, headers={"User-Agent": "architects-mapped/1.0 (https://github.com/ap-17-11/architects-timeline)"})
+    req = urllib.request.Request(API, data=body, headers={"User-Agent": AGENT})
     for n in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
@@ -55,7 +57,46 @@ def region_of(country, continents):
         if country in ids.split(): return region
     return next((CONTINENT[c] for c in continents.get(country, []) if c in CONTINENT), "Elsewhere")
 
-def build(cfg, ask=None, pause=1):
+def fold(s):
+    return " ".join("".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower().split())
+
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+
+def overpass():
+    q = '[out:json][timeout:900][maxsize:1073741824];(nwr["architect"]["name"];nwr["architect:wikidata"]["name"];);out tags;'
+    for n, url in enumerate(OVERPASS * 3):
+        try:
+            req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": AGENT})
+            with urllib.request.urlopen(req, timeout=960) as r:
+                answer = json.load(r)
+            if "remark" in answer: raise ValueError(answer["remark"])     # a cut-off answer
+            return [e["tags"] for e in answer["elements"]]
+        except Exception as e:
+            print("OpenStreetMap retry:", e, file=sys.stderr); time.sleep(30 * (n + 1))
+    sys.exit("OpenStreetMap did not answer; keeping the existing file.")
+
+def add_osm(found, nodes, buildings):
+    """Credit each tagged building to its architect: by Wikidata id, or else by a full name only one architect has."""
+    names = {}
+    for i, n in nodes.items(): names.setdefault(fold(n["name"]), []).append(i)
+    for t in buildings:
+        ids = [i for i in t.get("architect:wikidata", "").split(";") if i in nodes]
+        ids = ids or [names[k][0] for a in t.get("architect", "").split(";")
+                      if " " in (k := fold(a)) and len(names.get(k, [])) == 1]
+        date = re.match(r"\d{4}", t.get("start_date", ""))
+        for i in ids:
+            year = int(date[0]) if date else None
+            if year and not plausible(year, nodes[i]["year"]): continue     # probably a namesake
+            found.setdefault(i, []).append((0, year, t["name"]))
+
+def pick(found, top):
+    """One entry per building name, dated and best known first; then listed by year, undated last."""
+    best = {}
+    for links, year, name in sorted(found, key=lambda w: (w[1] is None, -w[0])):
+        best.setdefault(fold(name), [year, name])
+    return sorted(list(best.values())[:top], key=lambda w: (w[0] is None, w[0] or 0, w[1]))
+
+def build(cfg, ask=None, pause=1, buildings=None):
     ask = ask or query
     people = {}
     for occupation in cfg["occupations"]:
@@ -70,12 +111,13 @@ def build(cfg, ask=None, pause=1):
 
     nodes = {}
     for group in batches(ids):
-        for r in ask(f"""SELECT ?p ?pLabel ?c ?cLabel WHERE {{ VALUES ?p {{ {values(group)} }}
-              OPTIONAL {{ ?p wdt:P27 ?c . }} {LABEL} }}"""):
+        for r in ask(f"""SELECT ?p ?pLabel ?c ?cLabel ?site WHERE {{ VALUES ?p {{ {values(group)} }}
+              OPTIONAL {{ ?p wdt:P27 ?c . }} OPTIONAL {{ ?p wdt:P856 ?site . }} {LABEL} }}"""):
             i, c = qid(r["p"]), qid(r.get("c", ""))
             if i in nodes or r.get("pLabel", i) == i: continue
             nodes[i] = dict(id=i, name=r["pLabel"], year=people[i], kind="person", styles=[],
                             country=r.get("cLabel", ""), region=region_of(c, continents))
+            if r.get("site", "").startswith(("https://", "http://")): nodes[i]["site"] = r["site"]
         time.sleep(pause)
     print("named", len(nodes), file=sys.stderr)
 
@@ -83,26 +125,29 @@ def build(cfg, ask=None, pause=1):
         s = style(label)
         if s and i in nodes and s not in nodes[i]["styles"]: nodes[i]["styles"].append(s)
 
-    works, seen = {}, set()
+    found = {}
     for group in batches(sorted(nodes)):
         for r in ask(f"""SELECT ?p ?xLabel WHERE {{ VALUES ?p {{ {values(group)} }}
               {{ ?p wdt:P135 ?x . }} UNION {{ ?p wdt:P149 ?x . }} {LABEL} }}"""):
             tag(qid(r["p"]), r.get("xLabel", ""))
+        # Buildings that name the architect (P84), and the architect's notable or designed things that are places (P625).
         for r in ask(f"""SELECT ?p ?w ?wLabel ?year ?styleLabel ?links WHERE {{ VALUES ?p {{ {values(group)} }}
-              ?w wdt:P84 ?p ; wikibase:sitelinks ?links .
+              {{ ?w wdt:P84 ?p . }} UNION {{ ?p wdt:P800 ?w . ?w wdt:P625 [] . }} UNION {{ ?w wdt:P287 ?p ; wdt:P625 [] . }}
+              ?w wikibase:sitelinks ?links .
               OPTIONAL {{ ?w wdt:P571 ?made . }} OPTIONAL {{ ?w wdt:P1619 ?opened . }}
-              BIND(YEAR(COALESCE(?opened, ?made)) AS ?year) OPTIONAL {{ ?w wdt:P149 ?style . }} {LABEL} }}"""):
+              BIND(YEAR(COALESCE(?made, ?opened)) AS ?year) OPTIONAL {{ ?w wdt:P149 ?style . }} {LABEL} }}"""):
             p, w = qid(r["p"]), qid(r["w"])
             tag(p, r.get("styleLabel", ""))
-            if "year" not in r or r.get("wLabel", w) == w or (p, w) in seen or not plausible(int(r["year"]), people[p]): continue
-            seen.add((p, w))
-            works.setdefault(p, []).append((int(r["links"]), int(r["year"]), r["wLabel"]))
+            if r.get("wLabel", w) == w: continue
+            year = int(r["year"]) if "year" in r else None
+            if year and not plausible(year, people[p]): year = None     # an older building the architect altered
+            found.setdefault(p, []).append((int(r["links"]), year, r["wLabel"]))
         time.sleep(pause)
-        print("works for", len(works), file=sys.stderr)
-    # The best known works of each architect, in order of year.
-    top = cfg["works_per_architect"]
-    works = {p: sorted([y, name] for _, y, name in sorted(w, reverse=True)[:top]) for p, w in works.items()}
-    return dict(status="wikidata", note="From Wikidata (CC0).", nodes=list(nodes.values()), works=works)
+        print("works for", len(found), file=sys.stderr)
+    add_osm(found, nodes, buildings if buildings is not None else overpass())
+    print("with OpenStreetMap", len(found), file=sys.stderr)
+    works = {p: pick(w, cfg["works_per_architect"]) for p, w in found.items()}
+    return dict(status="wikidata", note="From Wikidata (CC0) and OpenStreetMap contributors (ODbL).", nodes=list(nodes.values()), works=works)
 
 def main(field):
     data = build(json.loads((ROOT / "fields" / field / "field.json").read_text()))

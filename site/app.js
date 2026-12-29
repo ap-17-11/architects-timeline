@@ -99,9 +99,10 @@ function select(id) {
   selected = id;
   panel(`<h2>${esc(n.name)}</h2><p>Born ${n.year}${n.country ? ' · ' + esc(n.country) : ''}</p>` +
     (n.styles?.length ? `<p class="tags">${n.styles.map(esc).join(', ')}</p>` : '') +
-    (list.length ? `<h3>Works</h3><ul>${list.map(([y,w]) => `<li><time>${y}</time><a href="${wiki(w)}" target="_blank" rel="noopener">${esc(w)}</a></li>`).join('')}</ul>`
+    (list.length ? `<h3>Works</h3><ul>${list.map(([y,w]) => `<li><time>${y ?? '—'}</time><a href="${wiki(w)}" target="_blank" rel="noopener">${esc(w)}</a></li>`).join('')}</ul>`
                  : '<p>No works listed yet.</p>') +
     '<p class="links">' + (view() === 'home' ? '<button class="onmap">Show on timeline</button>' : '') +
+    (/^https?:\/\//.test(n.site) ? `<a href="${esc(n.site)}" target="_blank" rel="noopener">Official website</a>` : '') +
     `<a href="${wiki(n.name)}" target="_blank" rel="noopener">Look up on Wikipedia</a></p>`);
   $('panel').scrollTop = 0;
   history.replaceState(null, '', '#' + encodeURIComponent(id));
@@ -177,7 +178,7 @@ async function savePoster(theme) {
   }
   g.restore();
   text(`Architects Mapped${style ? ', ' + style : ''}`, 24, height+62, ink.fg, 40, 700);
-  text(`By Anantha Padmanabhan · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata'}`, 24, height+96, ink.muted);
+  text(`By Anantha Padmanabhan · ${data.status === 'starter' ? 'unchecked starter data' : 'data from Wikidata and OpenStreetMap'}`, 24, height+96, ink.muted);
   c.toBlob(blob => {
     if (!blob) { $('count').textContent = 'The poster is too large for this device.'; return; }
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'architects-mapped.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
@@ -224,7 +225,7 @@ function load(d) {
   $('styles').innerHTML = STYLES.filter(s => people.some(p => p.styles?.includes(s)))
     .map(s => `<button data-style="${s}" aria-pressed="false">${s}</button>`).join('');
   $('status-line').textContent = d.status === 'starter' ? `${people.length} architects so far, typed by hand and not yet checked against sources.`
-    : `${people.length.toLocaleString('en')} architects from Wikidata. Styles show only where Wikidata records one.`;
+    : `${people.length.toLocaleString('en')} architects from Wikidata; buildings from Wikidata and © OpenStreetMap contributors (ODbL). Styles show only where Wikidata records one.`;
   new ResizeObserver(() => document.documentElement.style.setProperty('--head', document.querySelector('header').offsetHeight + 'px')).observe(document.querySelector('header'));
   field?.resize(innerWidth, innerHeight); matches = people; paintTheme(); apply(true);
   const linked = decodeURIComponent(location.hash.slice(1));
