@@ -21,4 +21,15 @@ assert "site" not in a
 assert a["styles"] == ["Modernist", "Brutalist"]
 assert d["works"]["Q1"] == [[1930, "Early"], [1960, "Later"], [1970, "Tagged"], [None, "By name"], [None, "Too old"], [None, "Undated"]]
 assert f.style("postmodern architecture") == "Postmodern" and f.style("Gothic Revival") == "Revival"
+
+import fetch_sites as s
+web = {"https://ada.example/": '<a href="/projects">Projects</a><a href="https://other.example/projects/x">Elsewhere</a>',
+       "https://ada.example/projects": '<a href="/projects/later-house"><img alt="Later"></a><a href="/projects/new-hall">New Hall</a>'
+                                        '<a href="/projects/residential">Residential</a><a href="/projects/private/plan">Secret Plan</a>',
+       "https://ada.example/robots.txt": "User-agent: *\nDisallow: /projects/private"}
+pages = s.crawl("https://ada.example/", get=lambda u, kind="html": (u, web.get(u, "")))
+assert "https://other.example/projects/x" not in pages and not any("private" in u for u in pages)
+works = s.apply([[1960, "Later"]], pages, harvest=True)
+assert works == [[1960, "Later", "https://ada.example/projects/later-house"], [None, "New Hall", "https://ada.example/projects/new-hall"]], works
+assert not s.public("http://127.0.0.1/") and not s.public("file:///etc/passwd")
 print("ok")

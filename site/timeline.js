@@ -18,7 +18,9 @@ export function layout(people, works, regions, measure, zoom = 1) {
     let bottom = top + BAND;
     for (const p of list.sort((a,b) => a.year - b.year)) {
       const left = x(p.year, zoom), own = (works[p.id] || []).filter(w => w[0] != null).map(([year,name]) => ({year, name, x:x(year, zoom), w:measure(`${name} ${year}`)}));
-      const b = {p, x:left, x0:left-8, x1:Math.max(left + measure(`${p.name} ${p.year}`, true), ...own.map(w => w.x + 10 + w.w)) + 16,
+      // Projects with no known year cannot sit on the time axis, so the name says how many there are.
+      const undated = (works[p.id] || []).length - own.length, more = undated ? ` +${undated}` : '';
+      const b = {p, more, x:left, x0:left-8, x1:Math.max(left + measure(`${p.name} ${p.year}${more}`, true), ...own.map(w => w.x + 10 + w.w)) + 16,
         h:HEAD + own.length*ROW + GAP, y:top + BAND, works:own};
       if (p.year !== year) { year = p.year; cursor = 0; }
       const rows = b.h/ROW;

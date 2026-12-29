@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/fetch_wikidata.py architecture
+      - run: python3 scripts/fetch_sites.py architecture
       - name: Save the data on the data-import branch
         run: |
           git config user.name "github-actions[bot]"

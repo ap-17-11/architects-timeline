@@ -53,7 +53,7 @@ function paint() {
     visible(drawn).map(b => `<g class="block" data-id="${esc(b.p.id)}" style="--c:${PIGMENT[b.p.region]}">` +
       `<path style="stroke:${lines[b.p.region]}" d="${tree(b)}"/>` +
       `<g class="name" tabindex="0" role="button" aria-label="${esc(b.p.name)}, born ${b.p.year}"><circle cx="${b.x}" cy="${b.y+8}" r="6"/>` +
-      `<text x="${b.x+12}" y="${b.y+13}">${esc(b.p.name)} <tspan>${b.p.year}</tspan></text></g>` +
+      `<text x="${b.x+12}" y="${b.y+13}">${esc(b.p.name)} <tspan>${b.p.year}${b.more}</tspan></text></g>` +
       b.works.map(w => `<g class="work"><rect x="${w.x-3}" y="${w.y-3}" width="7" height="7"/><text x="${w.x+10}" y="${w.y+4}">${esc(w.name)} <tspan>${w.year}</tspan></text></g>`).join('') +
       '</g>').join('') +
     `<g id="axis"><rect width="${width}" height="32"/>` + years().map(y => `<text x="${yearX(y,zoom)}" y="20">${yearLabel(y)}</text>`).join('') + '</g>';
@@ -99,7 +99,7 @@ function select(id) {
   selected = id;
   panel(`<h2>${esc(n.name)}</h2><p>Born ${n.year}${n.country ? ' · ' + esc(n.country) : ''}</p>` +
     (n.styles?.length ? `<p class="tags">${n.styles.map(esc).join(', ')}</p>` : '') +
-    (list.length ? `<h3>Works</h3><ul>${list.map(([y,w]) => `<li><time>${y ?? '—'}</time><a href="${wiki(w)}" target="_blank" rel="noopener">${esc(w)}</a></li>`).join('')}</ul>`
+    (list.length ? `<h3>Works</h3><ul>${list.map(([y,w,u]) => `<li><time>${y ?? '—'}</time>${/^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a>` : `<span>${esc(w)}</span>`}</li>`).join('')}</ul>`
                  : '<p>No works listed yet.</p>') +
     '<p class="links">' + (view() === 'home' ? '<button class="onmap">Show on timeline</button>' : '') +
     (/^https?:\/\//.test(n.site) ? `<a href="${esc(n.site)}" target="_blank" rel="noopener">Official website</a>` : '') +
@@ -173,7 +173,7 @@ async function savePoster(theme) {
     const colour = poster ? poster.road_primary : PIGMENT[b.p.region];
     g.strokeStyle = colour; g.stroke(new Path2D(tree(b)));
     g.fillStyle = colour; g.beginPath(); g.arc(b.x, b.y+8, 6, 0, 7); g.fill();
-    text(`${b.p.name} ${b.p.year}`, b.x+12, b.y+13, ink.fg, 15, 700);
+    text(`${b.p.name} ${b.p.year}${b.more}`, b.x+12, b.y+13, ink.fg, 15, 700);
     for (const w of b.works) { g.fillStyle = colour; g.fillRect(w.x-3, w.y-3, 7, 7); text(`${w.name} ${w.year}`, w.x+10, w.y+4, ink.fg); }
   }
   g.restore();
