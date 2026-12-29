@@ -6,8 +6,8 @@ import { layout, x as yearX } from './timeline.js';
 import { cadCursor } from './cursor.js';
 const { gsap, spectral } = window;
 
-const ORDER = ['Europe','Middle East','Africa','South Asia','East Asia','Oceania','North America','Latin America','Elsewhere'];
-const PIGMENT = {'Europe':'#3d63dd','Middle East':'#d99a00','Africa':'#c4551c','South Asia':'#c9367a','East Asia':'#cf3a32',
+const ORDER = ['Europe','Middle East','Africa','South Asia','East Asia','Rest of Asia','Oceania','North America','Latin America','Elsewhere'];
+const PIGMENT = {'Europe':'#3d63dd','Middle East':'#d99a00','Africa':'#c4551c','South Asia':'#c9367a','East Asia':'#cf3a32','Rest of Asia':'#b0683a',
   'Oceania':'#10899e','North America':'#2f8f4e','Latin America':'#7a4fc4','Elsewhere':'#8a827a'};
 const STYLES = ['Romanesque','Gothic','Renaissance','Baroque','Ottoman','Islamic','Neoclassical','Revival','Arts and Crafts','Art Nouveau','Art Deco',
   'Modernist','Brutalist','Metabolist','Vernacular','Postmodern','Deconstructivist','High-tech','Contemporary'];
@@ -34,7 +34,8 @@ const measure = (() => {
 const view = () => document.body.dataset.view;
 // One trunk down from the name, one branch across to each work.
 const tree = b => b.works.length ? `M${b.x} ${b.y+8}V${b.works.at(-1).y}` + b.works.map(w => `M${b.x} ${w.y}H${w.x}`).join('') : '';
-const years = () => [1100,1200,1300,1400,1500,1600,1700,1800, ...Array.from({length:19}, (_,i) => 1850+i*10)].filter(y => yearX(y) >= 0);
+const years = () => [-3000,-1000,500,1100,1200,1300,1400,1500,1600,1700,1800, ...Array.from({length:19}, (_,i) => 1850+i*10)];
+const yearLabel = y => y < 0 ? `${-y} BC` : y;
 
 // Only the part of the chart near the window is drawn, so it can hold tens of thousands of names.
 let drawn = null;
@@ -55,7 +56,7 @@ function paint() {
       `<text x="${b.x+12}" y="${b.y+13}">${esc(b.p.name)} <tspan>${b.p.year}</tspan></text></g>` +
       b.works.map(w => `<g class="work"><rect x="${w.x-3}" y="${w.y-3}" width="7" height="7"/><text x="${w.x+10}" y="${w.y+4}">${esc(w.name)} <tspan>${w.year}</tspan></text></g>`).join('') +
       '</g>').join('') +
-    `<g id="axis"><rect width="${width}" height="32"/>` + years().map(y => `<text x="${yearX(y,zoom)}" y="20">${y}</text>`).join('') + '</g>';
+    `<g id="axis"><rect width="${width}" height="32"/>` + years().map(y => `<text x="${yearX(y,zoom)}" y="20">${yearLabel(y)}</text>`).join('') + '</g>';
   pin(); mark();
 }
 function render() {
@@ -123,7 +124,7 @@ function apply(rewind) {
   stopAscii?.(); stopAscii = matches.length ? null : contours($('empty').querySelector('pre'));
   document.body.classList.toggle('none', !matches.length);
   shown = PAGE; covers(); render();
-  if (rewind) goTo(matches.length && matches.length < people.length ? Math.min(...plan.blocks.map(b => b.x0)) - 16 : yearX(1860, zoom) - 24, 0);
+  if (rewind) goTo(matches.length && matches.length < people.length ? plan.blocks.reduce((m,b) => Math.min(m,b.x0), Infinity) - 16 : yearX(1860, zoom) - 24, 0);
 }
 function show(name) {
   document.body.dataset.view = name;
@@ -165,7 +166,7 @@ async function savePoster(theme) {
   const text = (s, x, y, colour, size = 13, weight = 500) => { g.fillStyle = colour; g.font = `${weight} ${size}px Archivo, system-ui`; g.fillText(s, x, y); };
   g.save(); g.beginPath(); g.rect(0,0,width,height); g.clip(); g.translate(-l,-t);
   g.strokeStyle = ink.line;
-  for (const y of years()) { g.beginPath(); g.moveTo(yearX(y,zoom),t); g.lineTo(yearX(y,zoom),t+height); g.stroke(); text(y, yearX(y,zoom)+4, t+20, ink.muted); }
+  for (const y of years()) { g.beginPath(); g.moveTo(yearX(y,zoom),t); g.lineTo(yearX(y,zoom),t+height); g.stroke(); text(yearLabel(y), yearX(y,zoom)+4, t+20, ink.muted); }
   for (const b of plan.bands) { g.fillStyle = ink.line; g.fillRect(l,b.y,width,1); text(b.name, l+12, b.y+19, ink.muted, 14, 700); }
   for (const b of visible({l, r:l+width, t, b:t+height})) {
     const colour = poster ? poster.road_primary : PIGMENT[b.p.region];
@@ -248,7 +249,7 @@ $('panel').addEventListener('click', e => {
 $('chart').addEventListener('click', e => { const g = e.target.closest('.block'); if (g) select(g.dataset.id); else clear(); });
 $('chart').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('.name')) { e.preventDefault(); select(e.target.closest('.block').dataset.id); } });
 let typing;
-$('search').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(() => { apply(true); suggest(); }, 150); });
+$('search').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(() => { apply(true); suggest(); }, 300); });
 // Enter or a picked suggestion: a name or building opens its architect in the whole timeline; a country stays as a filter.
 $('search').addEventListener('change', e => {
   clearTimeout(typing);

@@ -13,11 +13,12 @@ Architects on a timeline: each name at the year they were born, with a line to e
 
 ## Data
 
-`site/data/architecture.json` currently holds a **hand-entered starter set of 74 architects that has not been checked against sources**.
+`site/data/architecture.json` holds 83,861 architects from [Wikidata](https://www.wikidata.org) (CC0), fetched in December 2026:
+everyone Wikidata lists as an architect or landscape architect with a birth year, with up to 15 works each.
+About a quarter have works, many have no country or style, and entries have not been checked one by one.
 
-`scripts/fetch_wikidata.py` replaces it with every architect Wikidata records with a birth year, with country, style and
-up to 15 works each. It has not yet been run against the live service. To run it on GitHub, push any commit to the
-`data-import` branch; the result is committed back to that branch.
+To refresh it, push to the `data-import` branch (or run the "Refresh data" action; it also runs monthly). The result is
+committed to that branch; merge it into `main` to publish.
 
 ## Run locally
 

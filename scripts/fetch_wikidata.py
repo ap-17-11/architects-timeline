@@ -5,9 +5,9 @@ import json, sys, time, pathlib, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 API = "https://query.wikidata.org/sparql"
-# Continent items, with country lists for the regions that are not whole continents. Order matters:
+# Continent items (Q48 is the whole of Asia), with country lists for the regions that are not whole continents. Order matters:
 # the lists are tried first, so that Egypt is Africa and Mexico is Latin America.
-CONTINENT = {"Q46": "Europe", "Q49": "North America", "Q15": "Africa", "Q55643": "Oceania", "Q538": "Oceania", "Q48": "Middle East", "Q18": "Latin America"}
+CONTINENT = {"Q46": "Europe", "Q49": "North America", "Q15": "Africa", "Q55643": "Oceania", "Q538": "Oceania", "Q48": "Rest of Asia", "Q18": "Latin America"}
 COUNTRIES = {
     "Latin America": "Q96 Q155 Q414 Q298 Q739 Q419 Q717 Q736 Q77 Q750 Q733 Q241 Q786 Q774 Q800 Q804 Q783 Q792 Q811",
     "Middle East": "Q43 Q794 Q796 Q801 Q803 Q822 Q858 Q810 Q851 Q878 Q846 Q817 Q842 Q805 Q398 Q219060",
@@ -25,6 +25,9 @@ STYLES = [("brutal", "Brutalist"), ("metabol", "Metabolist"), ("deconstruct", "D
           ("historicis", "Revival"), ("eclectic", "Revival"), ("neoclassic", "Neoclassical"), ("classicis", "Neoclassical"),
           ("baroque", "Baroque"), ("rococo", "Baroque"), ("renaissance", "Renaissance"), ("manneris", "Renaissance"),
           ("goth", "Gothic"), ("romanesque", "Romanesque"), ("vernacular", "Vernacular")]
+
+# Wikidata often dates a site or an older building its architect only altered; drop those.
+plausible = lambda year, born: born + 15 <= year <= 2035
 
 def style(label):
     label = label.lower()
@@ -91,7 +94,7 @@ def build(cfg, ask=None, pause=1):
               BIND(YEAR(COALESCE(?opened, ?made)) AS ?year) OPTIONAL {{ ?w wdt:P149 ?style . }} {LABEL} }}"""):
             p, w = qid(r["p"]), qid(r["w"])
             tag(p, r.get("styleLabel", ""))
-            if "year" not in r or r.get("wLabel", w) == w or (p, w) in seen: continue
+            if "year" not in r or r.get("wLabel", w) == w or (p, w) in seen or not plausible(int(r["year"]), people[p]): continue
             seen.add((p, w))
             works.setdefault(p, []).append((int(r["links"]), int(r["year"]), r["wLabel"]))
         time.sleep(pause)
