@@ -4,7 +4,7 @@ export const x = (year, zoom = 1) => (year < 1100 ? 200 + (year-1100)*.04 : year
 export const ROW = 26;
 const TOP = 40, BAND = 30, GAP = 14;
 
-// measure(text) gives a label's width in px.
+// measure(text, bold) gives a label's width in px.
 export function layout(people, regions, measure, zoom = 1) {
   const bands = [], blocks = [];
   const groups = Map.groupBy ? Map.groupBy(people, p => p.region) : people.reduce((m,p) => m.set(p.region, [...(m.get(p.region) || []), p]), new Map());
@@ -17,7 +17,7 @@ export function layout(people, regions, measure, zoom = 1) {
     let row = 0, year = null, rows = 0;
     for (const p of list.sort((a,b) => a.year - b.year)) {
       if (p.year !== year) { year = p.year; row = 0; }
-      const left = x(year, zoom), b = {p, x:left, x0:left-8, x1:left + measure(`${p.name} ${year}`) + 28, h:ROW};
+      const left = x(year, zoom), b = {p, x:left, x0:left-8, x1:left + measure(`${p.name} ${year}`, true) + 28, h:ROW};
       while (end[row] > b.x0) row++;
       end[row] = b.x1; b.y = top + BAND + row*ROW;
       rows = Math.max(rows, ++row);

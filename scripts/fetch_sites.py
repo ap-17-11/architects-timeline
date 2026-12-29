@@ -16,6 +16,21 @@ DULL = re.compile(r"^(all|view|more|read|see|next|prev|previous|back|home|menu|c
 NOT_OWN = re.compile(r"(^|\.)(wikipedia|wikimedia|facebook|instagram|linkedin|twitter|x|youtube|vimeo|pinterest|google|archinform|"
                      r"archive|emporis|behance|archdaily|dezeen)\.[a-z.]+$")
 
+def clean(label, url):
+    """A usable project title for a link, or None if it leads to a listing or names nothing."""
+    path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).rstrip("/")
+    if re.search(r"/(category|tag|page|kategorie)/|/(thumbnails|images?|gallery|index)$", path, re.I): return None
+    label = re.sub(r"^(meer over|read more( about)?|view( project)?|mehr zu)\s*:?\s*", "", " ".join(label.split()), flags=re.I)
+    # Whole cards, file names and photo credits make bad titles: fall back to the words in the address.
+    if "Project Project" in label or len(label.split()) > 12 or re.search(r"_|\.(jpe?g|png)\b|^c |©", label, re.I):
+        label = re.sub(r"[-_]+", " ", path.rsplit("/", 1)[-1]).strip()
+        label = re.sub(r"^[\d ]+", "", label)
+        label = label[:1].upper() + label[1:]
+    label = re.sub(r"^(.{4,}?) \1(?!\w)", r"\1", label)        # a card that prints its title twice
+    label = re.sub(r"\s+images?$", "", label, flags=re.I)[:90]
+    if not re.search(r"[^\W\d_]{3}", label) or DULL.match(label) or re.match(r"^(all|images?|im[aá]genes|gallery)\b[ \d]*$", label, re.I): return None
+    return label
+
 class Links(html.parser.HTMLParser):
     def __init__(self):
         super().__init__(); self.links, self.href, self.words, self.label = [], None, [], ""
@@ -97,7 +112,8 @@ def apply(works, pages, harvest, limit=30):
     added = 0
     for url, label in pages.items() if harvest else []:
         if added >= limit or url in used or not PROJECT.search(urllib.parse.urlsplit(url).path): continue
-        if not 3 <= len(label) <= 70 or DULL.match(label) or any(fold(label) == fold(w[1]) for w in works): continue
+        label = clean(label, url)
+        if not label or any(fold(label) == fold(w[1]) for w in works): continue
         works.append([None, label, url]); added += 1
     return works
 

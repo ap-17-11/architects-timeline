@@ -90,7 +90,7 @@ def earliest(node):
 def add_offices(nodes, listed):
     """Practices typed into offices.json, which Wikidata often lacks. Their websites are checked before use."""
     known = {fold(n["name"]): n for n in nodes.values()}
-    for name, year, country, region, site in listed:
+    for name, year, country, region, site, *_ in listed:
         n = known.get(fold(name))
         if not n:
             key = "o-" + re.sub(r"[^a-z0-9]+", "-", fold(name)).strip("-")
@@ -100,6 +100,14 @@ def add_offices(nodes, listed):
 
 # Wikidata's "architectural firm" and its subclasses.
 FIRMS = "SELECT ?p (MIN(YEAR(?b)) AS ?year) WHERE { ?p wdt:P31/wdt:P279* wd:Q4387609 ; wdt:P571 ?b . } GROUP BY ?p"
+
+def add_by_hand(works, nodes, listed):
+    """Projects typed into offices.json for practices whose sites cannot be read; they lead the list."""
+    ids = {fold(n["name"]): i for i, n in nodes.items()}
+    for name, *_, own in (r for r in listed if len(r) > 5):
+        have = {fold(w[1]) for w in own}
+        rest = [w for w in works.get(ids[fold(name)], []) if fold(w[1]) not in have]
+        works[ids[fold(name)]] = sorted(own + rest, key=lambda w: (w[0] is None, w[0] or 0))
 
 def add_osm(found, nodes, buildings):
     """Credit each tagged building to its architect: by Wikidata id, or else by a full name only one architect has."""
@@ -179,6 +187,7 @@ def build(cfg, ask=None, pause=1, buildings=None, offices=()):
     add_osm(found, nodes, buildings if buildings is not None else overpass())
     print("with OpenStreetMap", len(found), file=sys.stderr)
     works = {p: pick(w, cfg["works_per_architect"]) for p, w in found.items()}
+    add_by_hand(works, nodes, offices)
     return dict(status="wikidata", note="From Wikidata (CC0) and OpenStreetMap contributors (ODbL).", nodes=list(nodes.values()), works=works)
 
 def main(field):

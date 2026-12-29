@@ -28,6 +28,9 @@ with sync_playwright() as p:
             page.fill("#search", n); page.dispatch_event("#search", "change"); page.wait_for_timeout(600)
         count = lambda: int(page.inner_text("#count").split()[0].replace(",", ""))
         snap("timeline")
+        clashes = page.evaluate("""() => { const b = [...document.querySelectorAll('.name')].map(n => n.getBoundingClientRect());
+          return b.filter((a,i) => b.some((o,j) => j > i && a.left < o.right - 1 && a.right > o.left + 1 && a.top < o.bottom - 6 && a.bottom > o.top + 6)).length; }""")
+        assert clashes == 0, f"{clashes} names overlap"
         assert count() == total, count()
         assert 0 < page.locator(".block").count() < 600, "only the visible part is drawn"
         page.click("#zoomIn"); page.click("#zoomOut")

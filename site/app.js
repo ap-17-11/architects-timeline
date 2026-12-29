@@ -19,8 +19,9 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const scroller = $('timeline');
 let people = [], byId = new Map(), works = {}, data, plan, selected = null, region = null, style = null, zoom = 1, shown = PAGE, matches = [];
 
+const widths = new Map();
 const measure = (() => {
-  const c = document.createElement('canvas').getContext('2d'), cache = new Map();
+  const c = document.createElement('canvas').getContext('2d'), cache = widths;
   return (text, bold) => {
     const key = (bold ? 'b' : '') + text;
     if (!cache.has(key)) { c.font = `${bold ? 700 : 500} ${bold ? 15 : 13}px Archivo, system-ui`; cache.set(key, c.measureText(text).width); }
@@ -135,8 +136,10 @@ function suggest() {
 }
 // A name or a building; a building leads to its architect.
 function find(text) {
-  const q = fold(text); if (!q) return;
-  return people.find(p => fold(p.name) === q) || people.find(p => (works[p.id] || []).some(w => fold(w[1]) === q));
+  const q = fold(text); if (!q || countries.some(c => fold(c) === q)) return;   // a country stays a filter, even if a project shares its name
+  // Several people can share a building; open the one with the fullest record.
+  return people.find(p => fold(p.name) === q) || people.filter(p => (works[p.id] || []).some(w => fold(w[1]) === q))
+    .sort((a,b) => works[b.id].length - works[a.id].length)[0];
 }
 
 function rescale(f) {
@@ -270,7 +273,8 @@ $('posterMenu').addEventListener('click', e => { const b = e.target.closest('but
 $('aboutBtn').addEventListener('click', () => $('about').showModal());
 addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) clear(); });
 addEventListener('resize', () => { if (plan) paint(); });
-document.fonts.addEventListener('loadingdone', () => plan && render());
+// Widths measured before the font arrived are wrong, so measure again.
+document.fonts.addEventListener('loadingdone', () => { widths.clear(); if (plan) render(); });
 cadCursor();
 
 fetch('data/architecture.json').then(r => r.json()).then(load)

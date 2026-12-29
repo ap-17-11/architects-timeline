@@ -22,6 +22,7 @@ wait for the monthly run), then merged into `main` to publish. Sources:
 - `fields/architecture/offices.json`: practices typed by hand. Founding years there have not been checked against sources.
 - Architects' own websites: project names and links. Only links found on their own site are shown.
 
+As of December 2026: 85,647 names (1,785 offices) and about 135,000 projects; about 28,000 names have at least one.
 Entries have not been checked one by one, and many architects have no projects recorded anywhere we read.
 
 ## Run locally

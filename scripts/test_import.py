@@ -28,6 +28,14 @@ f.add_offices(offices, [["New Office", 2007, "France", "Europe", "https://ada.ex
 assert offices["o-new-office"]["office"] and f.earliest(offices["o-new-office"]) == 2007
 
 import fetch_sites as s
+assert s.clean("Images", "https://a.example/projects/thumbnails") is None
+assert s.clean("Meer over: Westwijk", "https://a.example/work/westwijk") == "Westwijk"
+assert s.clean("c M Pozzi Project Project 715 Heath Street", "https://a.example/projects/715-heath-street/") == "Heath street"
+assert s.clean("Namami Gange Namami Gange Prayagraj", "https://a.example/projects/n") == "Namami Gange Prayagraj"
+assert s.clean("Morphogenesis Image", "https://a.example/projects/m") == "Morphogenesis"
+by_hand = {}
+f.add_by_hand(by_hand, offices, [["New Office", 2007, "France", "Europe", "", [[2014, "Hall"]]]])
+assert by_hand["o-new-office"] == [[2014, "Hall"]]
 web = {"https://ada.example/": '<a href="/projects">Projects</a><a href="https://other.example/projects/x">Elsewhere</a>',
        "https://ada.example/projects": '<a href="/projects/later-house"><img alt="Later"></a><a href="/projects/new-hall">New Hall</a>'
                                         '<a href="/projects/residential">Residential</a><a href="/projects/private/plan">Secret Plan</a>',
