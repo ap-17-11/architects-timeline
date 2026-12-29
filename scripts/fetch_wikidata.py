@@ -60,20 +60,28 @@ def region_of(country, continents):
 def fold(s):
     return " ".join("".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c)).lower().split())
 
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 
 def overpass():
-    q = '[out:json][timeout:900][maxsize:1073741824];(nwr["architect"]["name"];nwr["architect:wikidata"]["name"];);out tags;'
-    for n, url in enumerate(OVERPASS * 3):
-        try:
-            req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": AGENT})
-            with urllib.request.urlopen(req, timeout=960) as r:
-                answer = json.load(r)
-            if "remark" in answer: raise ValueError(answer["remark"])     # a cut-off answer
-            return [e["tags"] for e in answer["elements"]]
-        except Exception as e:
-            print("OpenStreetMap retry:", e, file=sys.stderr); time.sleep(30 * (n + 1))
-    sys.exit("OpenStreetMap did not answer; keeping the existing file.")
+    """Every tagged building, asked in two smaller questions. A busy server costs us that source, not the whole run."""
+    tags = []
+    for key in ("architect", "architect:wikidata"):
+        q = f'[out:json][timeout:600];nwr["{key}"]["name"];out tags;'
+        for n, url in enumerate(OVERPASS * 3):
+            try:
+                req = urllib.request.Request(url, data=urllib.parse.urlencode({"data": q}).encode(), headers={"User-Agent": AGENT})
+                with urllib.request.urlopen(req, timeout=660) as r:
+                    answer = json.load(r)
+                if "remark" in answer: raise ValueError(answer["remark"])     # a cut-off answer
+                tags += [e["tags"] for e in answer["elements"]]
+                print("OpenStreetMap", key, len(answer["elements"]), "from", url, file=sys.stderr)
+                break
+            except Exception as e:
+                print("OpenStreetMap retry:", url, e, file=sys.stderr); time.sleep(20 * (n + 1))
+        else:
+            print("::warning::OpenStreetMap did not answer for", key, file=sys.stderr)
+    return tags
 
 def earliest(node):
     """The first year something can be theirs: age 15, or the year an office was founded."""
