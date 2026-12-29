@@ -1,103 +1,112 @@
 #!/usr/bin/env python3
-"""Build site/data/<field>.json from Wikidata (CC0). Usage: fetch_wikidata.py architecture"""
-import json, sys, time, pathlib, urllib.parse, urllib.request
+"""Build site/data/<field>.json from Wikidata (CC0): every architect, their country, styles and works.
+Usage: fetch_wikidata.py architecture"""
+import json, sys, time, pathlib, urllib.error, urllib.parse, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 API = "https://query.wikidata.org/sparql"
-# Continent items, with country lists for the regions that are not whole continents.
-CONTINENT = {"Europe": "Q46", "North America": "Q49", "Africa": "Q15", "Oceania": "Q55643"}
+# Continent items, with country lists for the regions that are not whole continents. Order matters:
+# the lists are tried first, so that Egypt is Africa and Mexico is Latin America.
+CONTINENT = {"Q46": "Europe", "Q49": "North America", "Q15": "Africa", "Q55643": "Oceania", "Q538": "Oceania", "Q48": "Middle East", "Q18": "Latin America"}
 COUNTRIES = {
     "Latin America": "Q96 Q155 Q414 Q298 Q739 Q419 Q717 Q736 Q77 Q750 Q733 Q241 Q786 Q774 Q800 Q804 Q783 Q792 Q811",
     "Middle East": "Q43 Q794 Q796 Q801 Q803 Q822 Q858 Q810 Q851 Q878 Q846 Q817 Q842 Q805 Q398 Q219060",
     "South Asia": "Q668 Q843 Q902 Q854 Q837 Q889 Q917 Q826",
-    "East Asia": "Q17 Q148 Q884 Q865 Q423 Q711",
+    "East Asia": "Q17 Q148 Q884 Q865 Q423 Q711 Q29520",
 }
-# Wikidata property -> (our relation, reversed?)
-PROPS = {"P1066": ("studied_under", False), "P802": ("studied_under", True),
-         "P737": ("influenced_by", False), "P69": ("studied_at", False),
-         "P108": ("worked_for", False), "P463": ("member_of", False), "P112": ("founded", True)}
+# A word in a Wikidata style or movement name -> the button it belongs to. First match wins.
+STYLES = [("brutal", "Brutalist"), ("metabol", "Metabolist"), ("deconstruct", "Deconstructivist"), ("high-tech", "High-tech"),
+          ("postmodern", "Postmodern"), ("post-modern", "Postmodern"), ("contemporary", "Contemporary"), ("neo-futur", "Contemporary"),
+          ("sustainab", "Contemporary"), ("minimal", "Contemporary"), ("art nouveau", "Art Nouveau"), ("jugendstil", "Art Nouveau"),
+          ("secession", "Art Nouveau"), ("modernisme", "Art Nouveau"), ("art deco", "Art Deco"), ("arts and crafts", "Arts and Crafts"),
+          ("modern", "Modernist"), ("international style", "Modernist"), ("functional", "Modernist"), ("bauhaus", "Modernist"),
+          ("constructiv", "Modernist"), ("expression", "Modernist"), ("rational", "Modernist"), ("ottoman", "Ottoman"),
+          ("islamic", "Islamic"), ("mughal", "Islamic"), ("revival", "Revival"), ("neo-goth", "Revival"), ("neo-renaissance", "Revival"),
+          ("historicis", "Revival"), ("eclectic", "Revival"), ("neoclassic", "Neoclassical"), ("classicis", "Neoclassical"),
+          ("baroque", "Baroque"), ("rococo", "Baroque"), ("renaissance", "Renaissance"), ("manneris", "Renaissance"),
+          ("goth", "Gothic"), ("romanesque", "Romanesque"), ("vernacular", "Vernacular")]
 
-def query(q, tries=4):
-    req = urllib.request.Request(API + "?" + urllib.parse.urlencode({"query": q, "format": "json"}),
-                                 headers={"User-Agent": "architecture-atlas/0.1 (GitHub project)"})
+def style(label):
+    label = label.lower()
+    return next((name for word, name in STYLES if word in label), None)
+
+def query(q, tries=6):
+    body = urllib.parse.urlencode({"query": q, "format": "json"}).encode()
+    req = urllib.request.Request(API, data=body, headers={"User-Agent": "architects-mapped/1.0 (https://github.com/ap-17-11/architects-timeline)"})
     for n in range(tries):
         try:
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=120) as r:
                 return [{k: v["value"] for k, v in b.items()} for b in json.load(r)["results"]["bindings"]]
         except Exception as e:
             if n == tries - 1: raise
-            print("retry:", e, file=sys.stderr); time.sleep(10 * (n + 1))
+            wait = int(e.headers.get("Retry-After", 30)) if isinstance(e, urllib.error.HTTPError) and e.code == 429 else 10 * (n + 1)
+            print("retry in", wait, "s:", e, file=sys.stderr); time.sleep(wait)
 
 qid = lambda url: url.rsplit("/", 1)[-1]
+values = lambda ids: " ".join("wd:" + i for i in ids)
+batches = lambda ids, n=200: (ids[i:i + n] for i in range(0, len(ids), n))
+LABEL = 'SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul,fr,de,es,it,pt,nl,ja,zh". }'
 
-def people(cfg, region, min_links):
-    occ = " ".join("wd:" + o for o in cfg["occupations"])
-    if region in CONTINENT:
-        where = f"?p wdt:P27 ?c . ?c wdt:P30 wd:{CONTINENT[region]} ."
-    else:
-        where = f"VALUES ?c {{ {' '.join('wd:' + c for c in COUNTRIES[region].split())} }} ?p wdt:P27 ?c ."
-    return query(f"""SELECT ?p ?pLabel (MIN(YEAR(?b)) AS ?year) (SAMPLE(?s) AS ?links) WHERE {{
-      VALUES ?o {{ {occ} }} ?p wdt:P106 ?o ; wdt:P569 ?b ; wikibase:sitelinks ?s . {where}
-      FILTER(?s >= {min_links})
-      SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }}
-    }} GROUP BY ?p ?pLabel ORDER BY DESC(?links) LIMIT {cfg['limit_per_region']}""")
+def region_of(country, continents):
+    for region, ids in COUNTRIES.items():
+        if country in ids.split(): return region
+    return next((CONTINENT[c] for c in continents.get(country, []) if c in CONTINENT), "Elsewhere")
+
+def build(cfg, ask=None, pause=1):
+    ask = ask or query
+    people = {}
+    for occupation in cfg["occupations"]:
+        for r in ask(f"SELECT ?p (MIN(YEAR(?b)) AS ?year) WHERE {{ ?p wdt:P106 wd:{occupation} ; wdt:P31 wd:Q5 ; wdt:P569 ?b . }} GROUP BY ?p"):
+            if "year" in r: people[qid(r["p"])] = int(r["year"])
+        print(occupation, len(people), file=sys.stderr)
+    ids = sorted(people)
+
+    continents = {}
+    for r in ask("SELECT ?c ?k WHERE { ?c wdt:P30 ?k . }"):
+        continents.setdefault(qid(r["c"]), []).append(qid(r["k"]))
+
+    nodes = {}
+    for group in batches(ids):
+        for r in ask(f"""SELECT ?p ?pLabel ?c ?cLabel WHERE {{ VALUES ?p {{ {values(group)} }}
+              OPTIONAL {{ ?p wdt:P27 ?c . }} {LABEL} }}"""):
+            i, c = qid(r["p"]), qid(r.get("c", ""))
+            if i in nodes or r.get("pLabel", i) == i: continue
+            nodes[i] = dict(id=i, name=r["pLabel"], year=people[i], kind="person", styles=[],
+                            country=r.get("cLabel", ""), region=region_of(c, continents))
+        time.sleep(pause)
+    print("named", len(nodes), file=sys.stderr)
+
+    def tag(i, label):
+        s = style(label)
+        if s and i in nodes and s not in nodes[i]["styles"]: nodes[i]["styles"].append(s)
+
+    works, seen = {}, set()
+    for group in batches(sorted(nodes)):
+        for r in ask(f"""SELECT ?p ?xLabel WHERE {{ VALUES ?p {{ {values(group)} }}
+              {{ ?p wdt:P135 ?x . }} UNION {{ ?p wdt:P149 ?x . }} {LABEL} }}"""):
+            tag(qid(r["p"]), r.get("xLabel", ""))
+        for r in ask(f"""SELECT ?p ?w ?wLabel ?year ?styleLabel ?links WHERE {{ VALUES ?p {{ {values(group)} }}
+              ?w wdt:P84 ?p ; wikibase:sitelinks ?links .
+              OPTIONAL {{ ?w wdt:P571 ?made . }} OPTIONAL {{ ?w wdt:P1619 ?opened . }}
+              BIND(YEAR(COALESCE(?opened, ?made)) AS ?year) OPTIONAL {{ ?w wdt:P149 ?style . }} {LABEL} }}"""):
+            p, w = qid(r["p"]), qid(r["w"])
+            tag(p, r.get("styleLabel", ""))
+            if "year" not in r or r.get("wLabel", w) == w or (p, w) in seen: continue
+            seen.add((p, w))
+            works.setdefault(p, []).append((int(r["links"]), int(r["year"]), r["wLabel"]))
+        time.sleep(pause)
+        print("works for", len(works), file=sys.stderr)
+    # The best known works of each architect, in order of year.
+    top = cfg["works_per_architect"]
+    works = {p: sorted([y, name] for _, y, name in sorted(w, reverse=True)[:top]) for p, w in works.items()}
+    return dict(status="wikidata", note="From Wikidata (CC0).", nodes=list(nodes.values()), works=works)
 
 def main(field):
-    cfg = json.loads((ROOT / "fields" / field / "field.json").read_text())
-    nodes = {}
-    for region, min_links in cfg["regions"].items():
-        for r in people(cfg, region, min_links):
-            i = qid(r["p"])
-            nodes.setdefault(i, dict(id=i, name=r["pLabel"], year=int(r["year"]), region=region, kind="person"))
-        print(region, len(nodes), file=sys.stderr); time.sleep(2)
-
-    edges, others, ids = set(), {}, list(nodes)
-    for start in range(0, len(ids), 150):
-        values = " ".join("wd:" + i for i in ids[start:start + 150])
-        for prop, (rel, rev) in PROPS.items():
-            # For P112 the statement sits on the organisation: ?x P112 ?p
-            pattern = f"?x wdt:{prop} ?p ." if prop == "P112" else f"?p wdt:{prop} ?x ."
-            for r in query(f"""SELECT ?p ?x ?xLabel WHERE {{ VALUES ?p {{ {values} }} {pattern}
-                  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }} }}"""):
-                p, x = qid(r["p"]), qid(r["x"])
-                a, b = (x, p) if rev and prop == "P802" else (p, x)
-                if prop == "P112": a, b = p, x
-                holder = x if prop == "P112" else p
-                edges.add((a, rel, b, f"https://www.wikidata.org/wiki/{holder}#{prop}"))
-                if x not in nodes: others[x] = r["xLabel"]
-            time.sleep(1)
-
-    works = {}
-    for start in range(0, len(ids), 100):
-        values = " ".join("wd:" + i for i in ids[start:start + 100])
-        for r in query(f"""SELECT ?p ?w ?wLabel (MIN(YEAR(?d)) AS ?year) (SAMPLE(?s) AS ?links) WHERE {{
-              VALUES ?p {{ {values} }} ?w wdt:P84 ?p ; wdt:P571|wdt:P1619 ?d ; wikibase:sitelinks ?s . FILTER(?s >= 3)
-              SERVICE wikibase:label {{ bd:serviceParam wikibase:language "en,mul". }} }} GROUP BY ?p ?w ?wLabel"""):
-            works.setdefault(qid(r["p"]), []).append((int(r["links"]), int(r["year"]), r["wLabel"]))
-        time.sleep(1)
-    # The eight best known works of each architect, in order of year.
-    works = {i: sorted([y, name] for _, y, name in sorted(w, reverse=True)[:8]) for i, w in works.items()}
-
-    # Keep schools, practices and groups that connect at least two people.
-    degree = {}
-    for a, _, b, _ in edges:
-        for i in (a, b):
-            if i in others: degree[i] = degree.get(i, 0) + 1
-    keep = [i for i, d in degree.items() if d >= 2]
-    for start in range(0, len(keep), 200):
-        values = " ".join("wd:" + i for i in keep[start:start + 200])
-        for r in query(f"""SELECT ?x (MIN(YEAR(?d)) AS ?year) WHERE {{ VALUES ?x {{ {values} }}
-              ?x wdt:P571 ?d . }} GROUP BY ?x"""):
-            i = qid(r["x"])
-            nodes[i] = dict(id=i, name=others[i], year=int(r["year"]), region="Institutions", kind="organisation")
-
-    out_edges = [dict(zip(("from", "type", "to", "source"), e)) for e in sorted(edges)
-                 if e[0] in nodes and e[2] in nodes]
-    if len(nodes) < 100: sys.exit("Too few results; keeping the existing file.")
+    data = build(json.loads((ROOT / "fields" / field / "field.json").read_text()))
+    if len(data["nodes"]) < 1000: sys.exit("Too few results; keeping the existing file.")
     out = ROOT / "site" / "data" / f"{field}.json"
-    out.write_text(json.dumps(dict(status="wikidata", note="From Wikidata (CC0).",
-                   nodes=list(nodes.values()), edges=out_edges, works=works), ensure_ascii=False, separators=(",", ":")))
-    print(f"wrote {len(nodes)} nodes, {len(out_edges)} links")
+    out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    print(f"wrote {len(data['nodes'])} architects, {sum(map(len, data['works'].values()))} works")
 
 if __name__ == "__main__":
     main(sys.argv[1] if len(sys.argv) > 1 else "architecture")

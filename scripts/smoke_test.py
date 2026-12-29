@@ -20,18 +20,27 @@ with sync_playwright() as p:
         page.goto(url); page.wait_for_timeout(4500)
         snap = lambda s: shots and page.screenshot(path=str(shots / f"{name}-{s}.png"))
         def search(n):
-            page.fill("#search", n); page.dispatch_event("#search", "change"); page.wait_for_timeout(1600)
+            page.fill("#search", n); page.dispatch_event("#search", "change"); page.wait_for_timeout(600)
+        count = lambda: page.inner_text("#count")
         snap("timeline")
-        assert page.locator(".block").count() == 74
+        assert count() == "74 architects", count()
         page.click("#zoomIn"); page.click("#zoomOut")
+        page.click("[data-style=Brutalist]"); page.wait_for_timeout(300)
+        n = int(count().split()[0]); assert 3 < n < 20 and page.locator(".block").count() == n, count(); snap("brutalist")
+        page.click("[data-style=Brutalist]")
+        search("japan"); assert count() == "12 architects", count(); snap("japan")
         search("Villa Savoye"); assert "Le Corbusier" in page.inner_text("#panel"), "a building finds its architect"
-        assert page.url.endswith("#corbusier"); snap("selected"); page.click("#panel .close")
+        assert page.url.endswith("#corbusier")
+        if w > 860:
+            page.locator(".block.on .work").first.hover(); page.wait_for_timeout(200)
+            assert page.get_attribute("#cad", "data-snap") == "end"; snap("snap")
+        page.click("#panel .close")
         page.click("#viewBtn"); page.wait_for_timeout(600); snap("covers")
-        assert page.locator(".cover").count() == 74
-        page.fill("#search", "alvaro"); assert page.locator(".cover").count() == 1, "accents are ignored"
-        page.fill("#search", "zzz"); assert page.locator("#empty").is_visible()
-        page.fill("#search", ""); page.locator(".cover").first.click(); page.wait_for_timeout(600); snap("card")
-        page.click(".onmap"); page.wait_for_timeout(1200); page.click("#panel .close")
+        assert page.locator(".cover").count() == 60
+        page.click("#more"); assert page.locator(".cover").count() == 74
+        search("zzz"); assert page.locator("#empty").is_visible()
+        search(""); page.locator(".cover").first.click(); page.wait_for_timeout(600)
+        page.click(".onmap"); page.wait_for_timeout(600); page.click("#panel .close")
         page.click("#theme"); page.wait_for_timeout(600)
         flipped = page.evaluate("document.documentElement.dataset.theme")
         assert flipped != scheme

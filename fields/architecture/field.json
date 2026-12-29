@@ -1,8 +1,6 @@
 {
   "id": "architecture",
-  "title": "Architecture Atlas",
-  "occupations": ["Q42973"],
-  "regions": {"Europe": 30, "North America": 30, "Latin America": 6, "Africa": 4, "Middle East": 5, "South Asia": 5, "East Asia": 8, "Oceania": 8},
-  "limit_per_region": 250,
-  "comment": "regions: minimum number of Wikipedia language editions to be included. Lower numbers widen coverage where Wikipedia is thinner."
+  "occupations": ["Q42973", "Q2815948"],
+  "works_per_architect": 15,
+  "comment": "Every person Wikidata records with one of these occupations and a birth year. Q42973 architect, Q2815948 landscape architect."
 }

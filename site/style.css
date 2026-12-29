@@ -5,7 +5,7 @@ html,body{margin:0;height:100%;overflow:hidden}
 body{background:var(--background);color:var(--foreground);font:16px/1.4 'Archivo',system-ui,sans-serif;font-variant-numeric:tabular-nums}
 ::selection{background:var(--highlight);color:#000}
 #field{position:fixed;inset:0;width:100%;height:100%;height:100dvh}
-#timeline{position:fixed;top:128px;left:0;right:0;bottom:72px;overflow:auto;cursor:grab;border-top:1px solid var(--rule);overscroll-behavior:contain}
+#timeline{position:fixed;top:var(--head,176px);left:0;right:0;bottom:72px;overflow:auto;cursor:grab;border-top:1px solid var(--rule);overscroll-behavior:contain}
 #chart{display:block;user-select:none;font:500 13px 'Archivo',system-ui,sans-serif;fill:var(--foreground)}
 #chart tspan{fill:var(--muted-foreground);font-weight:500}
 #chart .rule{stroke:var(--rule)}
@@ -33,6 +33,7 @@ header>*,footer>*{pointer-events:auto}
 header{top:0}
 footer{bottom:0;padding-bottom:max(16px,env(safe-area-inset-bottom))}
 [data-view=home] footer,[data-view=home] #timeline{visibility:hidden}
+body.none #timeline{visibility:hidden}
 [data-view=timeline] #home{display:none}
 [data-view=home] header{background:var(--background);pointer-events:auto}
 .name-link{margin-right:auto;font-weight:800;font-size:18px;letter-spacing:-.01em;color:var(--foreground);text-decoration:none}
@@ -45,14 +46,13 @@ header .word,header #theme{order:1}
 #panel .close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;display:block;margin:auto}
 .icon svg{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
 :root:not([data-theme=dark]) .sun,:root[data-theme=dark] .moon{display:none}
-#home{position:fixed;inset:0;overflow:auto;background:var(--background);padding:136px 16px 40px;z-index:1}
+#home{position:fixed;inset:0;overflow:auto;background:var(--background);padding:var(--head,176px) 16px 40px;z-index:1}
 .hero{position:relative;isolation:isolate;padding:40px 0 56px}
 .hero::before{content:'';position:absolute;z-index:-1;width:min(56vw,460px);aspect-ratio:1;border-radius:50%;background:var(--highlight);right:0;top:42%;translate:0 -50%}
 h1{margin:0;font:500 clamp(42px,9.5vw,128px)/1.02 'Archivo',system-ui,sans-serif;letter-spacing:-.03em}
 :root[data-theme=dark] .hero::before{background:var(--blob)}
 h1 span{display:block}
 h1 span:nth-child(2){padding-left:.55em}
-#note{margin:24px 0 0;font-size:14px;color:var(--muted-foreground);max-width:20ch}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,45%),1fr));gap:28px 16px;list-style:none;margin:28px 0 0;padding:0}
 .cover{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;width:100%;height:auto;aspect-ratio:2/3;padding:14px;border:0;border-radius:2px;background:var(--bg);color:var(--ink);text-align:left;white-space:normal;overflow:hidden}
 .cover b{font-size:clamp(19px,2vw,26px);font-weight:700;line-height:1.05;letter-spacing:-.02em;overflow-wrap:anywhere}
@@ -70,9 +70,8 @@ h1 span:nth-child(2){padding-left:.55em}
 #regions button[aria-pressed=true]{border-color:var(--foreground)}
 #regions i{width:10px;height:10px;background:var(--c)}
 #empty{margin-top:24px}
-#note{margin:0 auto 0 0;font-size:13px;color:var(--muted-foreground);max-width:24ch}
 .round{width:44px;padding:0;font-size:20px}
-@media(max-width:859px){#note:not(:empty){flex-basis:100%}header{gap:6px}header .word{padding:0;font-size:14px}.name-link{font-size:15px}header #theme{width:36px;height:36px}}
+@media(max-width:859px){#styles button{height:32px;font-size:13px}header{gap:6px}header .word{padding:0;font-size:14px}.name-link{font-size:15px}header #theme{width:36px;height:36px}}
 #panel{position:fixed;left:8px;right:8px;bottom:80px;max-height:45%;overflow:auto;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:18px 20px;z-index:3;transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out)}
 @starting-style{#panel{opacity:0;transform:translateY(8px)}}
 [data-view=home] #panel{bottom:8px;max-height:60%}
@@ -102,12 +101,32 @@ dialog h3{font:700 24px/1.2 'Archivo',sans-serif;color:var(--primary);margin:32p
   .name-link{font-size:22px}
   header input[type=search]{order:0;flex:0 0 280px}
   header .word,header #theme{order:0}
-  #home{padding:130px 32px 64px}
-  #timeline{top:112px}
-  #note{max-width:none}
+  #home{padding:var(--head,150px) 32px 64px}
   .hero{padding:40px 0 64px}
   #list{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:48px 28px}
   footer{padding:20px 24px}
   #panel,[data-view=home] #panel{left:auto;right:24px;width:360px;top:120px;bottom:88px;max-height:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header #styles{order:3;flex:0 0 100%;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0}
+#styles button{flex:none;height:34px;padding:0 14px;border-color:var(--rule)}
+#styles button[aria-pressed=true]{border-color:var(--foreground)}
+header{padding-bottom:8px;background:var(--background);pointer-events:auto}
+#note{margin:0 auto 0 0;font-size:13px;font-weight:600;display:flex;flex-direction:column}
+#count{font-weight:500;color:var(--muted-foreground)}
+#panel .tags{color:var(--muted-foreground);font-size:14px}
+#more{display:block;margin:40px auto 0}
+#empty{position:fixed;left:16px;top:calc(var(--head,176px) + 16px);right:16px;z-index:1}
+/* AutoCAD-style cursor */
+html.cad,html.cad body,html.cad body *{cursor:none!important}
+html.cad :is(dialog,dialog *,[popover],[popover] *){cursor:crosshair!important}
+html.cad input{cursor:text!important}
+#cad{position:fixed;inset:0;pointer-events:none;z-index:2147483647;overflow:hidden}
+#cad i{position:absolute;left:0;top:0}
+#cad .h{width:100%;height:1px;background:var(--foreground);opacity:.45}
+#cad .v{width:1px;height:100%;background:var(--foreground);opacity:.45}
+#cad .pick{width:11px;height:11px;margin:-5px 0 0 -5px;border:1px solid var(--foreground)}
+#cad .snap{width:18px;height:18px;margin:-9px 0 0 -9px;border:2px solid #00a53c;display:none}
+#cad[data-snap=end] .snap{display:block}
+#cad[data-snap=centre] .snap{display:block;border-radius:50%}
+#cad:is([data-snap=end],[data-snap=centre]) .pick{display:none}

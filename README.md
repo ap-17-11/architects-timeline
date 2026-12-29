@@ -4,21 +4,18 @@ A project by Anantha Padmanabhan.
 
 Architects on a timeline: each name at the year they were born, with a line to every building at the year it was finished.
 
-- **Timeline**: grouped by region; scroll or drag, zoom with − and +.
-- **Search** a name or a building.
+- **Timeline**: grouped by region; scroll or drag, zoom with − and +. A drafting cursor snaps to names and buildings.
+- **Search** by name, country or building; filter by style.
 - **Covers**: the same architects as a shelf of covers, filtered by region.
-- **Poster**: the whole timeline as a PNG, in four colour styles.
-- Light and dark, and links you can share (`#corbusier`).
+- **Poster**: the part of the timeline on screen as a PNG, in four colour styles.
 
 ## Data
 
-`site/data/architecture.json` currently holds a **hand-entered starter set of architects and works that has not been checked against sources**.
-Replace it with sourced Wikidata records:
+`site/data/architecture.json` currently holds a **hand-entered starter set of 74 architects that has not been checked against sources**.
 
-    python3 scripts/fetch_wikidata.py architecture
-
-The importer has not yet been run against the live service. On GitHub, run the "Refresh data" workflow;
-it opens a pull request (enable Settings > Actions > "Allow GitHub Actions to create pull requests").
+`scripts/fetch_wikidata.py` replaces it with every architect Wikidata records with a birth year, with country, style and
+up to 15 works each. It has not yet been run against the live service. To run it on GitHub, push any commit to the
+`data-import` branch; the result is committed back to that branch.
 
 ## Run locally
 
@@ -37,5 +34,5 @@ Third-party code in `site/vendor/` keeps its own licence file; leave those in pl
 
 ## Check
 
-    node scripts/test_timeline.mjs
+    node scripts/test_timeline.mjs && python3 scripts/test_import.py
     pip install playwright && python3 scripts/smoke_test.py

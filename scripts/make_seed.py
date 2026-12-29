@@ -229,6 +229,56 @@ for line in works_text.strip().split("\n"):
     i,items=line.split("|")
     works[i]=sorted([int(x[:4]),x[5:]] for x in items.split("; "))
 assert set(works) <= {n["id"] for n in nodes}
+countries_text="""
+Italy: brunelleschi alberti palladio rossi piano
+Turkey: sinan
+France: ledoux violletleduc perret
+Germany: schinkel semper behrens gropius mies
+Austria: wagner loos
+Spain: gaudi moneo
+Switzerland: corbusier zumthor tschumi
+Finland: aalto saarinen
+Egypt: fathy
+Hungary: breuer
+Mexico: barragan
+Japan: maekawa sakakura tange maki isozaki kurokawa ito ando sejima nishizawa ishigami fujimoto
+Brazil: niemeyer costa bobardi
+United Kingdom: drew fry rogers foster hadid adjaye
+Sri Lanka: deSilva bawa
+Denmark: utzon ingels
+India: doshi correa
+United States: richardson sullivan wright morgan neutra kahn johnson rudolph pei venturi scottbrown gehry eisenman libeskind gang
+Netherlands: koolhaas
+Portugal: siza
+Australia: murcutt
+China: wangshu
+Burkina Faso: kere
+Chile: aravena
+"""
+styles_text="""
+Renaissance: brunelleschi alberti palladio sinan
+Ottoman: sinan
+Neoclassical: ledoux schinkel
+Revival: schinkel semper violletleduc richardson wagner morgan
+Art Nouveau: wagner gaudi sullivan
+Arts and Crafts: morgan wright
+Modernist: sullivan behrens loos perret wright gropius mies corbusier neutra aalto kahn breuer barragan maekawa johnson niemeyer costa sakakura tange drew fry bobardi saarinen deSilva utzon rudolph pei doshi correa siza bawa fathy
+Brutalist: corbusier breuer rudolph tange bobardi doshi kahn maekawa
+Metabolist: tange maki isozaki kurokawa
+Vernacular: fathy bawa deSilva murcutt wangshu kere
+Postmodern: johnson venturi scottbrown rossi moneo isozaki
+Deconstructivist: gehry eisenman koolhaas tschumi libeskind hadid
+High-tech: rogers foster piano
+Contemporary: ito ando koolhaas zumthor murcutt hadid sejima nishizawa ishigami fujimoto wangshu kere adjaye ingels gang aravena gehry foster piano siza moneo libeskind
+"""
+countries={i:c for c,ids in (l.split(": ") for l in countries_text.strip().split("\n")) for i in ids.split()}
+styles={}
+for style, ids in (l.split(": ") for l in styles_text.strip().split("\n")):
+    for i in ids.split(): styles.setdefault(i, []).append(style)
+for n in nodes:
+    if n["kind"]=="person":
+        n["country"]=countries[n["id"]]
+        n["styles"]=styles.get(n["id"], [])
 out=pathlib.Path(__file__).parents[1]/"site/data/architecture.json"
-out.write_text(json.dumps(dict(status="starter",note="Hand-entered starter set. Not yet checked against sources.",nodes=nodes,edges=edges,works=works),ensure_ascii=False,indent=1))
-print(len(nodes),len(edges),len(works))
+out.write_text(json.dumps(dict(status="starter",note="Hand-entered starter set. Not yet checked against sources.",nodes=[n for n in nodes if n["kind"]=="person"],works=works),ensure_ascii=False,indent=1))
+print(len(countries),len(works))

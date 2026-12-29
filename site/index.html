@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Architects, Anantha Padmanabhan</title>
+<title>Architects Mapped</title>
 <link rel="preload" href="vendor/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="Architects on a timeline at their birth years, with their buildings at the years they were built.">
 <link rel="icon" href="favicon.svg">
@@ -19,8 +19,8 @@
 <canvas id="field" aria-hidden="true"></canvas>
 <main id="timeline" aria-label="Timeline of architects and their works"><svg id="chart"></svg></main>
 <header>
-  <a class="name-link" href="./">Anantha Padmanabhan</a>
-  <input id="search" list="names" type="search" placeholder="Search a name or building" aria-label="Search" autocomplete="off">
+  <a class="name-link" href="./">Architects Mapped</a>
+  <input id="search" list="names" type="search" placeholder="Search by name, country or building" aria-label="Search" autocomplete="off">
   <datalist id="names"></datalist>
   <button id="viewBtn" class="word">Covers</button>
   <button id="aboutBtn" class="word accent">About</button>
@@ -29,6 +29,7 @@
     <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12.3 4.6 12.1 2.3M17.4 6.8 18.8 5.4M19.6 12.4 21.7 12.6M17.1 17.5 18.3 18.8M12.2 19.6 12.4 21.7M6.9 17.3 5.5 18.5M4.5 11.9 2.4 12.2M7.1 6.8 5.9 5.3"/></svg>
     <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3.9A8.8 8.9 0 1 0 20.4 14 7 7.1 0 0 1 13 3.9Z"/></svg>
   </button>
+  <div id="styles" role="group" aria-label="Styles"></div>
 </header>
 <div id="home">
   <section class="hero">
@@ -36,11 +37,12 @@
   </section>
   <div id="regions" role="group" aria-label="Regions"></div>
   <ul id="list"></ul>
-  <div id="empty" hidden><p>No name matches. Try fewer letters.</p><pre class="ascii" aria-hidden="true"></pre></div>
+  <button id="more" hidden>Show more</button>
 </div>
+<div id="empty" hidden><p>Nothing matches. Try fewer letters or another style.</p><pre class="ascii" aria-hidden="true"></pre></div>
 <section id="panel" hidden aria-live="polite"></section>
 <footer>
-  <p id="note" role="status"></p>
+  <p id="note">By Anantha Padmanabhan<span id="count" role="status"></span></p>
   <button id="zoomOut" class="round" aria-label="Zoom out">−</button>
   <button id="zoomIn" class="round" aria-label="Zoom in">+</button>
   <button popovertarget="posterMenu">Poster</button>
@@ -54,7 +56,6 @@
   <div class="head"><h2 id="aboutTitle">Architects on a timeline</h2><form method="dialog"><button>Close</button></form></div>
   <p>Each architect sits at the year they were born. Lines run from the name to their buildings, each at the year it was finished. Scroll or drag to move, and choose a name for the full list.</p>
   <p id="status-line"></p>
-  <p>A project by Anantha Padmanabhan.</p>
 </dialog>
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/spectral.min.js"></script>
