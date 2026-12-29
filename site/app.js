@@ -1,10 +1,8 @@
-// Architects at their birth year, their works at the years they were finished.
+// Names on a timeline; a side panel lists each one's projects by year.
 import { contours, getGlassEngine } from './vendor/extras.js';
-import { background } from './background.js';
 import { cover, fold } from './grid.js';
 import { layout, x as yearX } from './timeline.js';
 import { cadCursor } from './cursor.js';
-const { gsap, spectral } = window;
 
 const ORDER = ['Europe','Middle East','Africa','South Asia','East Asia','Rest of Asia','Oceania','North America','Latin America','Elsewhere'];
 const PIGMENT = {'Europe':'#3d63dd','Middle East':'#d99a00','Africa':'#c4551c','South Asia':'#c9367a','East Asia':'#cf3a32','Rest of Asia':'#b0683a',
@@ -15,13 +13,11 @@ const PAGE = 60;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const field = background($('field'));
 const dark = () => document.documentElement.dataset.theme === 'dark';
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-const mix = (a,b,t) => String(spectral.mix([new spectral.Color(a),1-t],[new spectral.Color(b),t]));
 
 const scroller = $('timeline');
-let people = [], byId = new Map(), works = {}, data, plan, selected = null, region = null, style = null, zoom = 1, shown = PAGE, matches = [], lines = {};
+let people = [], byId = new Map(), works = {}, data, plan, selected = null, region = null, style = null, zoom = 1, shown = PAGE, matches = [];
 
 const measure = (() => {
   const c = document.createElement('canvas').getContext('2d'), cache = new Map();
@@ -32,8 +28,6 @@ const measure = (() => {
   };
 })();
 const view = () => document.body.dataset.view;
-// One trunk down from the name, one branch across to each work.
-const tree = b => b.works.length ? `M${b.x} ${b.y+8}V${b.works.at(-1).y}` + b.works.map(w => `M${b.x} ${w.y}H${w.x}`).join('') : '';
 const years = () => [-3000,-1000,500,1100,1200,1300,1400,1500,1600,1700,1800, ...Array.from({length:19}, (_,i) => 1850+i*10)];
 const yearLabel = y => y < 0 ? `${-y} BC` : y;
 
@@ -51,19 +45,14 @@ function paint() {
     years().map(y => `<line class="rule" x1="${yearX(y,zoom)}" x2="${yearX(y,zoom)}" y1="0" y2="${height}"/>`).join('') +
     bands.map(b => `<line class="rule strong" x1="0" x2="${width}" y1="${b.y}" y2="${b.y}"/><text class="band" y="${b.y+19}">${esc(b.name)}</text>`).join('') +
     visible(drawn).map(b => `<g class="block" data-id="${esc(b.p.id)}" style="--c:${PIGMENT[b.p.region]}">` +
-      `<path style="stroke:${lines[b.p.region]}" d="${tree(b)}"/>` +
-      `<g class="name" tabindex="0" role="button" aria-label="${esc(b.p.name)}, born ${b.p.year}"><circle cx="${b.x}" cy="${b.y+8}" r="6"/>` +
-      `<text x="${b.x+12}" y="${b.y+13}">${esc(b.p.name)} <tspan>${b.p.year}${b.more}</tspan></text></g>` +
-      b.works.map(w => `<g class="work"><rect x="${w.x-3}" y="${w.y-3}" width="7" height="7"/><text x="${w.x+10}" y="${w.y+4}">${esc(w.name)} <tspan>${w.year}</tspan></text></g>`).join('') +
-      '</g>').join('') +
+      `<g class="name" tabindex="0" role="button" aria-label="${esc(b.p.name)}, ${b.p.office ? 'founded' : 'born'} ${b.p.year}"><circle cx="${b.x}" cy="${b.y+8}" r="6"/>` +
+      `<text x="${b.x+12}" y="${b.y+13}">${esc(b.p.name)} <tspan>${b.p.year}</tspan></text></g></g>`).join('') +
     `<g id="axis"><rect width="${width}" height="32"/>` + years().map(y => `<text x="${yearX(y,zoom)}" y="20">${yearLabel(y)}</text>`).join('') + '</g>';
   pin(); mark();
 }
 function render() {
-  plan = layout(matches, works, ORDER, measure, zoom);
+  plan = layout(matches, ORDER, measure, zoom);
   $('chart').setAttribute('width', plan.width); $('chart').setAttribute('height', plan.height);
-  const bg = css('--background');
-  for (const r of ORDER) lines[r] = mix(PIGMENT[r], bg, .35);
   paint();
 }
 // The year axis stays at the top and the region names at the left while the chart scrolls.
@@ -82,11 +71,9 @@ function mark() {
 function goTo(left, top, smooth) { scroller.scrollTo({left, top, behavior:smooth && !calm ? 'smooth' : 'auto'}); }
 function reveal(id) {
   const b = plan.blocks.find(b => b.p.id === id); if (!b) return;
-  const room = innerWidth >= 860 && !$('panel').hidden ? 360 : 0;
+  const room = innerWidth >= 860 && !$('panel').hidden ? 380 : 0;
   goTo(b.x - Math.max(24, (scroller.clientWidth - room - (b.x1 - b.x0))/2), b.y - (innerWidth >= 860 ? 80 : 40), false);
   paint();
-  const path = document.querySelector('.block.on path');
-  if (path && !calm) gsap.fromTo(path, {strokeDasharray:path.getTotalLength(), strokeDashoffset:path.getTotalLength()}, {strokeDashoffset:0, duration:.9, ease:'power2.out', clearProps:'strokeDasharray,strokeDashoffset'});
 }
 
 function panel(html) {
@@ -94,13 +81,18 @@ function panel(html) {
   $('panel').innerHTML = html ? `<button class="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>${html}` : '';
 }
 const wiki = q => `https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(q)}`;
+const project = ([, name, url]) => /^https?:\/\//.test(url) ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a>` : `<span>${esc(name)}</span>`;
+function byYear(list) {
+  const groups = new Map();
+  for (const w of list) { const y = w[0] ?? 'Year not recorded'; groups.set(y, [...(groups.get(y) || []), w]); }
+  return [...groups].map(([y, own]) => `<h3>${y}</h3><ul>${own.map(w => `<li>${project(w)}</li>`).join('')}</ul>`).join('');
+}
 function select(id) {
   const n = byId.get(id), list = works[id] || [];
   selected = id;
-  panel(`<h2>${esc(n.name)}</h2><p>Born ${n.year}${n.country ? ' · ' + esc(n.country) : ''}</p>` +
+  panel(`<h2>${esc(n.name)}</h2><p>${n.office ? 'Founded' : 'Born'} ${n.year}${n.country ? ' · ' + esc(n.country) : ''}</p>` +
     (n.styles?.length ? `<p class="tags">${n.styles.map(esc).join(', ')}</p>` : '') +
-    (list.length ? `<h3>Works</h3><ul>${list.map(([y,w,u]) => `<li><time>${y ?? '—'}</time>${/^https?:\/\//.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(w)}</a>` : `<span>${esc(w)}</span>`}</li>`).join('')}</ul>`
-                 : '<p>No works listed yet.</p>') +
+    (list.length ? byYear(list) : '<p>No projects listed yet.</p>') +
     '<p class="links">' + (view() === 'home' ? '<button class="onmap">Show on timeline</button>' : '') +
     (/^https?:\/\//.test(n.site) ? `<a href="${esc(n.site)}" target="_blank" rel="noopener">Official website</a>` : '') +
     `<a href="${wiki(n.name)}" target="_blank" rel="noopener">Look up on Wikipedia</a></p>`);
@@ -171,10 +163,8 @@ async function savePoster(theme) {
   for (const b of plan.bands) { g.fillStyle = ink.line; g.fillRect(l,b.y,width,1); text(b.name, l+12, b.y+19, ink.muted, 14, 700); }
   for (const b of visible({l, r:l+width, t, b:t+height})) {
     const colour = poster ? poster.road_primary : PIGMENT[b.p.region];
-    g.strokeStyle = colour; g.stroke(new Path2D(tree(b)));
     g.fillStyle = colour; g.beginPath(); g.arc(b.x, b.y+8, 6, 0, 7); g.fill();
-    text(`${b.p.name} ${b.p.year}${b.more}`, b.x+12, b.y+13, ink.fg, 15, 700);
-    for (const w of b.works) { g.fillStyle = colour; g.fillRect(w.x-3, w.y-3, 7, 7); text(`${w.name} ${w.year}`, w.x+10, w.y+4, ink.fg); }
+    text(`${b.p.name} ${b.p.year}`, b.x+12, b.y+13, ink.fg, 15, 700);
   }
   g.restore();
   text(`Architects Mapped${style ? ', ' + style : ''}`, 24, height+62, ink.fg, 40, 700);
@@ -188,7 +178,7 @@ async function savePoster(theme) {
 // Theme button, with a Liquid Glass lens over it where WebGL2 is available.
 function paintTheme() {
   $('theme').setAttribute('aria-label', dark() ? 'Switch to light mode' : 'Switch to dark mode');
-  field?.theme(); if (plan) render();
+  if (plan) render();
 }
 $('theme').addEventListener('click', () => {
   const next = dark() ? 'light' : 'dark';
@@ -225,9 +215,9 @@ function load(d) {
   $('styles').innerHTML = STYLES.filter(s => people.some(p => p.styles?.includes(s)))
     .map(s => `<button data-style="${s}" aria-pressed="false">${s}</button>`).join('');
   $('status-line').textContent = d.status === 'starter' ? `${people.length} architects so far, typed by hand and not yet checked against sources.`
-    : `${people.length.toLocaleString('en')} architects from Wikidata; buildings from Wikidata and © OpenStreetMap contributors (ODbL). Styles show only where Wikidata records one.`;
+    : `${people.length.toLocaleString('en')} architects and offices from Wikidata and our own list; projects from their websites, Wikidata and Wikidata and © OpenStreetMap contributors (ODbL). Styles show only where Wikidata records one.`;
   new ResizeObserver(() => document.documentElement.style.setProperty('--head', document.querySelector('header').offsetHeight + 'px')).observe(document.querySelector('header'));
-  field?.resize(innerWidth, innerHeight); matches = people; paintTheme(); apply(true);
+  matches = people; paintTheme(); apply(true);
   const linked = decodeURIComponent(location.hash.slice(1));
   if (byId.has(linked)) select(linked);
 }
@@ -279,7 +269,7 @@ $('viewBtn').addEventListener('click', () => { show(view() === 'home' ? 'timelin
 $('posterMenu').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('posterMenu').hidePopover(); savePoster(b.dataset.poster); } });
 $('aboutBtn').addEventListener('click', () => $('about').showModal());
 addEventListener('keydown', e => { if (e.key === 'Escape' && !document.querySelector('dialog[open]')) clear(); });
-addEventListener('resize', () => { field?.resize(innerWidth, innerHeight); if (plan) paint(); });
+addEventListener('resize', () => { if (plan) paint(); });
 document.fonts.addEventListener('loadingdone', () => plan && render());
 cadCursor();
 

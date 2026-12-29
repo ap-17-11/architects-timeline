@@ -37,9 +37,10 @@ with sync_playwright() as p:
         search("japan"); assert 100 < count() < total / 10, count(); snap("japan")
         search("Villa Savoye"); assert "Le Corbusier" in page.inner_text("#panel"), "a building finds its architect"
         assert page.url.endswith("#Q4724")
+        box = page.locator("#panel").bounding_box(); assert abs(box["x"] + box["width"] - w) < 2, "panel sits on the right"
         if w > 860:
-            page.locator(".block.on .work").first.hover(); page.wait_for_timeout(200)
-            assert page.get_attribute("#cad", "data-snap") == "end"; snap("snap")
+            page.locator(".block.on .name").hover(); page.wait_for_timeout(200)
+            assert page.get_attribute("#cad", "data-snap") == "centre"; snap("snap")
         page.click("#panel .close")
         page.click("#viewBtn"); page.wait_for_timeout(600); snap("covers")
         assert page.locator(".cover").count() == 60

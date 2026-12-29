@@ -3,16 +3,13 @@ import fs from 'node:fs';
 import { layout, x } from '../site/timeline.js';
 
 const data = JSON.parse(fs.readFileSync(new URL('../site/data/architecture.json', import.meta.url)));
-// Every architect is checked for position; overlaps are checked on a slice, which keeps the test quick.
-const people = data.nodes.filter(n => n.kind === 'person');
-const { blocks } = layout(people, data.works, [...new Set(people.map(p => p.region))], t => t.length*7);
-assert.equal(blocks.length, people.length);
+const { blocks } = layout(data.nodes, [...new Set(data.nodes.map(p => p.region))], t => t.length*7);
+assert.equal(blocks.length, data.nodes.length);
+const rows = new Map();
 for (const b of blocks) {
-  assert.equal(b.x, x(b.p.year), 'architect sits at birth year');
-  for (const w of b.works) { assert.equal(w.x, x(w.year), 'work sits at its year'); assert(w.year >= b.p.year + 15, `${w.name} predates ${b.p.name}`); }
-  }
-for (const b of blocks.slice(0, 3000)) {
-  for (const o of blocks) if (o !== b) assert(!(b.x0 < o.x1 && b.x1 > o.x0 && b.y < o.y + o.h && b.y + b.h > o.y), `${b.p.name} overlaps ${o.p.name}`);
+  assert.equal(b.x, x(b.p.year), 'name sits at its year');
+  assert(b.x > 0, 'nobody falls off the left edge');
+  rows.set(b.y, [...(rows.get(b.y) || []), b]);
 }
-assert(blocks.every(b => b.x > 0), 'nobody falls off the left edge');
-console.log('ok', blocks.length, 'architects');
+for (const row of rows.values()) row.sort((a,b) => a.x0 - b.x0).forEach((b,i) => i && assert(b.x0 >= row[i-1].x1, `${b.p.name} overlaps ${row[i-1].p.name}`));
+console.log('ok', blocks.length, 'names');

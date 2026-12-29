@@ -29,7 +29,7 @@ STYLES = [("brutal", "Brutalist"), ("metabol", "Metabolist"), ("deconstruct", "D
           ("goth", "Gothic"), ("romanesque", "Romanesque"), ("vernacular", "Vernacular")]
 
 # Wikidata often dates a site or an older building its architect only altered; drop those.
-plausible = lambda year, born: born + 15 <= year <= 2035
+plausible = lambda year, first: first <= year <= 2035
 
 def style(label):
     label = label.lower()
@@ -75,6 +75,24 @@ def overpass():
             print("OpenStreetMap retry:", e, file=sys.stderr); time.sleep(30 * (n + 1))
     sys.exit("OpenStreetMap did not answer; keeping the existing file.")
 
+def earliest(node):
+    """The first year something can be theirs: age 15, or the year an office was founded."""
+    return node["year"] if node.get("office") else node["year"] + 15
+
+def add_offices(nodes, listed):
+    """Practices typed into offices.json, which Wikidata often lacks. Their websites are checked before use."""
+    known = {fold(n["name"]): n for n in nodes.values()}
+    for name, year, country, region, site in listed:
+        n = known.get(fold(name))
+        if not n:
+            key = "o-" + re.sub(r"[^a-z0-9]+", "-", fold(name)).strip("-")
+            n = nodes[key] = dict(id=key, name=name, year=year, kind="person", office=True, styles=["Contemporary"] if year >= 1990 else [],
+                                  country=country, region=region)
+        if site and not n.get("site"): n.update(site=site, check=True)
+
+# Wikidata's "architectural firm" and its subclasses.
+FIRMS = "SELECT ?p (MIN(YEAR(?b)) AS ?year) WHERE { ?p wdt:P31/wdt:P279* wd:Q4387609 ; wdt:P571 ?b . } GROUP BY ?p"
+
 def add_osm(found, nodes, buildings):
     """Credit each tagged building to its architect: by Wikidata id, or else by a full name only one architect has."""
     names = {}
@@ -86,7 +104,7 @@ def add_osm(found, nodes, buildings):
         date = re.match(r"\d{4}", t.get("start_date", ""))
         for i in ids:
             year = int(date[0]) if date else None
-            if year and not plausible(year, nodes[i]["year"]): continue     # probably a namesake
+            if year and not plausible(year, earliest(nodes[i])): continue     # probably a namesake
             found.setdefault(i, []).append((0, year, t["name"]))
 
 def pick(found, top):
@@ -96,13 +114,17 @@ def pick(found, top):
         best.setdefault(fold(name), [year, name])
     return sorted(list(best.values())[:top], key=lambda w: (w[0] is None, w[0] or 0, w[1]))
 
-def build(cfg, ask=None, pause=1, buildings=None):
+def build(cfg, ask=None, pause=1, buildings=None, offices=()):
     ask = ask or query
     people = {}
     for occupation in cfg["occupations"]:
         for r in ask(f"SELECT ?p (MIN(YEAR(?b)) AS ?year) WHERE {{ ?p wdt:P106 wd:{occupation} ; wdt:P31 wd:Q5 ; wdt:P569 ?b . }} GROUP BY ?p"):
             if "year" in r: people[qid(r["p"])] = int(r["year"])
         print(occupation, len(people), file=sys.stderr)
+    firms = {qid(r["p"]): int(r["year"]) for r in ask(FIRMS) if "year" in r}
+    firms = {i: y for i, y in firms.items() if i not in people}
+    people.update(firms)
+    print("firms", len(firms), file=sys.stderr)
     ids = sorted(people)
 
     continents = {}
@@ -112,11 +134,12 @@ def build(cfg, ask=None, pause=1, buildings=None):
     nodes = {}
     for group in batches(ids):
         for r in ask(f"""SELECT ?p ?pLabel ?c ?cLabel ?site WHERE {{ VALUES ?p {{ {values(group)} }}
-              OPTIONAL {{ ?p wdt:P27 ?c . }} OPTIONAL {{ ?p wdt:P856 ?site . }} {LABEL} }}"""):
+              OPTIONAL {{ ?p wdt:P27|wdt:P17 ?c . }} OPTIONAL {{ ?p wdt:P856 ?site . }} {LABEL} }}"""):
             i, c = qid(r["p"]), qid(r.get("c", ""))
             if i in nodes or r.get("pLabel", i) == i: continue
             nodes[i] = dict(id=i, name=r["pLabel"], year=people[i], kind="person", styles=[],
                             country=r.get("cLabel", ""), region=region_of(c, continents))
+            if i in firms: nodes[i]["office"] = True
             if r.get("site", "").startswith(("https://", "http://")): nodes[i]["site"] = r["site"]
         time.sleep(pause)
     print("named", len(nodes), file=sys.stderr)
@@ -140,17 +163,20 @@ def build(cfg, ask=None, pause=1, buildings=None):
             tag(p, r.get("styleLabel", ""))
             if r.get("wLabel", w) == w: continue
             year = int(r["year"]) if "year" in r else None
-            if year and not plausible(year, people[p]): year = None     # an older building the architect altered
+            if year and not plausible(year, earliest(nodes[p]) if p in nodes else people[p]): year = None     # an older building the architect altered
             found.setdefault(p, []).append((int(r["links"]), year, r["wLabel"]))
         time.sleep(pause)
         print("works for", len(found), file=sys.stderr)
+    add_offices(nodes, offices)
     add_osm(found, nodes, buildings if buildings is not None else overpass())
     print("with OpenStreetMap", len(found), file=sys.stderr)
     works = {p: pick(w, cfg["works_per_architect"]) for p, w in found.items()}
     return dict(status="wikidata", note="From Wikidata (CC0) and OpenStreetMap contributors (ODbL).", nodes=list(nodes.values()), works=works)
 
 def main(field):
-    data = build(json.loads((ROOT / "fields" / field / "field.json").read_text()))
+    here = ROOT / "fields" / field
+    extra = here / "offices.json"
+    data = build(json.loads((here / "field.json").read_text()), offices=json.loads(extra.read_text()) if extra.exists() else ())
     if len(data["nodes"]) < 1000: sys.exit("Too few results; keeping the existing file.")
     out = ROOT / "site" / "data" / f"{field}.json"
     out.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))

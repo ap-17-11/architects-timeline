@@ -3,6 +3,7 @@ import fetch_wikidata as f
 
 def fake(q):
     E = "http://www.wikidata.org/entity/"
+    if "Q4387609" in q: return []
     if "P106" in q: return [{"p": E+"Q1", "year": "1900"}, {"p": E+"Q2", "year": "1950"}]
     if "P30" in q: return [{"c": E+"Q79", "k": E+"Q15"}]
     if "P27" in q: return [{"p": E+"Q1", "pLabel": "Ada Lovelace", "site": "javascript:x", "c": E+"Q79", "cLabel": "Egypt"}, {"p": E+"Q2", "pLabel": "Q2"}]
@@ -22,12 +23,20 @@ assert a["styles"] == ["Modernist", "Brutalist"]
 assert d["works"]["Q1"] == [[1930, "Early"], [1960, "Later"], [1970, "Tagged"], [None, "By name"], [None, "Too old"], [None, "Undated"]]
 assert f.style("postmodern architecture") == "Postmodern" and f.style("Gothic Revival") == "Revival"
 
+offices = {}
+f.add_offices(offices, [["New Office", 2007, "France", "Europe", "https://ada.example/"]])
+assert offices["o-new-office"]["office"] and f.earliest(offices["o-new-office"]) == 2007
+
 import fetch_sites as s
 web = {"https://ada.example/": '<a href="/projects">Projects</a><a href="https://other.example/projects/x">Elsewhere</a>',
        "https://ada.example/projects": '<a href="/projects/later-house"><img alt="Later"></a><a href="/projects/new-hall">New Hall</a>'
                                         '<a href="/projects/residential">Residential</a><a href="/projects/private/plan">Secret Plan</a>',
        "https://ada.example/robots.txt": "User-agent: *\nDisallow: /projects/private"}
-pages = s.crawl("https://ada.example/", get=lambda u, kind="html": (u, web.get(u, "")))
+fake_get = lambda u, kind="html": (u, web.get(u, ""))
+web["https://ada.example/sitemap.xml"] = "<loc>https://ada.example/works/old-mill</loc><loc>https://evil.example/works/x</loc>"
+assert s.crawl("https://ada.example/", get=fake_get, name="Somebody Else") == {}
+pages = s.crawl("https://ada.example/", get=fake_get)
+assert pages.pop("https://ada.example/works/old-mill") == "Old mill" and not any("evil" in u for u in pages)
 assert "https://other.example/projects/x" not in pages and not any("private" in u for u in pages)
 works = s.apply([[1960, "Later"]], pages, harvest=True)
 assert works == [[1960, "Later", "https://ada.example/projects/later-house"], [None, "New Hall", "https://ada.example/projects/new-hall"]], works

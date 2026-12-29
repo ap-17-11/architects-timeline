@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Visit each architect's official website: link their projects to the matching page, and add projects
 we did not have. Only names and links are kept. Usage: fetch_sites.py architecture"""
-import collections, concurrent.futures, html.parser, ipaddress, json, pathlib, re, socket, sys, urllib.parse, urllib.request, urllib.robotparser
+import collections, concurrent.futures, html.parser, ipaddress, json, pathlib, re, socket, sys, time, urllib.parse, urllib.request, urllib.robotparser
 from fetch_wikidata import AGENT, ROOT, fold
 
 # Folders that architects commonly keep project pages in, in several languages.
@@ -43,18 +43,20 @@ def get(url, kind="html"):
         if not public(url): return url, ""
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=10) as r:
             if not public(r.url) or kind not in r.headers.get("Content-Type", ""): return url, ""
-            return r.url, r.read(1_500_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
+            return r.url, r.read(1_500_000 if kind == "html" else 3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
     except Exception:       # thousands of old sites fail in every possible way; skip and carry on
         return url, ""
 
-def crawl(site, get=get):
+def crawl(site, get=get, name=None):
     """{page address: link text} for links on the home page and up to six project index pages."""
     start, text = get(site)
-    if not text: return {}
+    # A typed-in website must say the office's name, or it may belong to someone else.
+    if not text or (name and re.findall(r"\w{2,}|\w", fold(name))[0] not in fold(text + " " + start)): return {}
+    deadline = time.monotonic() + 60
     robots = urllib.robotparser.RobotFileParser()
     robots.parse(get(urllib.parse.urljoin(start, "/robots.txt"), "text/plain")[1].splitlines())
     seen, out, queue = set(), {}, [(start, text)]
-    while queue and len(seen) < 7:
+    while queue and len(seen) < 7 and time.monotonic() < deadline:
         base, text = queue.pop(0)
         seen.add(base)
         page = Links()
@@ -68,6 +70,17 @@ def crawl(site, get=get):
             if (INDEX.search(urllib.parse.urlsplit(url).path) or INDEX.search(label)) and not PROJECT.search(url) \
                     and url not in seen and len(seen) + len(queue) < 7 and url not in [q[0] for q in queue]:
                 queue.append(get(url))
+    # Sites drawn by scripts show no links, but their sitemap still lists the project pages.
+    todo, read = [urllib.parse.urljoin(start, "/sitemap.xml")], 0
+    while todo and read < 6 and time.monotonic() < deadline:
+        read += 1
+        for url in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", get(todo.pop(0), "xml")[1]):
+            url = url.replace("&amp;", "&")
+            if host(url) != host(start) or not robots.can_fetch(AGENT, url): continue
+            if url.endswith(".xml"): todo.append(url)
+            elif (found := PROJECT.search(url)) and url not in out:
+                words = re.sub(r"[-_]+", " ", urllib.parse.unquote(found[2])).strip()
+                if re.search(r"[^\W\d]{3}", words) and "." not in words: out[url] = words[:1].upper() + words[1:]
     return out
 
 def apply(works, pages, harvest, limit=30):
@@ -95,12 +108,13 @@ def main(field):
     for n in data["nodes"]:
         if n.get("site") and not NOT_OWN.search(host(n["site"])): sites[n["site"]].append(n["id"])
     # A domain shared by many people is a school or a directory, so its links are not theirs.
+    checked = {n["site"]: n["name"] for n in data["nodes"] if n.pop("check", False) and n.get("site")}
     owners = collections.Counter()
     for site, ids in sites.items(): owners[host(site)] += len(ids)
     print(len(sites), "websites", file=sys.stderr)
     linked = added = 0
     with concurrent.futures.ThreadPoolExecutor(32) as pool:
-        jobs = {pool.submit(crawl, s): s for s in sites}
+        jobs = {pool.submit(crawl, s, name=checked.get(s)): s for s in sites}
         for done, job in enumerate(concurrent.futures.as_completed(jobs), 1):
             site = jobs[job]
             pages = job.result() if not job.exception() else {}
@@ -112,6 +126,10 @@ def main(field):
                 linked += sum(len(w) > 2 for w in works)
                 if works: data["works"][i] = works
             if done % 500 == 0: print(done, "sites;", linked, "linked;", added, "added", file=sys.stderr)
+    # A typed-in address that did not answer with the office's name is not shown.
+    reached = {jobs[j] for j in jobs if not j.exception() and j.result()}
+    for n in data["nodes"]:
+        if n.get("site") in checked and n["site"] not in reached: del n["site"]
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     print(f"linked {linked} projects, added {added} from websites; {len(data['works'])} architects have works")
 

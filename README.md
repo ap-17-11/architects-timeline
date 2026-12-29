@@ -4,21 +4,25 @@
 
 A project by Anantha Padmanabhan.
 
-Architects on a timeline: each name at the year they were born, with a line to every building at the year it was finished.
+Architects and offices on a timeline: each name at the year of birth or founding. Choose a name and a panel opens on the
+right with their projects by year.
 
-- **Timeline**: grouped by region; scroll or drag, zoom with − and +. A drafting cursor snaps to names and buildings.
-- **Search** by name, country or building; filter by style.
-- **Covers**: the same architects as a shelf of covers, filtered by region.
+- **Timeline**: names only, grouped by region; scroll or drag, zoom with − and +.
+- **Search** by name, country or project; filter by style.
+- **Covers**: the same names as a shelf of covers, filtered by region.
 - **Poster**: the part of the timeline on screen as a PNG, in four colour styles.
 
 ## Data
 
-`site/data/architecture.json` holds 83,861 architects from [Wikidata](https://www.wikidata.org) (CC0), fetched in December 2026:
-everyone Wikidata lists as an architect or landscape architect with a birth year, with up to 15 works each.
-About a quarter have works, many have no country or style, and entries have not been checked one by one.
+`site/data/architecture.json` is built by the "Refresh data" action (push to the `data-import` branch, run it by hand, or
+wait for the monthly run), then merged into `main` to publish. Sources:
 
-To refresh it, push to the `data-import` branch (or run the "Refresh data" action; it also runs monthly). The result is
-committed to that branch; merge it into `main` to publish.
+- [Wikidata](https://www.wikidata.org) (CC0): architects with a birth year, architecture firms with a founding year, their buildings.
+- [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL, © OpenStreetMap contributors): buildings tagged with their architect.
+- `fields/architecture/offices.json`: practices typed by hand. Founding years there have not been checked against sources.
+- Architects' own websites: project names and links. Only links found on their own site are shown.
+
+Entries have not been checked one by one, and many architects have no projects recorded anywhere we read.
 
 ## Run locally
 
